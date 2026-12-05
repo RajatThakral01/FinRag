@@ -1,0 +1,25 @@
+{
+  "generated": "2026-12-05",
+  "cards": [
+    {
+      "value": "100%",
+      "label": "Correct answers on 63 golden questions",
+      "detail": "Full pipeline with Claude Haiku 5.5 \u00b7 p95 14s \u00b7 $0.0019 per answer"
+    },
+    {
+      "value": "88%",
+      "label": "Answers with every figure verified",
+      "detail": "Each number matched to a cited passage, XBRL fact or calculation"
+    },
+    {
+      "value": "50/50",
+      "label": "Golden questions where the evidence needed reached the model",
+      "detail": "Hybrid search + XBRL facts, recall@8 on the retrieval cases"
+    },
+    {
+      "value": "90%",
+      "label": "Retrieval recall@8 on filing text alone",
+      "detail": "Vector + full-text search fused with RRF, cross-encoder vote"
+    }
+  ]
+}

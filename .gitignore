@@ -10,10 +10,19 @@ __pycache__/
 # Environment variables
 .env
 
-# Generated / large binary artifacts
+# Generated / large binary artifacts (all runtime data lives in data/)
+data/
 bm25_index.pkl
 chroma_db/
 extracted_text/
+*.db
+*.db-shm
+*.db-wal
+
+# Tooling caches
+.mypy_cache/
+.ruff_cache/
+.pytest_cache/
 
 # Design / specification documents (local reference only)
 Financial_RAG_Project_Spec.md
@@ -46,3 +55,9 @@ lerna-debug.log*
 *.njsproj
 *.sln
 *.sw?
+
+# Database backups
+backups/
+
+# QA: raw SEC JSON cached by evals/golden_audit.py
+backend/evals/results/sec_cache/

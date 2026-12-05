@@ -1,0 +1,33 @@
+{
+  "short_paragraphs.html": {
+    "status": "failed",
+    "error": "No text could be extracted from this file.",
+    "chunks": 0,
+    "has_sentinel": false,
+    "script_text_kept": false,
+    "tags_kept": false,
+    "sample": ""
+  },
+  "normal_paragraphs.html": {
+    "status": "ready",
+    "error": null,
+    "chunks": 1,
+    "has_sentinel": true,
+    "script_text_kept": false,
+    "tags_kept": false,
+    "sample": "normal paragraphs \u00b7 Document \u00b7 Board memo\nOur quarterly revenue grew twelve percent compared with the prior year, driven by strong demand for services and higher subscription renewals across every region we operate in.\n\nOur quarterly revenue grew twelve percent compared with the prior year, driven b"
+  },
+  "plain_short.txt": {
+    "status": "ready",
+    "error": null,
+    "chunks": 1,
+    "has_sentinel": false,
+    "script_text_kept": false,
+    "tags_kept": false,
+    "sample": "plain short \u00b7 Document \u00b7 Document\nRevenue grew.\n\nEnd."
+  },
+  "cleanup": {
+    "threads": 0,
+    "documents": 3
+  }
+}

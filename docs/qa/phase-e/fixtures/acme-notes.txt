@@ -1,0 +1,6 @@
+Acme Widgets Ltd. internal research note (fictional company, created for QA testing)
+
+Acme Widgets reported fiscal 2025 revenue of $12.4 million, up from $10.1 million in fiscal 2024.
+The growth was driven by the launch of the Model Z widget line in the second quarter.
+
+Acme's operating income was $1.9 million in fiscal 2025. The company has 84 employees and is headquartered in Leeds.

@@ -1,0 +1,99 @@
+=== GET /
+HTTP/1.1 200 OK
+server: uvicorn
+cache-control: no-cache
+content-type: text/html; charset=utf-8
+accept-ranges: bytes
+content-length: 2260
+last-modified: Fri, 04 Dec 2026 19:40:09 GMT
+etag: "ae87d712bf3910b193c34cfc613b161a"
+vary: Origin
+x-request-id: 4fcb11ac082c
+x-content-type-options: nosniff
+referrer-policy: strict-origin-when-cross-origin
+x-frame-options: DENY
+permissions-policy: camera=(), microphone=(), geolocation=(), payment=()
+cross-origin-opener-policy: same-origin
+content-security-policy: default-src 'self'; script-src 'self' 'sha256-gIhTc6v/iVWTvrJSvdlOCS+d9gg7rVxUuVyCniyO5GQ='; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; font-src 'self' data:; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'; frame-ancestors 'none'
+
+=== GET /api/v1/companies
+HTTP/1.1 200 OK
+server: uvicorn
+content-length: 2578
+content-type: application/json
+vary: Origin
+x-request-id: b27ed2f38fa7
+x-content-type-options: nosniff
+referrer-policy: strict-origin-when-cross-origin
+x-frame-options: DENY
+permissions-policy: camera=(), microphone=(), geolocation=(), payment=()
+cross-origin-opener-policy: same-origin
+content-security-policy: default-src 'self'; script-src 'self' 'sha256-gIhTc6v/iVWTvrJSvdlOCS+d9gg7rVxUuVyCniyO5GQ='; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; font-src 'self' data:; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'; frame-ancestors 'none'
+
+=== GET /api/v1/nope
+HTTP/1.1 404 Not Found
+server: uvicorn
+content-length: 80
+content-type: application/json
+vary: Origin
+x-request-id: 43caeafc247a
+x-content-type-options: nosniff
+referrer-policy: strict-origin-when-cross-origin
+x-frame-options: DENY
+permissions-policy: camera=(), microphone=(), geolocation=(), payment=()
+cross-origin-opener-policy: same-origin
+content-security-policy: default-src 'self'; script-src 'self' 'sha256-gIhTc6v/iVWTvrJSvdlOCS+d9gg7rVxUuVyCniyO5GQ='; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; font-src 'self' data:; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'; frame-ancestors 'none'
+
+=== GET /docs
+HTTP/1.1 200 OK
+server: uvicorn
+content-length: 1009
+content-type: text/html; charset=utf-8
+vary: Origin
+x-request-id: e34361e8794c
+x-content-type-options: nosniff
+referrer-policy: strict-origin-when-cross-origin
+x-frame-options: DENY
+permissions-policy: camera=(), microphone=(), geolocation=(), payment=()
+cross-origin-opener-policy: same-origin
+
+=== GET /assets/nope.js
+HTTP/1.1 404 Not Found
+server: uvicorn
+content-length: 80
+content-type: application/json
+vary: Origin
+x-request-id: 4bcd6749701b
+x-content-type-options: nosniff
+referrer-policy: strict-origin-when-cross-origin
+x-frame-options: DENY
+permissions-policy: camera=(), microphone=(), geolocation=(), payment=()
+cross-origin-opener-policy: same-origin
+content-security-policy: default-src 'self'; script-src 'self' 'sha256-gIhTc6v/iVWTvrJSvdlOCS+d9gg7rVxUuVyCniyO5GQ='; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; font-src 'self' data:; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'; frame-ancestors 'none'
+
+=== POST /api/v1/sessions/x/query (404 json)
+HTTP/1.1 404 Not Found
+server: uvicorn
+content-length: 94
+content-type: application/json
+vary: Origin
+x-request-id: d19f4e890ae4
+x-content-type-options: nosniff
+referrer-policy: strict-origin-when-cross-origin
+x-frame-options: DENY
+permissions-policy: camera=(), microphone=(), geolocation=(), payment=()
+cross-origin-opener-policy: same-origin
+content-security-policy: default-src 'self'; script-src 'self' 'sha256-gIhTc6v/iVWTvrJSvdlOCS+d9gg7rVxUuVyCniyO5GQ='; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; font-src 'self' data:; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'; frame-ancestors 'none'
+
+=== CORS evil origin
+access-control-allow-credentials: true
+access-control-expose-headers: X-Request-ID
+(none above = no ACAO for evil origin)
+=== CORS preflight allowed origin
+HTTP/1.1 200 OK
+vary: Origin, Access-Control-Request-Method, Access-Control-Request-Headers, Access-Control-Request-Private-Network
+access-control-allow-methods: GET, POST, PUT, DELETE, OPTIONS
+access-control-max-age: 600
+access-control-allow-headers: Accept, Accept-Language, Authorization, Content-Language, Content-Type, X-Request-ID
+access-control-allow-credentials: true
+access-control-allow-origin: http://localhost:3000

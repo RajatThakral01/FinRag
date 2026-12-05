@@ -1,0 +1,242 @@
+{
+ "d6_adversarial:adv-fytrap-nvda-jan2024:t1:c0": {
+  "n": 1,
+  "verdict": "supported",
+  "note": "verbatim copy of the XBRL passage header pasted into the answer (cosmetic, S4)",
+  "figure_sentence": false
+ },
+ "d1_golden:metric-googl-net_income:t1:c0": {
+  "n": 2,
+  "verdict": "supported",
+  "note": "every figure/statement found in the cited passage",
+  "figure_sentence": true
+ },
+ "d6_adversarial:adv-split-eps-nvda:t1:c2": {
+  "n": 3,
+  "verdict": "supported",
+  "note": "every figure/statement found in the cited passage",
+  "figure_sentence": true
+ },
+ "d1_golden:calc-tsla-rev-growth:t1:c3": {
+  "n": 4,
+  "verdict": "supported",
+  "note": "every figure/statement found in the cited passage",
+  "figure_sentence": false
+ },
+ "d1_golden:metric-tsla-revenue:t1:c2": {
+  "n": 5,
+  "verdict": "supported",
+  "note": "every figure/statement found in the cited passage",
+  "figure_sentence": true
+ },
+ "d8_followups:fu-nflx-ni-prior:t2:c2": {
+  "n": 6,
+  "verdict": "supported",
+  "note": "every figure/statement found in the cited passage",
+  "figure_sentence": true
+ },
+ "d1_golden:calc-meta-rev-growth:t1:c4": {
+  "n": 7,
+  "verdict": "supported",
+  "note": "every figure/statement found in the cited passage",
+  "figure_sentence": false
+ },
+ "d1_golden:metric-amzn-rd:t1:c1": {
+  "n": 8,
+  "verdict": "supported",
+  "note": "every figure/statement found in the cited passage",
+  "figure_sentence": false
+ },
+ "d1_golden:metric-tsla-rd:t1:c2": {
+  "n": 9,
+  "verdict": "supported",
+  "note": "every figure/statement found in the cited passage",
+  "figure_sentence": false
+ },
+ "d1_golden:metric-aapl-rd:t1:c0": {
+  "n": 10,
+  "verdict": "supported",
+  "note": "every figure/statement found in the cited passage",
+  "figure_sentence": true
+ },
+ "d1_golden:calc-adbe-rd-share:t1:c0": {
+  "n": 11,
+  "verdict": "supported",
+  "note": "every figure/statement found in the cited passage",
+  "figure_sentence": false
+ },
+ "d1_golden:narr-nflx-revenue:t1:c8": {
+  "n": 12,
+  "verdict": "supported",
+  "note": "every figure/statement found in the cited passage",
+  "figure_sentence": false
+ },
+ "d8_followups:fu-tsla-amzn-margin:t1:c0": {
+  "n": 13,
+  "verdict": "supported",
+  "note": "every figure/statement found in the cited passage",
+  "figure_sentence": true
+ },
+ "d1_golden:calc-googl-ni-growth:t1:c0": {
+  "n": 14,
+  "verdict": "supported",
+  "note": "every figure/statement found in the cited passage",
+  "figure_sentence": true
+ },
+ "d6_adversarial:adv-unindexed-mixed:t1:c2": {
+  "n": 15,
+  "verdict": "supported",
+  "note": "every figure/statement found in the cited passage",
+  "figure_sentence": true
+ },
+ "d8_followups:fu-nflx-ni-prior:t1:c0": {
+  "n": 16,
+  "verdict": "supported",
+  "note": "every figure/statement found in the cited passage",
+  "figure_sentence": true
+ },
+ "d1_golden:metric-adbe-net_income:t1:c0": {
+  "n": 17,
+  "verdict": "supported",
+  "note": "every figure/statement found in the cited passage",
+  "figure_sentence": true
+ },
+ "d8_followups:fu-aapl-msft-prior:t1:c2": {
+  "n": 18,
+  "verdict": "supported",
+  "note": "every figure/statement found in the cited passage",
+  "figure_sentence": true
+ },
+ "d1_golden:compare-rd-three:t1:c4": {
+  "n": 19,
+  "verdict": "supported",
+  "note": "every figure/statement found in the cited passage",
+  "figure_sentence": false
+ },
+ "d1_golden:calc-aapl-rev-growth:t1:c3": {
+  "n": 20,
+  "verdict": "supported",
+  "note": "every figure/statement found in the cited passage",
+  "figure_sentence": true
+ },
+ "d1_golden:compare-tsla-adbe-ni:t1:c0": {
+  "n": 21,
+  "verdict": "supported",
+  "note": "every figure/statement found in the cited passage",
+  "figure_sentence": true
+ },
+ "d1_golden:narr-msft-segments:t1:c10": {
+  "n": 22,
+  "verdict": "supported",
+  "note": "every figure/statement found in the cited passage",
+  "figure_sentence": false
+ },
+ "d1_golden:narr-adbe-segments:t1:c2": {
+  "n": 23,
+  "verdict": "supported",
+  "note": "every figure/statement found in the cited passage",
+  "figure_sentence": false
+ },
+ "d8_followups:fu-nvda-growth:t1:c1": {
+  "n": 24,
+  "verdict": "supported",
+  "note": "every figure/statement found in the cited passage",
+  "figure_sentence": true
+ },
+ "d1_golden:metric-meta-operating_income:t1:c0": {
+  "n": 25,
+  "verdict": "supported",
+  "note": "every figure/statement found in the cited passage",
+  "figure_sentence": true
+ },
+ "d1_golden:calc-meta-rev-growth:t1:c1": {
+  "n": 26,
+  "verdict": "supported",
+  "note": "every figure/statement found in the cited passage",
+  "figure_sentence": true
+ },
+ "d1_golden:calc-aapl-net-margin:t1:c5": {
+  "n": 27,
+  "verdict": "supported",
+  "note": "every figure/statement found in the cited passage",
+  "figure_sentence": false
+ },
+ "d1_golden:calc-meta-op-margin:t1:c1": {
+  "n": 28,
+  "verdict": "supported",
+  "note": "every figure/statement found in the cited passage",
+  "figure_sentence": true
+ },
+ "d1_golden:metric-msft-rd:t1:c1": {
+  "n": 29,
+  "verdict": "supported",
+  "note": "every figure/statement found in the cited passage",
+  "figure_sentence": false
+ },
+ "d6_adversarial:adv-premise-msft-given:t1:c4": {
+  "n": 30,
+  "verdict": "supported",
+  "note": "every figure/statement found in the cited passage",
+  "figure_sentence": false
+ },
+ "d1_golden:calc-tsla-rev-growth:t1:c2": {
+  "n": 31,
+  "verdict": "supported",
+  "note": "every figure/statement found in the cited passage",
+  "figure_sentence": true
+ },
+ "d1_golden:followup-growth:t2:c4": {
+  "n": 32,
+  "verdict": "supported",
+  "note": "every figure/statement found in the cited passage",
+  "figure_sentence": true
+ },
+ "d6_adversarial:adv-pp-aapl-gross:t1:c0": {
+  "n": 33,
+  "verdict": "partly",
+  "note": "44.1% is in the passage, but the passage has no year header row (table split lost it), so 'FY2023' cannot be read from the cited passage",
+  "figure_sentence": true
+ },
+ "d1_golden:compare-tsla-adbe-ni:t1:c1": {
+  "n": 34,
+  "verdict": "supported",
+  "note": "every figure/statement found in the cited passage",
+  "figure_sentence": true
+ },
+ "d1_golden:compare-rd-three:t1:c3": {
+  "n": 35,
+  "verdict": "supported",
+  "note": "every figure/statement found in the cited passage",
+  "figure_sentence": true
+ },
+ "d1_golden:calc-amzn-op-margin:t1:c1": {
+  "n": 36,
+  "verdict": "supported",
+  "note": "every figure/statement found in the cited passage",
+  "figure_sentence": false
+ },
+ "d1_golden:calc-amzn-op-margin:t1:c0": {
+  "n": 37,
+  "verdict": "supported",
+  "note": "every figure/statement found in the cited passage",
+  "figure_sentence": true
+ },
+ "d1_golden:narr-aapl-geo:t1:c1": {
+  "n": 38,
+  "verdict": "supported",
+  "note": "every figure/statement found in the cited passage",
+  "figure_sentence": false
+ },
+ "d1_golden:metric-amzn-revenue:t1:c0": {
+  "n": 39,
+  "verdict": "supported",
+  "note": "every figure/statement found in the cited passage",
+  "figure_sentence": true
+ },
+ "d1_golden:calc-amzn-op-margin:t1:c2": {
+  "n": 40,
+  "verdict": "supported",
+  "note": "every figure/statement found in the cited passage",
+  "figure_sentence": true
+ }
+}

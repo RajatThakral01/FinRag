@@ -1,0 +1,354 @@
+{
+  "base": "http://localhost:8041",
+  "passed": 40,
+  "total": 44,
+  "results": [
+    {
+      "id": "F3-01p",
+      "name": "production headers on /",
+      "pass": true,
+      "actual": {
+        "strict-transport-security": "max-age=31536000; includeSubDomains",
+        "content-security-policy": "default-src 'self'; script-src 'self' 'sha256-gIhTc6v/iVWTvrJSvdlOCS+d9gg7rVxUuVyCniyO5GQ='; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; font-src 'self' data:; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'; frame-ancestors 'none'",
+        "x-frame-options": "DENY",
+        "x-content-type-options": "nosniff"
+      }
+    },
+    {
+      "id": "F3-01p",
+      "name": "production headers on /api/v1/companies",
+      "pass": true,
+      "actual": {
+        "strict-transport-security": "max-age=31536000; includeSubDomains",
+        "content-security-policy": "default-src 'self'; script-src 'self' 'sha256-gIhTc6v/iVWTvrJSvdlOCS+d9gg7rVxUuVyCniyO5GQ='; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; font-src 'self' data:; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'; frame-ancestors 'none'",
+        "x-frame-options": "DENY",
+        "x-content-type-options": "nosniff"
+      }
+    },
+    {
+      "id": "F3-01p",
+      "name": "production headers on /api/v1/nope",
+      "pass": true,
+      "actual": {
+        "strict-transport-security": "max-age=31536000; includeSubDomains",
+        "content-security-policy": "default-src 'self'; script-src 'self' 'sha256-gIhTc6v/iVWTvrJSvdlOCS+d9gg7rVxUuVyCniyO5GQ='; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; font-src 'self' data:; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'; frame-ancestors 'none'",
+        "x-frame-options": "DENY",
+        "x-content-type-options": "nosniff"
+      }
+    },
+    {
+      "id": "F3-13p",
+      "name": "production cookie: Secure, HttpOnly, SameSite=Lax",
+      "pass": true,
+      "actual": [
+        "httponly",
+        "max-age=31536000",
+        "path=/",
+        "samesite=lax",
+        "secure"
+      ]
+    },
+    {
+      "id": "F3-05a",
+      "name": "a non-listed stranger registering first does NOT become admin when ADMIN_EMAILS is set",
+      "pass": false,
+      "actual": {
+        "status": 201,
+        "role": "admin"
+      }
+    },
+    {
+      "id": "F3-05b",
+      "name": "ADMIN_EMAILS account becomes admin",
+      "pass": true,
+      "actual": {
+        "status": 201,
+        "role": "admin"
+      }
+    },
+    {
+      "id": "F3-05c",
+      "name": "later accounts are plain users",
+      "pass": true,
+      "actual": {
+        "u1": "user",
+        "u2": "user"
+      }
+    },
+    {
+      "id": "F3-05d",
+      "name": "re-register while signed in -> 409",
+      "pass": true,
+      "actual": 409
+    },
+    {
+      "id": "F3-05e",
+      "name": "password under 8 chars -> 422",
+      "pass": true,
+      "actual": 422
+    },
+    {
+      "id": "F3-05f",
+      "name": "duplicate email (case-insensitive) -> 409",
+      "pass": true,
+      "actual": 409
+    },
+    {
+      "id": "F3-05",
+      "name": "anonymous: GET /admin/metrics -> 403",
+      "pass": true,
+      "actual": {
+        "status": 403,
+        "code": "forbidden"
+      }
+    },
+    {
+      "id": "F3-05",
+      "name": "anonymous: POST /jobs/999999/retry -> 403",
+      "pass": true,
+      "actual": {
+        "status": 403,
+        "code": "forbidden"
+      }
+    },
+    {
+      "id": "F3-05",
+      "name": "anonymous: POST /companies (add INTC) -> 403",
+      "pass": true,
+      "actual": {
+        "status": 403,
+        "code": "forbidden"
+      }
+    },
+    {
+      "id": "F3-05",
+      "name": "anonymous: DELETE /companies/ZZZZQ -> 403",
+      "pass": true,
+      "actual": {
+        "status": 403,
+        "code": "forbidden"
+      }
+    },
+    {
+      "id": "F3-05",
+      "name": "anonymous: DELETE /companies/AAPL -> 403",
+      "pass": true,
+      "actual": {
+        "status": 403,
+        "code": "forbidden"
+      }
+    },
+    {
+      "id": "F3-05",
+      "name": "anonymous: POST feature (own or other thread) -> 403",
+      "pass": true,
+      "actual": {
+        "status": 403,
+        "code": "forbidden"
+      }
+    },
+    {
+      "id": "F3-05",
+      "name": "non-admin account: GET /admin/metrics -> 403",
+      "pass": true,
+      "actual": {
+        "status": 403,
+        "code": "forbidden"
+      }
+    },
+    {
+      "id": "F3-05",
+      "name": "non-admin account: POST /jobs/999999/retry -> 403",
+      "pass": true,
+      "actual": {
+        "status": 403,
+        "code": "forbidden"
+      }
+    },
+    {
+      "id": "F3-05",
+      "name": "non-admin account: POST /companies (add INTC) -> 403",
+      "pass": true,
+      "actual": {
+        "status": 403,
+        "code": "forbidden"
+      }
+    },
+    {
+      "id": "F3-05",
+      "name": "non-admin account: DELETE /companies/ZZZZQ -> 403",
+      "pass": true,
+      "actual": {
+        "status": 403,
+        "code": "forbidden"
+      }
+    },
+    {
+      "id": "F3-05",
+      "name": "non-admin account: DELETE /companies/AAPL -> 403",
+      "pass": true,
+      "actual": {
+        "status": 403,
+        "code": "forbidden"
+      }
+    },
+    {
+      "id": "F3-05",
+      "name": "non-admin account: POST feature (own or other thread) -> 403",
+      "pass": true,
+      "actual": {
+        "status": 403,
+        "code": "forbidden"
+      }
+    },
+    {
+      "id": "F3-05",
+      "name": "AAPL still indexed after non-admin delete attempts",
+      "pass": true,
+      "actual": ""
+    },
+    {
+      "id": "F3-05",
+      "name": "admin: GET /admin/metrics -> 200",
+      "pass": true,
+      "actual": 200
+    },
+    {
+      "id": "F3-05",
+      "name": "admin: DELETE unknown company -> 404",
+      "pass": true,
+      "actual": 404
+    },
+    {
+      "id": "F3-05",
+      "name": "admin: retry unknown job -> 404",
+      "pass": true,
+      "actual": 404
+    },
+    {
+      "id": "F3-05",
+      "name": "admin cannot feature another user's thread (404)",
+      "pass": true,
+      "actual": 404
+    },
+    {
+      "id": "F3-05",
+      "name": "admin can feature own thread",
+      "pass": true,
+      "actual": 200
+    },
+    {
+      "id": "F3-04a",
+      "name": "API key format and entropy",
+      "pass": true,
+      "actual": {
+        "prefix_len": 12,
+        "key_len": 47
+      }
+    },
+    {
+      "id": "F3-04b",
+      "name": "U2 does not see U1's keys",
+      "pass": true,
+      "actual": 0
+    },
+    {
+      "id": "F3-04c",
+      "name": "U2 cannot delete U1's key",
+      "pass": true,
+      "actual": 404
+    },
+    {
+      "id": "F3-04d",
+      "name": "key authenticates as U1",
+      "pass": true,
+      "actual": 200
+    },
+    {
+      "id": "F3-04e",
+      "name": "U1's key cannot read U2's thread",
+      "pass": true,
+      "actual": 404
+    },
+    {
+      "id": "F3-04f",
+      "name": "non-admin key cannot read /admin/metrics",
+      "pass": true,
+      "actual": 403
+    },
+    {
+      "id": "F3-04g",
+      "name": "bogus bearer frk_AAAA\u2026 -> 401",
+      "pass": true,
+      "actual": 401
+    },
+    {
+      "id": "F3-04g",
+      "name": "bogus bearer not-a-ke\u2026 -> 401",
+      "pass": true,
+      "actual": 401
+    },
+    {
+      "id": "F3-04g",
+      "name": "bogus bearer frk_\u2026 -> 401",
+      "pass": true,
+      "actual": 401
+    },
+    {
+      "id": "F3-04h",
+      "name": "revoked key -> 401",
+      "pass": true,
+      "actual": 401
+    },
+    {
+      "id": "F3-13e",
+      "name": "cookie captured before logout no longer authenticates the account",
+      "pass": false,
+      "actual": {
+        "email_after_logout": "u1@qa.example"
+      }
+    },
+    {
+      "id": "F3-13f",
+      "name": "login issues a fresh token (differs from the pre-logout one)",
+      "pass": false,
+      "actual": {
+        "status": 200,
+        "same_token": true
+      }
+    },
+    {
+      "id": "F3-05g",
+      "name": "repeated wrong passwords are throttled (429 within 25 attempts)",
+      "pass": false,
+      "actual": {
+        "statuses": [
+          401
+        ],
+        "seconds": 0.84
+      }
+    },
+    {
+      "id": "F3-05h",
+      "name": "unknown email and wrong password give the same message",
+      "pass": true,
+      "actual": "Wrong email or password."
+    },
+    {
+      "id": "F3-06p",
+      "name": "upload over MAX_UPLOAD_MB=1 -> 413",
+      "pass": true,
+      "actual": {
+        "status": 413,
+        "code": "payload_too_large"
+      }
+    },
+    {
+      "id": "F5-prep",
+      "name": "account question answered on scratch",
+      "pass": true,
+      "actual": 200
+    }
+  ],
+  "note": "accounts are left in the scratch DB (dropped as a whole at the end)"
+}

@@ -1,0 +1,23 @@
+{
+  "statuses": [
+    200,
+    200,
+    200
+  ],
+  "codes": [
+    null,
+    null,
+    null
+  ],
+  "usage": {
+    "questions_today": 3,
+    "quota": 1,
+    "remaining": 0,
+    "cost_today_usd": 0.0076,
+    "resets_at": "2026-12-05T00:00:00+00:00"
+  },
+  "cleanup": {
+    "threads": 1,
+    "documents": 0
+  }
+}

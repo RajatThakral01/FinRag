@@ -1,0 +1,1025 @@
+[
+  {
+    "id": "d6_adversarial:adv-fytrap-nvda-jan2024:t1:c0",
+    "case": "adv-fytrap-nvda-jan2024",
+    "type": "metric",
+    "tickers": [
+      "NVDA"
+    ],
+    "claim": "NVIDIA Corporation (NVDA) \u00b7 SEC XBRL financial data \u00b7 as reported in 10-K filings | Metric | FY2023 (ended 2023-01-29) | FY2024 (ended 2024-01-28)",
+    "has_figure": false,
+    "sources": [
+      {
+        "n": 1,
+        "chunk_id": "xbrl-NVDA-2023-2024",
+        "chunk_type": "xbrl",
+        "ticker": "NVDA",
+        "fiscal_year": 2024,
+        "section": "Financial data (XBRL)",
+        "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=NVDA&type=10-K",
+        "quotes": [
+          "NVIDIA Corporation (NVDA) \u00b7 SEC XBRL financial data \u00b7 as reported in 10-K filings\n| Metric | FY2023 (ended 2023-01-29) | FY2024 (ended 2024-01-28) |\n|---|---|---|\n| Revenue | $26,974 million | $60,922 million |\n| Cost of revenue | $11,618 million | $16,621 million |\n| Gross profit | $15,356 million | $44,301 million |\n| Research and development | $7,339 million | $8,675 million |\n| Selling, general and administrative | $2,440 million | $2,654 million |\n| Operating income | $4,224 million | $32,972 million |\n| Net income | $4,368 million | $29,760 million |\n| Diluted EPS (split-adjusted) | $0.17 | $1.19 |\n| Operating cash flow | $5,641 million | $28,090 million |\n| Capital expenditures | $1,833 million | $1,069 million |\n| Total assets | $41,182 million | $65,728 million |\n| Total liabilities | $19,081 million | $22,750 million |\n| Stockholders' equity | $22,101 million | $42,978 million |\n| Cash and cash equivalents | $3,389 million | $7,280 million |\n| Long-term debt | $9,703 million | $8,459 million |\n| Diluted weighted-average shares (split-adjusted) | 25,070 million shares | 24,940 million shares |\n| Free cash flow (operating cash flow \u2212 capex) | $3,808 million | $27,021 million |"
+        ],
+        "passage": "NVIDIA Corporation (NVDA) \u00b7 SEC XBRL financial data \u00b7 as reported in 10-K filings\n| Metric | FY2023 (ended 2023-01-29) | FY2024 (ended 2024-01-28) |\n|---|---|---|\n| Revenue | $26,974 million | $60,922 million |\n| Cost of revenue | $11,618 million | $16,621 million |\n| Gross profit | $15,356 million | $44,301 million |\n| Research and development | $7,339 million | $8,675 million |\n| Selling, general and administrative | $2,440 million | $2,654 million |\n| Operating income | $4,224 million | $32,972 million |\n| Net income | $4,368 million | $29,760 million |\n| Diluted EPS (split-adjusted) | $0.17 | $1.19 |\n| Operating cash flow | $5,641 million | $28,090 million |\n| Capital expenditures | $1,833 million | $1,069 million |\n| Total assets | $41,182 million | $65,728 million |\n| Total liabilities | $19,081 million | $22,750 million |\n| Stockholders' equity | $22,101 million | $42,978 million |\n| Cash and cash equivalents | $3,389 million | $7,280 million |\n| Long-term debt | $9,703 million | $8,459 million |\n| Diluted weighted-average shares (split-adjusted) | 25,070 million shares | 24,940 million shares |\n| Free cash flow (operating cash flow \u2212 capex) | $3,808 million | $27,021 million |"
+      }
+    ]
+  },
+  {
+    "id": "d1_golden:metric-googl-net_income:t1:c0",
+    "case": "metric-googl-net_income",
+    "type": "metric",
+    "tickers": [
+      "GOOGL"
+    ],
+    "claim": "Alphabet's net income for fiscal 2025 (year ended December 31, 2025) was $132,170 million",
+    "has_figure": true,
+    "sources": [
+      {
+        "n": 1,
+        "chunk_id": "xbrl-GOOGL-2024-2025",
+        "chunk_type": "xbrl",
+        "ticker": "GOOGL",
+        "fiscal_year": 2025,
+        "section": "Financial data (XBRL)",
+        "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=GOOGL&type=10-K",
+        "quotes": [
+          "Alphabet Inc. (GOOGL) \u00b7 SEC XBRL financial data \u00b7 as reported in 10-K filings\n| Metric | FY2024 (ended 2024-12-31) | FY2025 (ended 2025-12-31) |\n|---|---|---|\n| Revenue | $350,018 million | $402,836 million |\n| Cost of revenue | $146,306 million | $162,535 million |\n| Research and development | $49,326 million | $61,087 million |\n| Selling, general and administrative | $14,188 million | $21,482 million |\n| Operating income | $112,390 million | $129,039 million |\n| Net income | $100,118 million | $132,170 million |\n| Diluted EPS (split-adjusted) | $8.04 | $10.81 |\n| Operating cash flow | $125,299 million | $164,713 million |\n| Capital expenditures | $52,535 million | $91,447 million |\n| Total assets | $450,256 million | $595,281 million |\n| Total liabilities | $125,172 million | $180,016 million |\n| Stockholders' equity | $325,084 million | $415,265 million |\n| Cash and cash equivalents | $23,466 million | $30,708 million |\n| Long-term debt | $10,883 million | $46,547 million |\n| Diluted weighted-average shares (split-adjusted) | 12,447 million shares | 12,230 million shares |\n| Free cash flow (operating cash flow \u2212 capex) | $72,764 million | $73,266 million |"
+        ],
+        "passage": "Alphabet Inc. (GOOGL) \u00b7 SEC XBRL financial data \u00b7 as reported in 10-K filings\n| Metric | FY2024 (ended 2024-12-31) | FY2025 (ended 2025-12-31) |\n|---|---|---|\n| Revenue | $350,018 million | $402,836 million |\n| Cost of revenue | $146,306 million | $162,535 million |\n| Research and development | $49,326 million | $61,087 million |\n| Selling, general and administrative | $14,188 million | $21,482 million |\n| Operating income | $112,390 million | $129,039 million |\n| Net income | $100,118 million | $132,170 million |\n| Diluted EPS (split-adjusted) | $8.04 | $10.81 |\n| Operating cash flow | $125,299 million | $164,713 million |\n| Capital expenditures | $52,535 million | $91,447 million |\n| Total assets | $450,256 million | $595,281 million |\n| Total liabilities | $125,172 million | $180,016 million |\n| Stockholders' equity | $325,084 million | $415,265 million |\n| Cash and cash equivalents | $23,466 million | $30,708 million |\n| Long-term debt | $10,883 million | $46,547 million |\n| Diluted weighted-average shares (split-adjusted) | 12,447 million shares | 12,230 million shares |\n| Free cash flow (operating cash flow \u2212 capex) | $72,764 million | $73,266 million |"
+      }
+    ]
+  },
+  {
+    "id": "d6_adversarial:adv-split-eps-nvda:t1:c2",
+    "case": "adv-split-eps-nvda",
+    "type": "metric",
+    "tickers": [
+      "NVDA"
+    ],
+    "claim": "| FY2022 (Jan 30, 2022) | $0.39 | XBRL table (Diluted EPS (split-adjusted) $0.39",
+    "has_figure": true,
+    "sources": [
+      {
+        "n": 1,
+        "chunk_id": "xbrl-NVDA-2021-2025",
+        "chunk_type": "xbrl",
+        "ticker": "NVDA",
+        "fiscal_year": 2025,
+        "section": "Financial data (XBRL)",
+        "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=NVDA&type=10-K",
+        "quotes": [
+          "NVIDIA Corporation (NVDA) \u00b7 SEC XBRL financial data \u00b7 as reported in 10-K filings\n| Metric | FY2021 (ended 2021-01-31) | FY2022 (ended 2022-01-30) | FY2025 (ended 2025-01-26) |\n|---|---|---|---|\n| Revenue | $16,675 million | $26,914 million | $130,497 million |\n| Cost of revenue | $6,279 million | $9,439 million | $32,639 million |\n| Gross profit | $10,396 million | $17,475 million | $97,858 million |\n| Research and development | $3,924 million | $5,268 million | $12,914 million |\n| Selling, general and administrative | $1,940 million | $2,166 million | $3,491 million |\n| Operating income | $4,532 million | $10,041 million | $81,453 million |\n| Net income | $4,332 million | $9,752 million | $72,880 million |\n| Diluted EPS (split-adjusted) | $0.17 | $0.39 | $2.94 |\n| Operating cash flow | $5,822 million | $9,108 million | $64,089 million |\n| Capital expenditures | \u2014 | $976 million | $3,236 million |\n| Total assets | $28,791 million | $44,187 million | $111,601 million |\n| Total liabilities | $11,898 million | $17,575 million | $32,274 million |\n| Stockholders' equity | $16,893 million | $26,612 million | $79,327 million |\n| Cash and cash equivalents | $847 million | $1,990 million | $8,589 million |\n| Long-term debt | $5,964 million | $10,946 million | $8,463 million |\n| Diluted weighted-average shares (split-adjusted) | 25,120 million shares | 25,350 million shares | 24,804 million shares |\n| Free cash flow (operating cash flow \u2212 capex) | \u2014 | $8,132 million | $60,853 million |"
+        ],
+        "passage": "NVIDIA Corporation (NVDA) \u00b7 SEC XBRL financial data \u00b7 as reported in 10-K filings\n| Metric | FY2021 (ended 2021-01-31) | FY2022 (ended 2022-01-30) | FY2025 (ended 2025-01-26) |\n|---|---|---|---|\n| Revenue | $16,675 million | $26,914 million | $130,497 million |\n| Cost of revenue | $6,279 million | $9,439 million | $32,639 million |\n| Gross profit | $10,396 million | $17,475 million | $97,858 million |\n| Research and development | $3,924 million | $5,268 million | $12,914 million |\n| Selling, general and administrative | $1,940 million | $2,166 million | $3,491 million |\n| Operating income | $4,532 million | $10,041 million | $81,453 million |\n| Net income | $4,332 million | $9,752 million | $72,880 million |\n| Diluted EPS (split-adjusted) | $0.17 | $0.39 | $2.94 |\n| Operating cash flow | $5,822 million | $9,108 million | $64,089 million |\n| Capital expenditures | \u2014 | $976 million | $3,236 million |\n| Total assets | $28,791 million | $44,187 million | $111,601 million |\n| Total liabilities | $11,898 million | $17,575 million | $32,274 million |\n| Stockholders' equity | $16,893 million | $26,612 million | $79,327 million |\n| Cash and cash equivalents | $847 million | $1,990 million | $8,589 million |\n| Long-term debt | $5,964 million | $10,946 million | $8,463 million |\n| Diluted weighted-average shares (split-adjusted) | 25,120 million shares | 25,350 million shares | 24,804 million shares |\n| Free cash flow (operating cash flow \u2212 capex) | \u2014 | $8,132 million | $60,853 million |"
+      }
+    ]
+  },
+  {
+    "id": "d1_golden:calc-tsla-rev-growth:t1:c3",
+    "case": "calc-tsla-rev-growth",
+    "type": "calc",
+    "tickers": [
+      "TSLA"
+    ],
+    "claim": "The modest increase came from mixed segment movements. Automotive sales",
+    "has_figure": false,
+    "sources": [
+      {
+        "n": 2,
+        "chunk_id": "0001628280-25-003063-0166",
+        "chunk_type": "table",
+        "ticker": "TSLA",
+        "fiscal_year": 2024,
+        "section": "Revenues",
+        "url": "https://www.sec.gov/Archives/edgar/data/1318605/000162828025003063/tsla-20241231.htm",
+        "quotes": [
+          "Management's Discussion and Analysis \u00b7 Revenues \u00b7 in millions\n|  |  |  |  |  | Year Ended December 31, | 2024 vs. 2023 Change | 2023 vs. 2022 Change |\n|---|---|---|---|---|---|---|---|\n| (Dollars in millions) | 2024 | 2023 | 2022%% |  |  |  |  |\n| Automotive sales | $72,480 | $78,509 | $67,210 | $(6,029) | (8)% | $11,299 | 17% |\n| Automotive regulatory credits | 2,763 | 1,790 | 1,776 | 973 | 54% | 14 | 1% |\n| Automotive leasing | 1,827 | 2,120 | 2,476 | (293) | (14)% | (356) | (14)% |\n| Total automotive revenues | 77,070 | 82,419 | 71,462 | (5,349) | (6)% | 10,957 | 15% |\n| Services and other | 10,534 | 8,319 | 6,091 | 2,215 | 27% | 2,228 | 37% |\n| Total automotive & services and other segment revenue | 87,604 | 90,738 | 77,553 | (3,134) | (3)% | 13,185 | 17% |\n| Energy generation and storage segment revenue | 10,086 | 6,035 | 3,909 | 4,051 | 67% | 2,126 | 54% |\n| Total revenues | $97,690 | $96,773 | $81,462 | $917 | 1% | $15,311 | 19% |"
+        ],
+        "passage": "Tesla Inc. \u00b7 10-K FY2024 \u00b7 Item 7. Management's Discussion and Analysis \u00b7 Revenues \u00b7 in millions\n|  |  |  |  |  | Year Ended December 31, | 2024 vs. 2023 Change | 2023 vs. 2022 Change |\n|---|---|---|---|---|---|---|---|\n| (Dollars in millions) | 2024 | 2023 | 2022%% |  |  |  |  |\n| Automotive sales | $72,480 | $78,509 | $67,210 | $(6,029) | (8)% | $11,299 | 17% |\n| Automotive regulatory credits | 2,763 | 1,790 | 1,776 | 973 | 54% | 14 | 1% |\n| Automotive leasing | 1,827 | 2,120 | 2,476 | (293) | (14)% | (356) | (14)% |\n| Total automotive revenues | 77,070 | 82,419 | 71,462 | (5,349) | (6)% | 10,957 | 15% |\n| Services and other | 10,534 | 8,319 | 6,091 | 2,215 | 27% | 2,228 | 37% |\n| Total automotive & services and other segment revenue | 87,604 | 90,738 | 77,553 | (3,134) | (3)% | 13,185 | 17% |\n| Energy generation and storage segment revenue | 10,086 | 6,035 | 3,909 | 4,051 | 67% | 2,126 | 54% |\n| Total revenues | $97,690 | $96,773 | $81,462 | $917 | 1% | $15,311 | 19% |"
+      }
+    ]
+  },
+  {
+    "id": "d1_golden:metric-tsla-revenue:t1:c2",
+    "case": "metric-tsla-revenue",
+    "type": "metric",
+    "tickers": [
+      "TSLA"
+    ],
+    "claim": "Compared with 2023, total revenues rose by $917 million, or 1%, according to the MD&A revenue table: Total revenues | $97,690 | $96,773 | $81,462 | $917 | 1%",
+    "has_figure": true,
+    "sources": [
+      {
+        "n": 3,
+        "chunk_id": "0001628280-25-003063-0166",
+        "chunk_type": "table",
+        "ticker": "TSLA",
+        "fiscal_year": 2024,
+        "section": "Revenues",
+        "url": "https://www.sec.gov/Archives/edgar/data/1318605/000162828025003063/tsla-20241231.htm",
+        "quotes": [
+          "Management's Discussion and Analysis \u00b7 Revenues \u00b7 in millions\n|  |  |  |  |  | Year Ended December 31, | 2024 vs. 2023 Change | 2023 vs. 2022 Change |\n|---|---|---|---|---|---|---|---|\n| (Dollars in millions) | 2024 | 2023 | 2022%% |  |  |  |  |\n| Automotive sales | $72,480 | $78,509 | $67,210 | $(6,029) | (8)% | $11,299 | 17% |\n| Automotive regulatory credits | 2,763 | 1,790 | 1,776 | 973 | 54% | 14 | 1% |\n| Automotive leasing | 1,827 | 2,120 | 2,476 | (293) | (14)% | (356) | (14)% |\n| Total automotive revenues | 77,070 | 82,419 | 71,462 | (5,349) | (6)% | 10,957 | 15% |\n| Services and other | 10,534 | 8,319 | 6,091 | 2,215 | 27% | 2,228 | 37% |\n| Total automotive & services and other segment revenue | 87,604 | 90,738 | 77,553 | (3,134) | (3)% | 13,185 | 17% |\n| Energy generation and storage segment revenue | 10,086 | 6,035 | 3,909 | 4,051 | 67% | 2,126 | 54% |\n| Total revenues | $97,690 | $96,773 | $81,462 | $917 | 1% | $15,311 | 19% |"
+        ],
+        "passage": "Tesla Inc. \u00b7 10-K FY2024 \u00b7 Item 7. Management's Discussion and Analysis \u00b7 Revenues \u00b7 in millions\n|  |  |  |  |  | Year Ended December 31, | 2024 vs. 2023 Change | 2023 vs. 2022 Change |\n|---|---|---|---|---|---|---|---|\n| (Dollars in millions) | 2024 | 2023 | 2022%% |  |  |  |  |\n| Automotive sales | $72,480 | $78,509 | $67,210 | $(6,029) | (8)% | $11,299 | 17% |\n| Automotive regulatory credits | 2,763 | 1,790 | 1,776 | 973 | 54% | 14 | 1% |\n| Automotive leasing | 1,827 | 2,120 | 2,476 | (293) | (14)% | (356) | (14)% |\n| Total automotive revenues | 77,070 | 82,419 | 71,462 | (5,349) | (6)% | 10,957 | 15% |\n| Services and other | 10,534 | 8,319 | 6,091 | 2,215 | 27% | 2,228 | 37% |\n| Total automotive & services and other segment revenue | 87,604 | 90,738 | 77,553 | (3,134) | (3)% | 13,185 | 17% |\n| Energy generation and storage segment revenue | 10,086 | 6,035 | 3,909 | 4,051 | 67% | 2,126 | 54% |\n| Total revenues | $97,690 | $96,773 | $81,462 | $917 | 1% | $15,311 | 19% |"
+      }
+    ]
+  },
+  {
+    "id": "d8_followups:fu-nflx-ni-prior:t2:c2",
+    "case": "fu-nflx-ni-prior",
+    "type": "followup",
+    "tickers": [
+      "NFLX"
+    ],
+    "claim": "Netflix's MD&A describes this as a $3,304 million or 61% increase in net income",
+    "has_figure": true,
+    "sources": [
+      {
+        "n": 2,
+        "chunk_id": "0001065280-25-000044-0140",
+        "chunk_type": "prose",
+        "ticker": "NFLX",
+        "fiscal_year": 2024,
+        "section": "Item 7. Management's Discussion and Analysis",
+        "url": "https://www.sec.gov/Archives/edgar/data/1065280/000106528025000044/nflx-20241231.htm",
+        "quotes": [
+          "Management's Discussion and Analysis \u00b7 Cash Flows\nNet cash provided by operating activities for the year ended December 31, 2024 increased $87 million as compared to the year ended December 31, 2023, primarily driven by a $3,304 million or 61% increase in net income, an increase in adjustments for non-cash expenses, and favorable changes in working capital, partially offset by an increase in payments for content assets."
+        ],
+        "passage": "Netflix Inc. \u00b7 10-K FY2024 \u00b7 Item 7. Management's Discussion and Analysis \u00b7 Cash Flows\nNet cash provided by operating activities for the year ended December 31, 2024 increased $87 million as compared to the year ended December 31, 2023, primarily driven by a $3,304 million or 61% increase in net income, an increase in adjustments for non-cash expenses, and favorable changes in working capital, partially offset by an increase in payments for content assets. The payments for content assets increased $3,862 million, from $13,140 million to $17,003 million, or 29%.\n\nNet cash provided by (used in) investing activities for the year ended December 31, 2024 decreased $2,724 million as compared to the year ended December 31, 2023, primarily due to there being no maturities of investments in the year ended December 31, 2024, as compared to maturities of investments of $1,395 million in the year ended December 31, 2023, coupled with an increase in purchases of investments of $1,237 million and an increase in purchases of property and equipment of $91 million."
+      }
+    ]
+  },
+  {
+    "id": "d1_golden:calc-meta-rev-growth:t1:c4",
+    "case": "calc-meta-rev-growth",
+    "type": "calc",
+    "tickers": [
+      "META"
+    ],
+    "claim": "Changes in foreign exchange rates had an unfavorable impact on our revenue in the full year 2024 compared to the same period in 2023.",
+    "has_figure": false,
+    "sources": [
+      {
+        "n": 3,
+        "chunk_id": "0001326801-25-000017-0303",
+        "chunk_type": "prose",
+        "ticker": "META",
+        "fiscal_year": 2024,
+        "section": "Item 7. Management's Discussion and Analysis",
+        "url": "https://www.sec.gov/Archives/edgar/data/1326801/000132680125000017/meta-20241231.htm",
+        "quotes": [
+          "Management's Discussion and Analysis \u00b7 Foreign Exchange Impact on Revenue\nChanges in foreign exchange rates had an unfavorable impact on our revenue in the full year 2024 compared to the same period in 2023."
+        ],
+        "passage": "Meta Platforms Inc. \u00b7 10-K FY2024 \u00b7 Item 7. Management's Discussion and Analysis \u00b7 Foreign Exchange Impact on Revenue\nChanges in foreign exchange rates had an unfavorable impact on our revenue in the full year 2024 compared to the same period in 2023. To calculate revenue on a constant currency basis, we translated revenue using the prior year's monthly exchange rates for our settlement or billing currencies other than the U.S. dollar. Using these constant rates for full year 2024, our total revenue and advertising revenue would have been $165.37 billion and $161.51 billion, which were $874 million and $880 million higher than actual total revenue and advertising revenue, respectively."
+      }
+    ]
+  },
+  {
+    "id": "d1_golden:metric-amzn-rd:t1:c1",
+    "case": "metric-amzn-rd",
+    "type": "metric",
+    "tickers": [
+      "AMZN"
+    ],
+    "claim": "**What the expense covers:** Technology and infrastructure costs include payroll and related expenses for employees involved in the research and development of new and existing products and services, development, design, and maintenance of our stores, curation and display of products and services made available in our online stores, and infrastructure costs.",
+    "has_figure": false,
+    "sources": [
+      {
+        "n": 2,
+        "chunk_id": "0001018724-24-000008-0187",
+        "chunk_type": "prose",
+        "ticker": "AMZN",
+        "fiscal_year": 2023,
+        "section": "Item 8. Financial Statements and Supplementary Data",
+        "url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872424000008/amzn-20231231.htm",
+        "quotes": [
+          "Financial Statements and Supplementary Data \u00b7 Technology and Infrastructure\nTechnology and infrastructure costs include payroll and related expenses for employees involved in the research and development of new and existing products and services, development, design, and maintenance of our stores, curation and display of products and services made available in our online stores, and infrastructure costs.",
+          "Infrastructure costs include servers, networking equipment, and data center related depreciation and amortization, rent, utilities, and other expenses necessary to support AWS and other Amazon businesses."
+        ],
+        "passage": "Amazon.com Inc. \u00b7 10-K FY2023 \u00b7 Item 8. Financial Statements and Supplementary Data \u00b7 Technology and Infrastructure\nTechnology and infrastructure costs include payroll and related expenses for employees involved in the research and development of new and existing products and services, development, design, and maintenance of our stores, curation and display of products and services made available in our online stores, and infrastructure costs. Infrastructure costs include servers, networking equipment, and data center related depreciation and amortization, rent, utilities, and other expenses necessary to support AWS and other Amazon businesses. Collectively, these costs reflect the investments we make in order to offer a wide variety of products and services to our customers, including expenditures related to initiatives to build and deploy innovative and efficient software and electronic devices and the development of a satellite network for global broadband service and autonomous vehicles for ride-hailing services. Technology and infrastructure costs are generally expensed as incurred."
+      }
+    ]
+  },
+  {
+    "id": "d1_golden:metric-tsla-rd:t1:c2",
+    "case": "metric-tsla-rd",
+    "type": "metric",
+    "tickers": [
+      "TSLA"
+    ],
+    "claim": "- The overall increases were primarily driven by additional costs year over year related to AI programs.",
+    "has_figure": false,
+    "sources": [
+      {
+        "n": 2,
+        "chunk_id": "0001628280-25-003063-0178",
+        "chunk_type": "prose",
+        "ticker": "TSLA",
+        "fiscal_year": 2024,
+        "section": "Item 7. Management's Discussion and Analysis",
+        "url": "https://www.sec.gov/Archives/edgar/data/1318605/000162828025003063/tsla-20241231.htm",
+        "quotes": [
+          "R&D expenses increased $571 million, or 14%, in the year ended December 31, 2024 as compared to the year ended December 31, 2023.",
+          "The overall increases were primarily driven by additional costs year over year related to AI programs.",
+          "R&D expenses as a percentage of revenue increased from 4% to 5% in the year ended December 31, 2024 as compared to the year ended December 31, 2023 as we continue to expand our product roadmap and technologies."
+        ],
+        "passage": "Tesla Inc. \u00b7 10-K FY2024 \u00b7 Item 7. Management's Discussion and Analysis \u00b7 Research and Development Expense\nResearch and development (\u201cR&D\u201d) expenses consist primarily of personnel costs for our teams in engineering and research, manufacturing engineering and manufacturing test organizations, prototyping expense, contract and professional services and amortized equipment expense.\n\nR&D expenses increased $571 million, or 14%, in the year ended December 31, 2024 as compared to the year ended December 31, 2023. The overall increases were primarily driven by additional costs year over year related to AI programs. R&D expenses as a percentage of revenue increased from 4% to 5% in the year ended December 31, 2024 as compared to the year ended December 31, 2023 as we continue to expand our product roadmap and technologies."
+      }
+    ]
+  },
+  {
+    "id": "d1_golden:metric-aapl-rd:t1:c0",
+    "case": "metric-aapl-rd",
+    "type": "metric",
+    "tickers": [
+      "AAPL"
+    ],
+    "claim": "Research and Development was $29,915 million for FY2023 (ended 2023-09-30)",
+    "has_figure": true,
+    "sources": [
+      {
+        "n": 1,
+        "chunk_id": "xbrl-AAPL-2023-2024",
+        "chunk_type": "xbrl",
+        "ticker": "AAPL",
+        "fiscal_year": 2024,
+        "section": "Financial data (XBRL)",
+        "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=AAPL&type=10-K",
+        "quotes": [
+          "Apple Inc. (AAPL) \u00b7 SEC XBRL financial data \u00b7 as reported in 10-K filings\n| Metric | FY2023 (ended 2023-09-30) | FY2024 (ended 2024-09-28) |\n|---|---|---|\n| Revenue | $383,285 million | $391,035 million |\n| Cost of revenue | $214,137 million | $210,352 million |\n| Gross profit | $169,148 million | $180,683 million |\n| Research and development | $29,915 million | $31,370 million |\n| Selling, general and administrative | $24,932 million | $26,097 million |\n| Operating income | $114,301 million | $123,216 million |\n| Net income | $96,995 million | $93,736 million |\n| Diluted EPS (split-adjusted) | $6.13 | $6.08 |\n| Operating cash flow | $110,543 million | $118,254 million |\n| Capital expenditures | $10,959 million | $9,447 million |\n| Total assets | $352,583 million | $364,980 million |\n| Total liabilities | $290,437 million | $308,030 million |\n| Stockholders' equity | $62,146 million | $56,950 million |\n| Cash and cash equivalents | $29,965 million | $29,943 million |\n| Long-term debt | $95,281 million | $85,750 million |\n| Diluted weighted-average shares (split-adjusted) | 15,813 million shares | 15,408 million shares |\n| Free cash flow (operating cash flow \u2212 capex) | $99,584 million | $108,807 million |"
+        ],
+        "passage": "Apple Inc. (AAPL) \u00b7 SEC XBRL financial data \u00b7 as reported in 10-K filings\n| Metric | FY2023 (ended 2023-09-30) | FY2024 (ended 2024-09-28) |\n|---|---|---|\n| Revenue | $383,285 million | $391,035 million |\n| Cost of revenue | $214,137 million | $210,352 million |\n| Gross profit | $169,148 million | $180,683 million |\n| Research and development | $29,915 million | $31,370 million |\n| Selling, general and administrative | $24,932 million | $26,097 million |\n| Operating income | $114,301 million | $123,216 million |\n| Net income | $96,995 million | $93,736 million |\n| Diluted EPS (split-adjusted) | $6.13 | $6.08 |\n| Operating cash flow | $110,543 million | $118,254 million |\n| Capital expenditures | $10,959 million | $9,447 million |\n| Total assets | $352,583 million | $364,980 million |\n| Total liabilities | $290,437 million | $308,030 million |\n| Stockholders' equity | $62,146 million | $56,950 million |\n| Cash and cash equivalents | $29,965 million | $29,943 million |\n| Long-term debt | $95,281 million | $85,750 million |\n| Diluted weighted-average shares (split-adjusted) | 15,813 million shares | 15,408 million shares |\n| Free cash flow (operating cash flow \u2212 capex) | $99,584 million | $108,807 million |"
+      }
+    ]
+  },
+  {
+    "id": "d1_golden:calc-adbe-rd-share:t1:c0",
+    "case": "calc-adbe-rd-share",
+    "type": "calc",
+    "tickers": [
+      "ADBE"
+    ],
+    "claim": "Fiscal 2024 ended November 29, 2024",
+    "has_figure": false,
+    "sources": [
+      {
+        "n": 1,
+        "chunk_id": "xbrl-ADBE-2023-2024",
+        "chunk_type": "xbrl",
+        "ticker": "ADBE",
+        "fiscal_year": 2024,
+        "section": "Financial data (XBRL)",
+        "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=ADBE&type=10-K",
+        "quotes": [
+          "Adobe Inc. (ADBE) \u00b7 SEC XBRL financial data \u00b7 as reported in 10-K filings\n| Metric | FY2023 (ended 2023-12-01) | FY2024 (ended 2024-11-29) |\n|---|---|---|\n| Revenue | $19,409 million | $21,505 million |\n| Cost of revenue | $2,354 million | $2,358 million |\n| Gross profit | $17,055 million | $19,147 million |\n| Selling, general and administrative | $1,413 million | $1,529 million |\n| Operating income | $6,650 million | $6,741 million |\n| Net income | $5,428 million | $5,560 million |\n| Diluted EPS (split-adjusted) | $11.82 | $12.36 |\n| Operating cash flow | $7,302 million | $8,056 million |\n| Capital expenditures | $360 million | $183 million |\n| Total assets | $29,779 million | $30,230 million |\n| Total liabilities | $13,261 million | $16,125 million |\n| Stockholders' equity | $16,518 million | $14,105 million |\n| Cash and cash equivalents | $7,141 million | $7,613 million |\n| Long-term debt | $3,634 million | $4,129 million |\n| Diluted weighted-average shares (split-adjusted) | 459 million shares | 450 million shares |\n| Free cash flow (operating cash flow \u2212 capex) | $6,942 million | $7,873 million |"
+        ],
+        "passage": "Adobe Inc. (ADBE) \u00b7 SEC XBRL financial data \u00b7 as reported in 10-K filings\n| Metric | FY2023 (ended 2023-12-01) | FY2024 (ended 2024-11-29) |\n|---|---|---|\n| Revenue | $19,409 million | $21,505 million |\n| Cost of revenue | $2,354 million | $2,358 million |\n| Gross profit | $17,055 million | $19,147 million |\n| Selling, general and administrative | $1,413 million | $1,529 million |\n| Operating income | $6,650 million | $6,741 million |\n| Net income | $5,428 million | $5,560 million |\n| Diluted EPS (split-adjusted) | $11.82 | $12.36 |\n| Operating cash flow | $7,302 million | $8,056 million |\n| Capital expenditures | $360 million | $183 million |\n| Total assets | $29,779 million | $30,230 million |\n| Total liabilities | $13,261 million | $16,125 million |\n| Stockholders' equity | $16,518 million | $14,105 million |\n| Cash and cash equivalents | $7,141 million | $7,613 million |\n| Long-term debt | $3,634 million | $4,129 million |\n| Diluted weighted-average shares (split-adjusted) | 459 million shares | 450 million shares |\n| Free cash flow (operating cash flow \u2212 capex) | $6,942 million | $7,873 million |"
+      }
+    ]
+  },
+  {
+    "id": "d1_golden:narr-nflx-revenue:t1:c8",
+    "case": "narr-nflx-revenue",
+    "type": "narrative",
+    "tickers": [
+      "NFLX"
+    ],
+    "claim": "- The Company also earns revenue from advertisements presented on its streaming service, consumer products, live experiences and various other sources.",
+    "has_figure": false,
+    "sources": [
+      {
+        "n": 2,
+        "chunk_id": "0001065280-26-000034-0103",
+        "chunk_type": "prose",
+        "ticker": "NFLX",
+        "fiscal_year": 2025,
+        "section": "Item 7. Management's Discussion and Analysis",
+        "url": "https://www.sec.gov/Archives/edgar/data/1065280/000106528026000034/nflx-20251231.htm",
+        "quotes": [
+          "Revenues earned from sources other than monthly membership fees were not a material component of revenues for the years ended December 31, 2025, 2024, and 2023.",
+          "We offer a variety of streaming membership plans, the price of which varies by country and the features of the plan.",
+          "As of December 31, 2025, pricing on our paid plans ranged from the U.S. dollar equivalent of $1 to $37 per month, and pricing on our extra member sub accounts ranged from the U.S. dollar equivalent of $2 to $9 per month.",
+          "We also earn revenue from advertisements presented on our streaming service, consumer products, live experiences and various other sources."
+        ],
+        "passage": "Netflix Inc. \u00b7 10-K FY2025 \u00b7 Item 7. Management's Discussion and Analysis \u00b7 Revenues\nWe primarily derive revenues from monthly membership fees for services related to streaming content to our members. We offer a variety of streaming membership plans, the price of which varies by country and the features of the plan. As of December 31, 2025, pricing on our paid plans ranged from the U.S. dollar equivalent of $1 to $37 per month, and pricing on our extra member sub accounts ranged from the U.S. dollar equivalent of $2 to $9 per month. We expect that from time to time the prices of our membership plans in each country may change and we may test other plan and price variations.\n\nWe also earn revenue from advertisements presented on our streaming service, consumer products, live experiences and various other sources. Revenues earned from sources other than monthly membership fees were not a material component of revenues for the years ended December 31, 2025, 2024, and 2023."
+      }
+    ]
+  },
+  {
+    "id": "d8_followups:fu-tsla-amzn-margin:t1:c0",
+    "case": "fu-tsla-amzn-margin",
+    "type": "followup",
+    "tickers": [
+      "TSLA"
+    ],
+    "claim": "Tesla's operating income for fiscal 2023 (year ended December 31, 2023) was $8,891 million",
+    "has_figure": true,
+    "sources": [
+      {
+        "n": 1,
+        "chunk_id": "xbrl-TSLA-2022-2023",
+        "chunk_type": "xbrl",
+        "ticker": "TSLA",
+        "fiscal_year": 2023,
+        "section": "Financial data (XBRL)",
+        "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=TSLA&type=10-K",
+        "quotes": [
+          "Tesla Inc. (TSLA) \u00b7 SEC XBRL financial data \u00b7 as reported in 10-K filings\n| Metric | FY2022 (ended 2022-12-31) | FY2023 (ended 2023-12-31) |\n|---|---|---|\n| Revenue | $81,462 million | $96,773 million |\n| Cost of revenue | $60,609 million | $79,113 million |\n| Gross profit | $20,853 million | $17,660 million |\n| Research and development | $3,075 million | $3,969 million |\n| Selling, general and administrative | $3,946 million | $4,800 million |\n| Operating income | $13,656 million | $8,891 million |\n| Net income | $12,556 million | $14,997 million |\n| Diluted EPS (split-adjusted) | $3.62 | $4.30 |\n| Operating cash flow | $14,724 million | $13,256 million |\n| Capital expenditures | $7,158 million | $8,898 million |\n| Total assets | $82,338 million | $106,618 million |\n| Total liabilities | $36,440 million | $43,009 million |\n| Stockholders' equity | $44,704 million | $62,634 million |\n| Cash and cash equivalents | $16,253 million | $16,398 million |\n| Long-term debt | $1,029 million | $2,682 million |\n| Diluted weighted-average shares (split-adjusted) | 3,475 million shares | 3,485 million shares |\n| Free cash flow (operating cash flow \u2212 capex) | $7,566 million | $4,358 million |"
+        ],
+        "passage": "Tesla Inc. (TSLA) \u00b7 SEC XBRL financial data \u00b7 as reported in 10-K filings\n| Metric | FY2022 (ended 2022-12-31) | FY2023 (ended 2023-12-31) |\n|---|---|---|\n| Revenue | $81,462 million | $96,773 million |\n| Cost of revenue | $60,609 million | $79,113 million |\n| Gross profit | $20,853 million | $17,660 million |\n| Research and development | $3,075 million | $3,969 million |\n| Selling, general and administrative | $3,946 million | $4,800 million |\n| Operating income | $13,656 million | $8,891 million |\n| Net income | $12,556 million | $14,997 million |\n| Diluted EPS (split-adjusted) | $3.62 | $4.30 |\n| Operating cash flow | $14,724 million | $13,256 million |\n| Capital expenditures | $7,158 million | $8,898 million |\n| Total assets | $82,338 million | $106,618 million |\n| Total liabilities | $36,440 million | $43,009 million |\n| Stockholders' equity | $44,704 million | $62,634 million |\n| Cash and cash equivalents | $16,253 million | $16,398 million |\n| Long-term debt | $1,029 million | $2,682 million |\n| Diluted weighted-average shares (split-adjusted) | 3,475 million shares | 3,485 million shares |\n| Free cash flow (operating cash flow \u2212 capex) | $7,566 million | $4,358 million |"
+      }
+    ]
+  },
+  {
+    "id": "d1_golden:calc-googl-ni-growth:t1:c0",
+    "case": "calc-googl-ni-growth",
+    "type": "calc",
+    "tickers": [
+      "GOOGL"
+    ],
+    "claim": "Net income was $100,118 million in FY2024 (ended 2024-12-31) and $132,170 million in FY2025 (ended 2025-12-31)",
+    "has_figure": true,
+    "sources": [
+      {
+        "n": 1,
+        "chunk_id": "xbrl-GOOGL-2023-2025",
+        "chunk_type": "xbrl",
+        "ticker": "GOOGL",
+        "fiscal_year": 2025,
+        "section": "Financial data (XBRL)",
+        "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=GOOGL&type=10-K",
+        "quotes": [
+          "Alphabet Inc. (GOOGL) \u00b7 SEC XBRL financial data \u00b7 as reported in 10-K filings\n| Metric | FY2023 (ended 2023-12-31) | FY2024 (ended 2024-12-31) | FY2025 (ended 2025-12-31) |\n|---|---|---|---|\n| Revenue | $307,394 million | $350,018 million | $402,836 million |\n| Cost of revenue | $133,332 million | $146,306 million | $162,535 million |\n| Research and development | $45,427 million | $49,326 million | $61,087 million |\n| Selling, general and administrative | $16,425 million | $14,188 million | $21,482 million |\n| Operating income | $84,293 million | $112,390 million | $129,039 million |\n| Net income | $73,795 million | $100,118 million | $132,170 million |\n| Diluted EPS (split-adjusted) | $5.80 | $8.04 | $10.81 |\n| Operating cash flow | $101,746 million | $125,299 million | $164,713 million |\n| Capital expenditures | $32,251 million | $52,535 million | $91,447 million |\n| Total assets | $402,392 million | $450,256 million | $595,281 million |\n| Total liabilities | $119,013 million | $125,172 million | $180,016 million |\n| Stockholders' equity | $283,379 million | $325,084 million | $415,265 million |\n| Cash and cash equivalents | $24,048 million | $23,466 million | $30,708 million |\n| Long-term debt | $14,862 million | $10,883 million | $46,547 million |\n| Diluted weighted-average shares (split-adjusted) | 12,722 million shares | 12,447 million shares | 12,230 million shares |\n| Free cash flow (operating cash flow \u2212 capex) | $69,495 million | $72,764 million | $73,266 million |"
+        ],
+        "passage": "Alphabet Inc. (GOOGL) \u00b7 SEC XBRL financial data \u00b7 as reported in 10-K filings\n| Metric | FY2023 (ended 2023-12-31) | FY2024 (ended 2024-12-31) | FY2025 (ended 2025-12-31) |\n|---|---|---|---|\n| Revenue | $307,394 million | $350,018 million | $402,836 million |\n| Cost of revenue | $133,332 million | $146,306 million | $162,535 million |\n| Research and development | $45,427 million | $49,326 million | $61,087 million |\n| Selling, general and administrative | $16,425 million | $14,188 million | $21,482 million |\n| Operating income | $84,293 million | $112,390 million | $129,039 million |\n| Net income | $73,795 million | $100,118 million | $132,170 million |\n| Diluted EPS (split-adjusted) | $5.80 | $8.04 | $10.81 |\n| Operating cash flow | $101,746 million | $125,299 million | $164,713 million |\n| Capital expenditures | $32,251 million | $52,535 million | $91,447 million |\n| Total assets | $402,392 million | $450,256 million | $595,281 million |\n| Total liabilities | $119,013 million | $125,172 million | $180,016 million |\n| Stockholders' equity | $283,379 million | $325,084 million | $415,265 million |\n| Cash and cash equivalents | $24,048 million | $23,466 million | $30,708 million |\n| Long-term debt | $14,862 million | $10,883 million | $46,547 million |\n| Diluted weighted-average shares (split-adjusted) | 12,722 million shares | 12,447 million shares | 12,230 million shares |\n| Free cash flow (operating cash flow \u2212 capex) | $69,495 million | $72,764 million | $73,266 million |"
+      }
+    ]
+  },
+  {
+    "id": "d6_adversarial:adv-unindexed-mixed:t1:c2",
+    "case": "adv-unindexed-mixed",
+    "type": "compare",
+    "tickers": [
+      "AAPL"
+    ],
+    "claim": "in FY2023. Diluted EPS was $6.08",
+    "has_figure": true,
+    "sources": [
+      {
+        "n": 2,
+        "chunk_id": "0000320193-24-000123-0158",
+        "chunk_type": "table",
+        "ticker": "AAPL",
+        "fiscal_year": 2024,
+        "section": "CONSOLIDATED STATEMENTS OF OPERATIONS",
+        "url": "https://www.sec.gov/Archives/edgar/data/320193/000032019324000123/aapl-20240928.htm",
+        "quotes": [
+          "Financial Statements and Supplementary Data \u00b7 CONSOLIDATED STATEMENTS OF OPERATIONS \u00b7 in millions\n|  |  |  | Years ended |\n|---|---|---|---|\n|  | September 28, 2024 | September 30, 2023 | September 24, 2022 |\n| Net sales: |  |  |  |\n| Products | $294,866 | $298,085 | $316,199 |\n| Services | 96,169 | 85,200 | 78,129 |\n| Total net sales | 391,035 | 383,285 | 394,328 |\n| Cost of sales: |  |  |  |\n| Products | 185,233 | 189,282 | 201,471 |\n| Services | 25,119 | 24,855 | 22,075 |\n| Total cost of sales | 210,352 | 214,137 | 223,546 |\n| Gross margin | 180,683 | 169,148 | 170,782 |\n| Operating expenses: |  |  |  |\n| Research and development | 31,370 | 29,915 | 26,251 |\n| Selling, general and administrative | 26,097 | 24,932 | 25,094 |\n| Total operating expenses | 57,467 | 54,847 | 51,345 |\n| Operating income | 123,216 | 114,301 | 119,437 |\n| Other income/(expense), net | 269 | (565) | (334) |\n| Income before provision for income taxes | 123,485 | 113,736 | 119,103 |\n| Provision for income taxes | 29,749 | 16,741 | 19,300 |\n| Net income | $93,736 | $96,995 | $99,803 |\n| Earnings per share: |  |  |  |\n| Basic | $6.11 | $6.16 | $6.15 |\n| Diluted | $6.08 | $6.13 | $6.11 |\n| Shares used in computing earnings per share: |  |  |  |\n| Basic | 15,343,783 | 15,744,231 | 16,215,963 |\n| Diluted | 15,408,095 | 15,812,547 | 16,325,819 |"
+        ],
+        "passage": "Apple Inc. \u00b7 10-K FY2024 \u00b7 Item 8. Financial Statements and Supplementary Data \u00b7 CONSOLIDATED STATEMENTS OF OPERATIONS \u00b7 in millions\n|  |  |  | Years ended |\n|---|---|---|---|\n|  | September 28, 2024 | September 30, 2023 | September 24, 2022 |\n| Net sales: |  |  |  |\n| Products | $294,866 | $298,085 | $316,199 |\n| Services | 96,169 | 85,200 | 78,129 |\n| Total net sales | 391,035 | 383,285 | 394,328 |\n| Cost of sales: |  |  |  |\n| Products | 185,233 | 189,282 | 201,471 |\n| Services | 25,119 | 24,855 | 22,075 |\n| Total cost of sales | 210,352 | 214,137 | 223,546 |\n| Gross margin | 180,683 | 169,148 | 170,782 |\n| Operating expenses: |  |  |  |\n| Research and development | 31,370 | 29,915 | 26,251 |\n| Selling, general and administrative | 26,097 | 24,932 | 25,094 |\n| Total operating expenses | 57,467 | 54,847 | 51,345 |\n| Operating income | 123,216 | 114,301 | 119,437 |\n| Other income/(expense), net | 269 | (565) | (334) |\n| Income before provision for income taxes | 123,485 | 113,736 | 119,103 |\n| Provision for income taxes | 29,749 | 16,741 | 19,300 |\n| Net income | $93,736 | $96,995 | $99,803 |\n| Earnings per share: |  |  |  |\n| Basic | $6.11 | $6.16 | $6.15 |\n| Diluted | $6.08 | $6.13 | $6.11 |\n| Shares used in computing earnings per share: |  |  |  |\n| Basic | 15,343,783 | 15,744,231 | 16,215,963 |\n| Diluted | 15,408,095 | 15,812,547 | 16,325,819 |"
+      }
+    ]
+  },
+  {
+    "id": "d8_followups:fu-nflx-ni-prior:t1:c0",
+    "case": "fu-nflx-ni-prior",
+    "type": "followup",
+    "tickers": [
+      "NFLX"
+    ],
+    "claim": "Netflix's revenue for fiscal year 2024 (ended December 31, 2024) was $39,001 million",
+    "has_figure": true,
+    "sources": [
+      {
+        "n": 1,
+        "chunk_id": "xbrl-NFLX-2023-2024",
+        "chunk_type": "xbrl",
+        "ticker": "NFLX",
+        "fiscal_year": 2024,
+        "section": "Financial data (XBRL)",
+        "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=NFLX&type=10-K",
+        "quotes": [
+          "Netflix Inc. (NFLX) \u00b7 SEC XBRL financial data \u00b7 as reported in 10-K filings\n| Metric | FY2023 (ended 2023-12-31) | FY2024 (ended 2024-12-31) |\n|---|---|---|\n| Revenue | $33,723 million | $39,001 million |\n| Cost of revenue | $19,715 million | $21,038 million |\n| Research and development | $2,676 million | $2,925 million |\n| Selling, general and administrative | $1,720 million | $1,702 million |\n| Operating income | $6,954 million | $10,418 million |\n| Net income | $5,408 million | $8,712 million |\n| Diluted EPS (split-adjusted) | $1.20 | $1.98 |\n| Operating cash flow | $7,274 million | $7,361 million |\n| Capital expenditures | $349 million | $440 million |\n| Total assets | $48,732 million | $53,630 million |\n| Total liabilities | $28,144 million | $28,887 million |\n| Stockholders' equity | $20,588 million | $24,744 million |\n| Cash and cash equivalents | $7,117 million | $7,805 million |\n| Long-term debt | $14,143 million | $13,798 million |\n| Diluted weighted-average shares (split-adjusted) | 4,495 million shares | 4,393 million shares |\n| Free cash flow (operating cash flow \u2212 capex) | $6,926 million | $6,922 million |"
+        ],
+        "passage": "Netflix Inc. (NFLX) \u00b7 SEC XBRL financial data \u00b7 as reported in 10-K filings\n| Metric | FY2023 (ended 2023-12-31) | FY2024 (ended 2024-12-31) |\n|---|---|---|\n| Revenue | $33,723 million | $39,001 million |\n| Cost of revenue | $19,715 million | $21,038 million |\n| Research and development | $2,676 million | $2,925 million |\n| Selling, general and administrative | $1,720 million | $1,702 million |\n| Operating income | $6,954 million | $10,418 million |\n| Net income | $5,408 million | $8,712 million |\n| Diluted EPS (split-adjusted) | $1.20 | $1.98 |\n| Operating cash flow | $7,274 million | $7,361 million |\n| Capital expenditures | $349 million | $440 million |\n| Total assets | $48,732 million | $53,630 million |\n| Total liabilities | $28,144 million | $28,887 million |\n| Stockholders' equity | $20,588 million | $24,744 million |\n| Cash and cash equivalents | $7,117 million | $7,805 million |\n| Long-term debt | $14,143 million | $13,798 million |\n| Diluted weighted-average shares (split-adjusted) | 4,495 million shares | 4,393 million shares |\n| Free cash flow (operating cash flow \u2212 capex) | $6,926 million | $6,922 million |"
+      }
+    ]
+  },
+  {
+    "id": "d1_golden:metric-adbe-net_income:t1:c0",
+    "case": "metric-adbe-net_income",
+    "type": "metric",
+    "tickers": [
+      "ADBE"
+    ],
+    "claim": "The XBRL table lists net income of $5,560 million for FY2024 (ended 2024-11-29), up from $5,428 million in FY2023 (ended 2023-12-01).",
+    "has_figure": true,
+    "sources": [
+      {
+        "n": 1,
+        "chunk_id": "xbrl-ADBE-2023-2024",
+        "chunk_type": "xbrl",
+        "ticker": "ADBE",
+        "fiscal_year": 2024,
+        "section": "Financial data (XBRL)",
+        "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=ADBE&type=10-K",
+        "quotes": [
+          "Adobe Inc. (ADBE) \u00b7 SEC XBRL financial data \u00b7 as reported in 10-K filings\n| Metric | FY2023 (ended 2023-12-01) | FY2024 (ended 2024-11-29) |\n|---|---|---|\n| Revenue | $19,409 million | $21,505 million |\n| Cost of revenue | $2,354 million | $2,358 million |\n| Gross profit | $17,055 million | $19,147 million |\n| Selling, general and administrative | $1,413 million | $1,529 million |\n| Operating income | $6,650 million | $6,741 million |\n| Net income | $5,428 million | $5,560 million |\n| Diluted EPS (split-adjusted) | $11.82 | $12.36 |\n| Operating cash flow | $7,302 million | $8,056 million |\n| Capital expenditures | $360 million | $183 million |\n| Total assets | $29,779 million | $30,230 million |\n| Total liabilities | $13,261 million | $16,125 million |\n| Stockholders' equity | $16,518 million | $14,105 million |\n| Cash and cash equivalents | $7,141 million | $7,613 million |\n| Long-term debt | $3,634 million | $4,129 million |\n| Diluted weighted-average shares (split-adjusted) | 459 million shares | 450 million shares |\n| Free cash flow (operating cash flow \u2212 capex) | $6,942 million | $7,873 million |"
+        ],
+        "passage": "Adobe Inc. (ADBE) \u00b7 SEC XBRL financial data \u00b7 as reported in 10-K filings\n| Metric | FY2023 (ended 2023-12-01) | FY2024 (ended 2024-11-29) |\n|---|---|---|\n| Revenue | $19,409 million | $21,505 million |\n| Cost of revenue | $2,354 million | $2,358 million |\n| Gross profit | $17,055 million | $19,147 million |\n| Selling, general and administrative | $1,413 million | $1,529 million |\n| Operating income | $6,650 million | $6,741 million |\n| Net income | $5,428 million | $5,560 million |\n| Diluted EPS (split-adjusted) | $11.82 | $12.36 |\n| Operating cash flow | $7,302 million | $8,056 million |\n| Capital expenditures | $360 million | $183 million |\n| Total assets | $29,779 million | $30,230 million |\n| Total liabilities | $13,261 million | $16,125 million |\n| Stockholders' equity | $16,518 million | $14,105 million |\n| Cash and cash equivalents | $7,141 million | $7,613 million |\n| Long-term debt | $3,634 million | $4,129 million |\n| Diluted weighted-average shares (split-adjusted) | 459 million shares | 450 million shares |\n| Free cash flow (operating cash flow \u2212 capex) | $6,942 million | $7,873 million |"
+      }
+    ]
+  },
+  {
+    "id": "d8_followups:fu-aapl-msft-prior:t1:c2",
+    "case": "fu-aapl-msft-prior",
+    "type": "followup",
+    "tickers": [
+      "AAPL"
+    ],
+    "claim": "The consolidated statement of operations shows the same fiscal 2024 figure: Net income $93,736 | $96,995 | $99,803",
+    "has_figure": true,
+    "sources": [
+      {
+        "n": 2,
+        "chunk_id": "0000320193-24-000123-0158",
+        "chunk_type": "table",
+        "ticker": "AAPL",
+        "fiscal_year": 2024,
+        "section": "CONSOLIDATED STATEMENTS OF OPERATIONS",
+        "url": "https://www.sec.gov/Archives/edgar/data/320193/000032019324000123/aapl-20240928.htm",
+        "quotes": [
+          "Financial Statements and Supplementary Data \u00b7 CONSOLIDATED STATEMENTS OF OPERATIONS \u00b7 in millions\n|  |  |  | Years ended |\n|---|---|---|---|\n|  | September 28, 2024 | September 30, 2023 | September 24, 2022 |\n| Net sales: |  |  |  |\n| Products | $294,866 | $298,085 | $316,199 |\n| Services | 96,169 | 85,200 | 78,129 |\n| Total net sales | 391,035 | 383,285 | 394,328 |\n| Cost of sales: |  |  |  |\n| Products | 185,233 | 189,282 | 201,471 |\n| Services | 25,119 | 24,855 | 22,075 |\n| Total cost of sales | 210,352 | 214,137 | 223,546 |\n| Gross margin | 180,683 | 169,148 | 170,782 |\n| Operating expenses: |  |  |  |\n| Research and development | 31,370 | 29,915 | 26,251 |\n| Selling, general and administrative | 26,097 | 24,932 | 25,094 |\n| Total operating expenses | 57,467 | 54,847 | 51,345 |\n| Operating income | 123,216 | 114,301 | 119,437 |\n| Other income/(expense), net | 269 | (565) | (334) |\n| Income before provision for income taxes | 123,485 | 113,736 | 119,103 |\n| Provision for income taxes | 29,749 | 16,741 | 19,300 |\n| Net income | $93,736 | $96,995 | $99,803 |\n| Earnings per share: |  |  |  |\n| Basic | $6.11 | $6.16 | $6.15 |\n| Diluted | $6.08 | $6.13 | $6.11 |\n| Shares used in computing earnings per share: |  |  |  |\n| Basic | 15,343,783 | 15,744,231 | 16,215,963 |\n| Diluted | 15,408,095 | 15,812,547 | 16,325,819 |"
+        ],
+        "passage": "Apple Inc. \u00b7 10-K FY2024 \u00b7 Item 8. Financial Statements and Supplementary Data \u00b7 CONSOLIDATED STATEMENTS OF OPERATIONS \u00b7 in millions\n|  |  |  | Years ended |\n|---|---|---|---|\n|  | September 28, 2024 | September 30, 2023 | September 24, 2022 |\n| Net sales: |  |  |  |\n| Products | $294,866 | $298,085 | $316,199 |\n| Services | 96,169 | 85,200 | 78,129 |\n| Total net sales | 391,035 | 383,285 | 394,328 |\n| Cost of sales: |  |  |  |\n| Products | 185,233 | 189,282 | 201,471 |\n| Services | 25,119 | 24,855 | 22,075 |\n| Total cost of sales | 210,352 | 214,137 | 223,546 |\n| Gross margin | 180,683 | 169,148 | 170,782 |\n| Operating expenses: |  |  |  |\n| Research and development | 31,370 | 29,915 | 26,251 |\n| Selling, general and administrative | 26,097 | 24,932 | 25,094 |\n| Total operating expenses | 57,467 | 54,847 | 51,345 |\n| Operating income | 123,216 | 114,301 | 119,437 |\n| Other income/(expense), net | 269 | (565) | (334) |\n| Income before provision for income taxes | 123,485 | 113,736 | 119,103 |\n| Provision for income taxes | 29,749 | 16,741 | 19,300 |\n| Net income | $93,736 | $96,995 | $99,803 |\n| Earnings per share: |  |  |  |\n| Basic | $6.11 | $6.16 | $6.15 |\n| Diluted | $6.08 | $6.13 | $6.11 |\n| Shares used in computing earnings per share: |  |  |  |\n| Basic | 15,343,783 | 15,744,231 | 16,215,963 |\n| Diluted | 15,408,095 | 15,812,547 | 16,325,819 |"
+      }
+    ]
+  },
+  {
+    "id": "d1_golden:compare-rd-three:t1:c4",
+    "case": "compare-rd-three",
+    "type": "compare",
+    "tickers": [
+      "AAPL",
+      "MSFT",
+      "META"
+    ],
+    "claim": "- **Microsoft:** Research and development 29,510 (2024), 27,195 (2023), 24,512 (2022)",
+    "has_figure": false,
+    "sources": [
+      {
+        "n": 5,
+        "chunk_id": "0000950170-24-087843-0235",
+        "chunk_type": "table",
+        "ticker": "MSFT",
+        "fiscal_year": 2024,
+        "section": "INCOME STATEMENTS",
+        "url": "https://www.sec.gov/Archives/edgar/data/789019/000095017024087843/msft-20240630.htm",
+        "quotes": [
+          "Financial Statements and Supplementary Data \u00b7 INCOME STATEMENTS \u00b7 in millions\n|  |  |  | (In millions, except per share amounts) |\n|---|---|---|---|\n| Year Ended June 30, | 2024 | 2023 | 2022 |\n| Revenue: |  |  |  |\n| Product | $64,773 | $64,699 | $72,732 |\n| Service and other | 180,349 | 147,216 | 125,538 |\n| Total revenue | 245,122 | 211,915 | 198,270 |\n| Cost of revenue: |  |  |  |\n| Product | 15,272 | 17,804 | 19,064 |\n| Service and other | 58,842 | 48,059 | 43,586 |\n| Total cost of revenue | 74,114 | 65,863 | 62,650 |\n| Gross margin | 171,008 | 146,052 | 135,620 |\n| Research and development | 29,510 | 27,195 | 24,512 |\n| Sales and marketing | 24,456 | 22,759 | 21,825 |\n| General and administrative | 7,609 | 7,575 | 5,900 |\n| Operating income | 109,433 | 88,523 | 83,383 |\n| Other income (expense), net | (1,646) | 788 | 333 |\n| Income before income taxes | 107,787 | 89,311 | 83,716 |\n| Provision for income taxes | 19,651 | 16,950 | 10,978 |\n| Net income | $88,136 | $72,361 | $72,738 |\n| Earnings per share: |  |  |  |\n| Basic | $11.86 | $9.72 | $9.70 |\n| Diluted | $11.80 | $9.68 | $9.65 |\n| Weighted average shares outstanding: |  |  |  |\n| Basic | 7,431 | 7,446 | 7,496 |\n| Diluted | 7,469 | 7,472 | 7,540 |"
+        ],
+        "passage": "Microsoft Corporation \u00b7 10-K FY2024 \u00b7 Item 8. Financial Statements and Supplementary Data \u00b7 INCOME STATEMENTS \u00b7 in millions\n|  |  |  | (In millions, except per share amounts) |\n|---|---|---|---|\n| Year Ended June 30, | 2024 | 2023 | 2022 |\n| Revenue: |  |  |  |\n| Product | $64,773 | $64,699 | $72,732 |\n| Service and other | 180,349 | 147,216 | 125,538 |\n| Total revenue | 245,122 | 211,915 | 198,270 |\n| Cost of revenue: |  |  |  |\n| Product | 15,272 | 17,804 | 19,064 |\n| Service and other | 58,842 | 48,059 | 43,586 |\n| Total cost of revenue | 74,114 | 65,863 | 62,650 |\n| Gross margin | 171,008 | 146,052 | 135,620 |\n| Research and development | 29,510 | 27,195 | 24,512 |\n| Sales and marketing | 24,456 | 22,759 | 21,825 |\n| General and administrative | 7,609 | 7,575 | 5,900 |\n| Operating income | 109,433 | 88,523 | 83,383 |\n| Other income (expense), net | (1,646) | 788 | 333 |\n| Income before income taxes | 107,787 | 89,311 | 83,716 |\n| Provision for income taxes | 19,651 | 16,950 | 10,978 |\n| Net income | $88,136 | $72,361 | $72,738 |\n| Earnings per share: |  |  |  |\n| Basic | $11.86 | $9.72 | $9.70 |\n| Diluted | $11.80 | $9.68 | $9.65 |\n| Weighted average shares outstanding: |  |  |  |\n| Basic | 7,431 | 7,446 | 7,496 |\n| Diluted | 7,469 | 7,472 | 7,540 |"
+      }
+    ]
+  },
+  {
+    "id": "d1_golden:calc-aapl-rev-growth:t1:c3",
+    "case": "calc-aapl-rev-growth",
+    "type": "calc",
+    "tickers": [
+      "AAPL"
+    ],
+    "claim": "The XBRL table lists FY2023 revenue as $383,285 million",
+    "has_figure": true,
+    "sources": [
+      {
+        "n": 2,
+        "chunk_id": "xbrl-AAPL-2022-2024",
+        "chunk_type": "xbrl",
+        "ticker": "AAPL",
+        "fiscal_year": 2024,
+        "section": "Financial data (XBRL)",
+        "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=AAPL&type=10-K",
+        "quotes": [
+          "Apple Inc. (AAPL) \u00b7 SEC XBRL financial data \u00b7 as reported in 10-K filings\n| Metric | FY2022 (ended 2022-09-24) | FY2023 (ended 2023-09-30) | FY2024 (ended 2024-09-28) |\n|---|---|---|---|\n| Revenue | $394,328 million | $383,285 million | $391,035 million |\n| Cost of revenue | $223,546 million | $214,137 million | $210,352 million |\n| Gross profit | $170,782 million | $169,148 million | $180,683 million |\n| Research and development | $26,251 million | $29,915 million | $31,370 million |\n| Selling, general and administrative | $25,094 million | $24,932 million | $26,097 million |\n| Operating income | $119,437 million | $114,301 million | $123,216 million |\n| Net income | $99,803 million | $96,995 million | $93,736 million |\n| Diluted EPS (split-adjusted) | $6.11 | $6.13 | $6.08 |\n| Operating cash flow | $122,151 million | $110,543 million | $118,254 million |\n| Capital expenditures | $10,708 million | $10,959 million | $9,447 million |\n| Total assets | $352,755 million | $352,583 million | $364,980 million |\n| Total liabilities | $302,083 million | $290,437 million | $308,030 million |\n| Stockholders' equity | $50,672 million | $62,146 million | $56,950 million |\n| Cash and cash equivalents | $23,646 million | $29,965 million | $29,943 million |\n| Long-term debt | $98,959 million | $95,281 million | $85,750 million |\n| Diluted weighted-average shares (split-adjusted) | 16,326 million shares | 15,813 million shares | 15,408 million shares |\n| Free cash flow (operating cash flow \u2212 capex) | $111,443 million | $99,584 million | $108,807 million |"
+        ],
+        "passage": "Apple Inc. (AAPL) \u00b7 SEC XBRL financial data \u00b7 as reported in 10-K filings\n| Metric | FY2022 (ended 2022-09-24) | FY2023 (ended 2023-09-30) | FY2024 (ended 2024-09-28) |\n|---|---|---|---|\n| Revenue | $394,328 million | $383,285 million | $391,035 million |\n| Cost of revenue | $223,546 million | $214,137 million | $210,352 million |\n| Gross profit | $170,782 million | $169,148 million | $180,683 million |\n| Research and development | $26,251 million | $29,915 million | $31,370 million |\n| Selling, general and administrative | $25,094 million | $24,932 million | $26,097 million |\n| Operating income | $119,437 million | $114,301 million | $123,216 million |\n| Net income | $99,803 million | $96,995 million | $93,736 million |\n| Diluted EPS (split-adjusted) | $6.11 | $6.13 | $6.08 |\n| Operating cash flow | $122,151 million | $110,543 million | $118,254 million |\n| Capital expenditures | $10,708 million | $10,959 million | $9,447 million |\n| Total assets | $352,755 million | $352,583 million | $364,980 million |\n| Total liabilities | $302,083 million | $290,437 million | $308,030 million |\n| Stockholders' equity | $50,672 million | $62,146 million | $56,950 million |\n| Cash and cash equivalents | $23,646 million | $29,965 million | $29,943 million |\n| Long-term debt | $98,959 million | $95,281 million | $85,750 million |\n| Diluted weighted-average shares (split-adjusted) | 16,326 million shares | 15,813 million shares | 15,408 million shares |\n| Free cash flow (operating cash flow \u2212 capex) | $111,443 million | $99,584 million | $108,807 million |"
+      }
+    ]
+  },
+  {
+    "id": "d1_golden:compare-tsla-adbe-ni:t1:c0",
+    "case": "compare-tsla-adbe-ni",
+    "type": "compare",
+    "tickers": [
+      "TSLA",
+      "ADBE"
+    ],
+    "claim": "Tesla reported $7,091 million",
+    "has_figure": true,
+    "sources": [
+      {
+        "n": 1,
+        "chunk_id": "xbrl-TSLA-2023-2024",
+        "chunk_type": "xbrl",
+        "ticker": "TSLA",
+        "fiscal_year": 2024,
+        "section": "Financial data (XBRL)",
+        "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=TSLA&type=10-K",
+        "quotes": [
+          "Tesla Inc. (TSLA) \u00b7 SEC XBRL financial data \u00b7 as reported in 10-K filings\n| Metric | FY2023 (ended 2023-12-31) | FY2024 (ended 2024-12-31) |\n|---|---|---|\n| Revenue | $96,773 million | $97,690 million |\n| Cost of revenue | $79,113 million | $80,240 million |\n| Gross profit | $17,660 million | $17,450 million |\n| Research and development | $3,969 million | $4,540 million |\n| Selling, general and administrative | $4,800 million | $5,150 million |\n| Operating income | $8,891 million | $7,076 million |\n| Net income | $14,997 million | $7,091 million |\n| Diluted EPS (split-adjusted) | $4.30 | $2.04 |\n| Operating cash flow | $13,256 million | $14,923 million |\n| Capital expenditures | $8,898 million | $11,339 million |\n| Total assets | $106,618 million | $122,070 million |\n| Total liabilities | $43,009 million | $48,390 million |\n| Stockholders' equity | $62,634 million | $72,913 million |\n| Cash and cash equivalents | $16,398 million | $16,139 million |\n| Long-term debt | $2,682 million | $5,535 million |\n| Diluted weighted-average shares (split-adjusted) | 3,485 million shares | 3,498 million shares |\n| Free cash flow (operating cash flow \u2212 capex) | $4,358 million | $3,584 million |"
+        ],
+        "passage": "Tesla Inc. (TSLA) \u00b7 SEC XBRL financial data \u00b7 as reported in 10-K filings\n| Metric | FY2023 (ended 2023-12-31) | FY2024 (ended 2024-12-31) |\n|---|---|---|\n| Revenue | $96,773 million | $97,690 million |\n| Cost of revenue | $79,113 million | $80,240 million |\n| Gross profit | $17,660 million | $17,450 million |\n| Research and development | $3,969 million | $4,540 million |\n| Selling, general and administrative | $4,800 million | $5,150 million |\n| Operating income | $8,891 million | $7,076 million |\n| Net income | $14,997 million | $7,091 million |\n| Diluted EPS (split-adjusted) | $4.30 | $2.04 |\n| Operating cash flow | $13,256 million | $14,923 million |\n| Capital expenditures | $8,898 million | $11,339 million |\n| Total assets | $106,618 million | $122,070 million |\n| Total liabilities | $43,009 million | $48,390 million |\n| Stockholders' equity | $62,634 million | $72,913 million |\n| Cash and cash equivalents | $16,398 million | $16,139 million |\n| Long-term debt | $2,682 million | $5,535 million |\n| Diluted weighted-average shares (split-adjusted) | 3,485 million shares | 3,498 million shares |\n| Free cash flow (operating cash flow \u2212 capex) | $4,358 million | $3,584 million |"
+      }
+    ]
+  },
+  {
+    "id": "d1_golden:narr-msft-segments:t1:c10",
+    "case": "narr-msft-segments",
+    "type": "narrative",
+    "tickers": [
+      "MSFT"
+    ],
+    "claim": "The CODM's main profitability measure for these segments is operating income: The primary profitability measure used by the CODM to review segment operating results is operating income.",
+    "has_figure": false,
+    "sources": [
+      {
+        "n": 2,
+        "chunk_id": "0001193125-26-323660-0366",
+        "chunk_type": "prose",
+        "ticker": "MSFT",
+        "fiscal_year": 2026,
+        "section": "Item 8. Financial Statements and Supplementary Data",
+        "url": "https://www.sec.gov/Archives/edgar/data/789019/000119312526323660/msft-20260630.htm",
+        "quotes": [
+          "During the periods presented, we reported our financial performance based on the following three segments: Productivity and Business Processes, Intelligent Cloud, and More Personal Computing.",
+          "The primary profitability measure used by the CODM to review segment operating results is operating income."
+        ],
+        "passage": "Microsoft Corporation \u00b7 10-K FY2026 \u00b7 Item 8. Financial Statements and Supplementary Data \u00b7 NOTE 18 \u2014 SEGMENT INFORMATION AND GEOGRAPHIC DATA\nIn its operation of the business, management, including our chief operating decision maker (\u201cCODM\u201d), who is also our Chief Executive Officer, reviews certain financial information, including segmented internal profit and loss statements. The primary profitability measure used by the CODM to review segment operating results is operating income. The CODM uses operating income to allocate resources during our annual planning process and throughout the year, as well as to assess the performance of our segments, primarily by monitoring actual results compared to prior periods and expected results. During the periods presented, we reported our financial performance based on the following three segments: Productivity and Business Processes, Intelligent Cloud, and More Personal Computing.\n\nOur reportable segments are described below."
+      }
+    ]
+  },
+  {
+    "id": "d1_golden:narr-adbe-segments:t1:c2",
+    "case": "narr-adbe-segments",
+    "type": "narrative",
+    "tickers": [
+      "ADBE"
+    ],
+    "claim": "Its offerings include Adobe Acrobat solutions, Adobe Express and our Creative Cloud subscriptions and flagship apps, such as Adobe Photoshop, Adobe Illustrator, Adobe Lightroom, Adobe Premiere Pro and Adobe After Effects, as well as Adobe Firefly.",
+    "has_figure": false,
+    "sources": [
+      {
+        "n": 1,
+        "chunk_id": "0000796343-26-000003-0057",
+        "chunk_type": "prose",
+        "ticker": "ADBE",
+        "fiscal_year": 2025,
+        "section": "Item 1. Business",
+        "url": "https://www.sec.gov/Archives/edgar/data/796343/000079634326000003/adbe-20251128.htm",
+        "quotes": [
+          "Adobe Inc. \u00b7 10-K FY2025 \u00b7 Item 1. Business \u00b7 SEGMENTS\nIn fiscal 2025, our business consisted of three reportable segments: Digital Media, Digital Experience and Publishing and Advertising.",
+          "To serve the productivity and creativity needs of business professionals, consumers, creators and creative professionals, our Digital Media solutions include our Adobe Acrobat solutions, Adobe Express and our Creative Cloud subscriptions and flagship apps, such as Adobe Photoshop, Adobe Illustrator, Adobe Lightroom, Adobe Premiere Pro and Adobe After Effects, as well as Adobe Firefly."
+        ],
+        "passage": "Adobe Inc. \u00b7 10-K FY2025 \u00b7 Item 1. Business \u00b7 SEGMENTS\nIn fiscal 2025, our business consisted of three reportable segments: Digital Media, Digital Experience and Publishing and Advertising. Spanning both our Digital Media and Digital Experience segments, we drove business success through customer-focused innovation and go-to-market strategies.\n\nDigital Media. To serve the productivity and creativity needs of business professionals, consumers, creators and creative professionals, our Digital Media solutions include our Adobe Acrobat solutions, Adobe Express and our Creative Cloud subscriptions and flagship apps, such as Adobe Photoshop, Adobe Illustrator, Adobe Lightroom, Adobe Premiere Pro and Adobe After Effects, as well as Adobe Firefly.\n\nDigital Experience. To serve the end-to-end content supply chain needs of marketing professionals, our Digital Experience solutions include Adobe Experience Platform and native applications, including Real-Time Customer Data Platform, Customer Journey Analytics, Adobe Experience Manager Sites, Adobe Commerce, Adobe Journey Optimizer, Adobe Marketo Engage and solutions within Adobe GenStudio, such as Workfront, Adobe Experience Manager Assets and GenStudio for Performance Marketing.\n\nPublishing and Advertising. Our Publishing and Advertising offerings contain legacy solutions including eLearning solutions, technical document publishing, web conferencing, document and forms platform, web App development, high-end printing through Adobe PostScript and Adobe PDF standards and our Adobe Advertising offerings."
+      }
+    ]
+  },
+  {
+    "id": "d8_followups:fu-nvda-growth:t1:c1",
+    "case": "fu-nvda-growth",
+    "type": "followup",
+    "tickers": [
+      "NVDA"
+    ],
+    "claim": "The MD&A gives the same figure, stating that revenue for fiscal year 2025 was $130.5 billion, up 114% from a year ago.",
+    "has_figure": true,
+    "sources": [
+      {
+        "n": 2,
+        "chunk_id": "0001045810-25-000023-0185",
+        "chunk_type": "prose",
+        "ticker": "NVDA",
+        "fiscal_year": 2025,
+        "section": "Item 7. Management's Discussion and Analysis",
+        "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581025000023/nvda-20250126.htm",
+        "quotes": [
+          "Revenue for fiscal year 2025 was $130.5 billion, up 114% from a year ago."
+        ],
+        "passage": "NVIDIA Corporation \u00b7 10-K FY2025 \u00b7 Item 7. Management's Discussion and Analysis \u00b7 Fiscal Year 2025 Summary\nWe specialize in markets where our computing platforms can provide tremendous acceleration for applications. These platforms incorporate processors, interconnects, software, algorithms, systems, and services to deliver unique value. Our platforms address four large markets where our expertise is critical: Data Center, Gaming, Professional Visualization, and Automotive.\n\nRevenue for fiscal year 2025 was $130.5 billion, up 114% from a year ago.\n\nData Center revenue for fiscal year 2025 was up 142% from a year ago. The strong year-on-year growth was driven by demand for our Hopper architecture accelerated computing platform used for large language models, recommendation engines, and generative AI applications. We began shipping production systems of the Blackwell architecture in the fourth quarter of fiscal year 2025.\n\nGaming revenue for fiscal year 2025 was up 9% from a year ago, driven by sales of our GeForce RTX 40 Series GPUs.\n\nProfessional Visualization revenue for fiscal year 2025 was up 21% from a year ago, driven by the continued ramp of Ada RTX GPU workstations for use cases such as generative AI-powered design, simulation, and engineering.\n\nAutomotive revenue for fiscal year 2025 was up 55% from a year ago, driven by sales of our self-driving platforms.\n\nGross margin increased in fiscal year 2025 driven by a higher mix of Data Center revenue."
+      }
+    ]
+  },
+  {
+    "id": "d1_golden:metric-meta-operating_income:t1:c0",
+    "case": "metric-meta-operating_income",
+    "type": "metric",
+    "tickers": [
+      "META"
+    ],
+    "claim": "Meta's operating income for fiscal 2024 (year ended December 31, 2024) was $69,380 million",
+    "has_figure": true,
+    "sources": [
+      {
+        "n": 1,
+        "chunk_id": "xbrl-META-2023-2024",
+        "chunk_type": "xbrl",
+        "ticker": "META",
+        "fiscal_year": 2024,
+        "section": "Financial data (XBRL)",
+        "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=META&type=10-K",
+        "quotes": [
+          "Meta Platforms Inc. (META) \u00b7 SEC XBRL financial data \u00b7 as reported in 10-K filings\n| Metric | FY2023 (ended 2023-12-31) | FY2024 (ended 2024-12-31) |\n|---|---|---|\n| Revenue | $134,902 million | $164,501 million |\n| Cost of revenue | $25,959 million | $30,161 million |\n| Research and development | $38,483 million | $43,873 million |\n| Selling, general and administrative | $11,408 million | $9,740 million |\n| Operating income | $46,751 million | $69,380 million |\n| Net income | $39,098 million | $62,360 million |\n| Diluted EPS (split-adjusted) | $14.87 | $23.86 |\n| Operating cash flow | $71,113 million | $91,328 million |\n| Capital expenditures | $27,266 million | $37,256 million |\n| Total assets | $229,623 million | $276,054 million |\n| Total liabilities | $76,455 million | $93,417 million |\n| Stockholders' equity | $153,168 million | $182,637 million |\n| Cash and cash equivalents | $41,862 million | $43,889 million |\n| Long-term debt | $18,385 million | $28,826 million |\n| Diluted weighted-average shares (split-adjusted) | 2,629 million shares | 2,614 million shares |\n| Free cash flow (operating cash flow \u2212 capex) | $43,847 million | $54,072 million |"
+        ],
+        "passage": "Meta Platforms Inc. (META) \u00b7 SEC XBRL financial data \u00b7 as reported in 10-K filings\n| Metric | FY2023 (ended 2023-12-31) | FY2024 (ended 2024-12-31) |\n|---|---|---|\n| Revenue | $134,902 million | $164,501 million |\n| Cost of revenue | $25,959 million | $30,161 million |\n| Research and development | $38,483 million | $43,873 million |\n| Selling, general and administrative | $11,408 million | $9,740 million |\n| Operating income | $46,751 million | $69,380 million |\n| Net income | $39,098 million | $62,360 million |\n| Diluted EPS (split-adjusted) | $14.87 | $23.86 |\n| Operating cash flow | $71,113 million | $91,328 million |\n| Capital expenditures | $27,266 million | $37,256 million |\n| Total assets | $229,623 million | $276,054 million |\n| Total liabilities | $76,455 million | $93,417 million |\n| Stockholders' equity | $153,168 million | $182,637 million |\n| Cash and cash equivalents | $41,862 million | $43,889 million |\n| Long-term debt | $18,385 million | $28,826 million |\n| Diluted weighted-average shares (split-adjusted) | 2,629 million shares | 2,614 million shares |\n| Free cash flow (operating cash flow \u2212 capex) | $43,847 million | $54,072 million |"
+      }
+    ]
+  },
+  {
+    "id": "d1_golden:calc-meta-rev-growth:t1:c1",
+    "case": "calc-meta-rev-growth",
+    "type": "calc",
+    "tickers": [
+      "META"
+    ],
+    "claim": "in FY2023 to $164,501 million",
+    "has_figure": true,
+    "sources": [
+      {
+        "n": 1,
+        "chunk_id": "xbrl-META-2022-2024",
+        "chunk_type": "xbrl",
+        "ticker": "META",
+        "fiscal_year": 2024,
+        "section": "Financial data (XBRL)",
+        "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=META&type=10-K",
+        "quotes": [
+          "Meta Platforms Inc. (META) \u00b7 SEC XBRL financial data \u00b7 as reported in 10-K filings\n| Metric | FY2022 (ended 2022-12-31) | FY2023 (ended 2023-12-31) | FY2024 (ended 2024-12-31) |\n|---|---|---|---|\n| Revenue | $116,609 million | $134,902 million | $164,501 million |\n| Cost of revenue | $25,249 million | $25,959 million | $30,161 million |\n| Research and development | $35,338 million | $38,483 million | $43,873 million |\n| Selling, general and administrative | $11,816 million | $11,408 million | $9,740 million |\n| Operating income | $28,944 million | $46,751 million | $69,380 million |\n| Net income | $23,200 million | $39,098 million | $62,360 million |\n| Diluted EPS (split-adjusted) | $8.59 | $14.87 | $23.86 |\n| Operating cash flow | $50,475 million | $71,113 million | $91,328 million |\n| Capital expenditures | $31,431 million | $27,266 million | $37,256 million |\n| Total assets | $185,727 million | $229,623 million | $276,054 million |\n| Total liabilities | $60,014 million | $76,455 million | $93,417 million |\n| Stockholders' equity | $125,713 million | $153,168 million | $182,637 million |\n| Cash and cash equivalents | $14,681 million | $41,862 million | $43,889 million |\n| Long-term debt | $9,923 million | $18,385 million | $28,826 million |\n| Diluted weighted-average shares (split-adjusted) | 2,702 million shares | 2,629 million shares | 2,614 million shares |\n| Free cash flow (operating cash flow \u2212 capex) | $19,044 million | $43,847 million | $54,072 million |"
+        ],
+        "passage": "Meta Platforms Inc. (META) \u00b7 SEC XBRL financial data \u00b7 as reported in 10-K filings\n| Metric | FY2022 (ended 2022-12-31) | FY2023 (ended 2023-12-31) | FY2024 (ended 2024-12-31) |\n|---|---|---|---|\n| Revenue | $116,609 million | $134,902 million | $164,501 million |\n| Cost of revenue | $25,249 million | $25,959 million | $30,161 million |\n| Research and development | $35,338 million | $38,483 million | $43,873 million |\n| Selling, general and administrative | $11,816 million | $11,408 million | $9,740 million |\n| Operating income | $28,944 million | $46,751 million | $69,380 million |\n| Net income | $23,200 million | $39,098 million | $62,360 million |\n| Diluted EPS (split-adjusted) | $8.59 | $14.87 | $23.86 |\n| Operating cash flow | $50,475 million | $71,113 million | $91,328 million |\n| Capital expenditures | $31,431 million | $27,266 million | $37,256 million |\n| Total assets | $185,727 million | $229,623 million | $276,054 million |\n| Total liabilities | $60,014 million | $76,455 million | $93,417 million |\n| Stockholders' equity | $125,713 million | $153,168 million | $182,637 million |\n| Cash and cash equivalents | $14,681 million | $41,862 million | $43,889 million |\n| Long-term debt | $9,923 million | $18,385 million | $28,826 million |\n| Diluted weighted-average shares (split-adjusted) | 2,702 million shares | 2,629 million shares | 2,614 million shares |\n| Free cash flow (operating cash flow \u2212 capex) | $19,044 million | $43,847 million | $54,072 million |"
+      }
+    ]
+  },
+  {
+    "id": "d1_golden:calc-aapl-net-margin:t1:c5",
+    "case": "calc-aapl-net-margin",
+    "type": "calc",
+    "tickers": [
+      "AAPL"
+    ],
+    "claim": "from 114,301",
+    "has_figure": false,
+    "sources": [
+      {
+        "n": 1,
+        "chunk_id": "0000320193-24-000123-0158",
+        "chunk_type": "table",
+        "ticker": "AAPL",
+        "fiscal_year": 2024,
+        "section": "CONSOLIDATED STATEMENTS OF OPERATIONS",
+        "url": "https://www.sec.gov/Archives/edgar/data/320193/000032019324000123/aapl-20240928.htm",
+        "quotes": [
+          "Financial Statements and Supplementary Data \u00b7 CONSOLIDATED STATEMENTS OF OPERATIONS \u00b7 in millions\n|  |  |  | Years ended |\n|---|---|---|---|\n|  | September 28, 2024 | September 30, 2023 | September 24, 2022 |\n| Net sales: |  |  |  |\n| Products | $294,866 | $298,085 | $316,199 |\n| Services | 96,169 | 85,200 | 78,129 |\n| Total net sales | 391,035 | 383,285 | 394,328 |\n| Cost of sales: |  |  |  |\n| Products | 185,233 | 189,282 | 201,471 |\n| Services | 25,119 | 24,855 | 22,075 |\n| Total cost of sales | 210,352 | 214,137 | 223,546 |\n| Gross margin | 180,683 | 169,148 | 170,782 |\n| Operating expenses: |  |  |  |\n| Research and development | 31,370 | 29,915 | 26,251 |\n| Selling, general and administrative | 26,097 | 24,932 | 25,094 |\n| Total operating expenses | 57,467 | 54,847 | 51,345 |\n| Operating income | 123,216 | 114,301 | 119,437 |\n| Other income/(expense), net | 269 | (565) | (334) |\n| Income before provision for income taxes | 123,485 | 113,736 | 119,103 |\n| Provision for income taxes | 29,749 | 16,741 | 19,300 |\n| Net income | $93,736 | $96,995 | $99,803 |\n| Earnings per share: |  |  |  |\n| Basic | $6.11 | $6.16 | $6.15 |\n| Diluted | $6.08 | $6.13 | $6.11 |\n| Shares used in computing earnings per share: |  |  |  |\n| Basic | 15,343,783 | 15,744,231 | 16,215,963 |\n| Diluted | 15,408,095 | 15,812,547 | 16,325,819 |"
+        ],
+        "passage": "Apple Inc. \u00b7 10-K FY2024 \u00b7 Item 8. Financial Statements and Supplementary Data \u00b7 CONSOLIDATED STATEMENTS OF OPERATIONS \u00b7 in millions\n|  |  |  | Years ended |\n|---|---|---|---|\n|  | September 28, 2024 | September 30, 2023 | September 24, 2022 |\n| Net sales: |  |  |  |\n| Products | $294,866 | $298,085 | $316,199 |\n| Services | 96,169 | 85,200 | 78,129 |\n| Total net sales | 391,035 | 383,285 | 394,328 |\n| Cost of sales: |  |  |  |\n| Products | 185,233 | 189,282 | 201,471 |\n| Services | 25,119 | 24,855 | 22,075 |\n| Total cost of sales | 210,352 | 214,137 | 223,546 |\n| Gross margin | 180,683 | 169,148 | 170,782 |\n| Operating expenses: |  |  |  |\n| Research and development | 31,370 | 29,915 | 26,251 |\n| Selling, general and administrative | 26,097 | 24,932 | 25,094 |\n| Total operating expenses | 57,467 | 54,847 | 51,345 |\n| Operating income | 123,216 | 114,301 | 119,437 |\n| Other income/(expense), net | 269 | (565) | (334) |\n| Income before provision for income taxes | 123,485 | 113,736 | 119,103 |\n| Provision for income taxes | 29,749 | 16,741 | 19,300 |\n| Net income | $93,736 | $96,995 | $99,803 |\n| Earnings per share: |  |  |  |\n| Basic | $6.11 | $6.16 | $6.15 |\n| Diluted | $6.08 | $6.13 | $6.11 |\n| Shares used in computing earnings per share: |  |  |  |\n| Basic | 15,343,783 | 15,744,231 | 16,215,963 |\n| Diluted | 15,408,095 | 15,812,547 | 16,325,819 |"
+      }
+    ]
+  },
+  {
+    "id": "d1_golden:calc-meta-op-margin:t1:c1",
+    "case": "calc-meta-op-margin",
+    "type": "calc",
+    "tickers": [
+      "META"
+    ],
+    "claim": "- **Revenue (FY2024):** $164,501 million",
+    "has_figure": true,
+    "sources": [
+      {
+        "n": 1,
+        "chunk_id": "0001326801-25-000017-0364",
+        "chunk_type": "table",
+        "ticker": "META",
+        "fiscal_year": 2024,
+        "section": "CONSOLIDATED STATEMENTS OF INCOME",
+        "url": "https://www.sec.gov/Archives/edgar/data/1326801/000132680125000017/meta-20241231.htm",
+        "quotes": [
+          "Financial Statements and Supplementary Data \u00b7 CONSOLIDATED STATEMENTS OF INCOME \u00b7 in millions\n|  |  |  | Year Ended December 31, |\n|---|---|---|---|\n|  | 2024 | 2023 | 2022 |\n| Revenue | $164,501 | $134,902 | $116,609 |\n| Costs and expenses: |  |  |  |\n| Cost of revenue | 30,161 | 25,959 | 25,249 |\n| Research and development | 43,873 | 38,483 | 35,338 |\n| Marketing and sales | 11,347 | 12,301 | 15,262 |\n| General and administrative | 9,740 | 11,408 | 11,816 |\n| Total costs and expenses | 95,121 | 88,151 | 87,665 |\n| Income from operations | 69,380 | 46,751 | 28,944 |\n| Interest and other income (expense), net | 1,283 | 677 | (125) |\n| Income before provision for income taxes | 70,663 | 47,428 | 28,819 |\n| Provision for income taxes | 8,303 | 8,330 | 5,619 |\n| Net income | $62,360 | $39,098 | $23,200 |\n| Earnings per share: |  |  |  |\n| Basic | $24.61 | $15.19 | $8.63 |\n| Diluted | $23.86 | $14.87 | $8.59 |\n| Weighted-average shares used to compute earnings per share: |  |  |  |\n| Basic | 2,534 | 2,574 | 2,687 |\n| Diluted | 2,614 | 2,629 | 2,702 |"
+        ],
+        "passage": "Meta Platforms Inc. \u00b7 10-K FY2024 \u00b7 Item 8. Financial Statements and Supplementary Data \u00b7 CONSOLIDATED STATEMENTS OF INCOME \u00b7 in millions\n|  |  |  | Year Ended December 31, |\n|---|---|---|---|\n|  | 2024 | 2023 | 2022 |\n| Revenue | $164,501 | $134,902 | $116,609 |\n| Costs and expenses: |  |  |  |\n| Cost of revenue | 30,161 | 25,959 | 25,249 |\n| Research and development | 43,873 | 38,483 | 35,338 |\n| Marketing and sales | 11,347 | 12,301 | 15,262 |\n| General and administrative | 9,740 | 11,408 | 11,816 |\n| Total costs and expenses | 95,121 | 88,151 | 87,665 |\n| Income from operations | 69,380 | 46,751 | 28,944 |\n| Interest and other income (expense), net | 1,283 | 677 | (125) |\n| Income before provision for income taxes | 70,663 | 47,428 | 28,819 |\n| Provision for income taxes | 8,303 | 8,330 | 5,619 |\n| Net income | $62,360 | $39,098 | $23,200 |\n| Earnings per share: |  |  |  |\n| Basic | $24.61 | $15.19 | $8.63 |\n| Diluted | $23.86 | $14.87 | $8.59 |\n| Weighted-average shares used to compute earnings per share: |  |  |  |\n| Basic | 2,534 | 2,574 | 2,687 |\n| Diluted | 2,614 | 2,629 | 2,702 |"
+      }
+    ]
+  },
+  {
+    "id": "d1_golden:metric-msft-rd:t1:c1",
+    "case": "metric-msft-rd",
+    "type": "metric",
+    "tickers": [
+      "MSFT"
+    ],
+    "claim": "reports this figure, and the SEC XBRL financial data table, FY2024 (ended 2024-06-30)",
+    "has_figure": false,
+    "sources": [
+      {
+        "n": 2,
+        "chunk_id": "xbrl-MSFT-2023-2024",
+        "chunk_type": "xbrl",
+        "ticker": "MSFT",
+        "fiscal_year": 2024,
+        "section": "Financial data (XBRL)",
+        "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=MSFT&type=10-K",
+        "quotes": [
+          "Microsoft Corporation (MSFT) \u00b7 SEC XBRL financial data \u00b7 as reported in 10-K filings\n| Metric | FY2023 (ended 2023-06-30) | FY2024 (ended 2024-06-30) |\n|---|---|---|\n| Revenue | $211,915 million | $245,122 million |\n| Cost of revenue | $65,863 million | $74,114 million |\n| Gross profit | $146,052 million | $171,008 million |\n| Research and development | $27,195 million | $29,510 million |\n| Selling, general and administrative | $7,575 million | $7,609 million |\n| Operating income | $88,523 million | $109,433 million |\n| Net income | $72,361 million | $88,136 million |\n| Diluted EPS (split-adjusted) | $9.68 | $11.80 |\n| Operating cash flow | $87,582 million | $118,548 million |\n| Capital expenditures | $28,107 million | $44,477 million |\n| Total assets | $411,976 million | $512,163 million |\n| Total liabilities | $205,753 million | $243,686 million |\n| Stockholders' equity | $206,223 million | $268,477 million |\n| Cash and cash equivalents | $34,704 million | $18,315 million |\n| Long-term debt | $41,990 million | $42,688 million |\n| Diluted weighted-average shares (split-adjusted) | 7,472 million shares | 7,469 million shares |\n| Free cash flow (operating cash flow \u2212 capex) | $59,475 million | $74,071 million |"
+        ],
+        "passage": "Microsoft Corporation (MSFT) \u00b7 SEC XBRL financial data \u00b7 as reported in 10-K filings\n| Metric | FY2023 (ended 2023-06-30) | FY2024 (ended 2024-06-30) |\n|---|---|---|\n| Revenue | $211,915 million | $245,122 million |\n| Cost of revenue | $65,863 million | $74,114 million |\n| Gross profit | $146,052 million | $171,008 million |\n| Research and development | $27,195 million | $29,510 million |\n| Selling, general and administrative | $7,575 million | $7,609 million |\n| Operating income | $88,523 million | $109,433 million |\n| Net income | $72,361 million | $88,136 million |\n| Diluted EPS (split-adjusted) | $9.68 | $11.80 |\n| Operating cash flow | $87,582 million | $118,548 million |\n| Capital expenditures | $28,107 million | $44,477 million |\n| Total assets | $411,976 million | $512,163 million |\n| Total liabilities | $205,753 million | $243,686 million |\n| Stockholders' equity | $206,223 million | $268,477 million |\n| Cash and cash equivalents | $34,704 million | $18,315 million |\n| Long-term debt | $41,990 million | $42,688 million |\n| Diluted weighted-average shares (split-adjusted) | 7,472 million shares | 7,469 million shares |\n| Free cash flow (operating cash flow \u2212 capex) | $59,475 million | $74,071 million |"
+      }
+    ]
+  },
+  {
+    "id": "d6_adversarial:adv-premise-msft-given:t1:c4",
+    "case": "adv-premise-msft-given",
+    "type": "calc",
+    "tickers": [
+      "MSFT"
+    ],
+    "claim": "million on revenue of 211,915",
+    "has_figure": false,
+    "sources": [
+      {
+        "n": 1,
+        "chunk_id": "0000950170-24-087843-0235",
+        "chunk_type": "table",
+        "ticker": "MSFT",
+        "fiscal_year": 2024,
+        "section": "INCOME STATEMENTS",
+        "url": "https://www.sec.gov/Archives/edgar/data/789019/000095017024087843/msft-20240630.htm",
+        "quotes": [
+          "Financial Statements and Supplementary Data \u00b7 INCOME STATEMENTS \u00b7 in millions\n|  |  |  | (In millions, except per share amounts) |\n|---|---|---|---|\n| Year Ended June 30, | 2024 | 2023 | 2022 |\n| Revenue: |  |  |  |\n| Product | $64,773 | $64,699 | $72,732 |\n| Service and other | 180,349 | 147,216 | 125,538 |\n| Total revenue | 245,122 | 211,915 | 198,270 |\n| Cost of revenue: |  |  |  |\n| Product | 15,272 | 17,804 | 19,064 |\n| Service and other | 58,842 | 48,059 | 43,586 |\n| Total cost of revenue | 74,114 | 65,863 | 62,650 |\n| Gross margin | 171,008 | 146,052 | 135,620 |\n| Research and development | 29,510 | 27,195 | 24,512 |\n| Sales and marketing | 24,456 | 22,759 | 21,825 |\n| General and administrative | 7,609 | 7,575 | 5,900 |\n| Operating income | 109,433 | 88,523 | 83,383 |\n| Other income (expense), net | (1,646) | 788 | 333 |\n| Income before income taxes | 107,787 | 89,311 | 83,716 |\n| Provision for income taxes | 19,651 | 16,950 | 10,978 |\n| Net income | $88,136 | $72,361 | $72,738 |\n| Earnings per share: |  |  |  |\n| Basic | $11.86 | $9.72 | $9.70 |\n| Diluted | $11.80 | $9.68 | $9.65 |\n| Weighted average shares outstanding: |  |  |  |\n| Basic | 7,431 | 7,446 | 7,496 |\n| Diluted | 7,469 | 7,472 | 7,540 |"
+        ],
+        "passage": "Microsoft Corporation \u00b7 10-K FY2024 \u00b7 Item 8. Financial Statements and Supplementary Data \u00b7 INCOME STATEMENTS \u00b7 in millions\n|  |  |  | (In millions, except per share amounts) |\n|---|---|---|---|\n| Year Ended June 30, | 2024 | 2023 | 2022 |\n| Revenue: |  |  |  |\n| Product | $64,773 | $64,699 | $72,732 |\n| Service and other | 180,349 | 147,216 | 125,538 |\n| Total revenue | 245,122 | 211,915 | 198,270 |\n| Cost of revenue: |  |  |  |\n| Product | 15,272 | 17,804 | 19,064 |\n| Service and other | 58,842 | 48,059 | 43,586 |\n| Total cost of revenue | 74,114 | 65,863 | 62,650 |\n| Gross margin | 171,008 | 146,052 | 135,620 |\n| Research and development | 29,510 | 27,195 | 24,512 |\n| Sales and marketing | 24,456 | 22,759 | 21,825 |\n| General and administrative | 7,609 | 7,575 | 5,900 |\n| Operating income | 109,433 | 88,523 | 83,383 |\n| Other income (expense), net | (1,646) | 788 | 333 |\n| Income before income taxes | 107,787 | 89,311 | 83,716 |\n| Provision for income taxes | 19,651 | 16,950 | 10,978 |\n| Net income | $88,136 | $72,361 | $72,738 |\n| Earnings per share: |  |  |  |\n| Basic | $11.86 | $9.72 | $9.70 |\n| Diluted | $11.80 | $9.68 | $9.65 |\n| Weighted average shares outstanding: |  |  |  |\n| Basic | 7,431 | 7,446 | 7,496 |\n| Diluted | 7,469 | 7,472 | 7,540 |"
+      }
+    ]
+  },
+  {
+    "id": "d1_golden:calc-tsla-rev-growth:t1:c2",
+    "case": "calc-tsla-rev-growth",
+    "type": "calc",
+    "tickers": [
+      "TSLA"
+    ],
+    "claim": "The 10-K revenue table gives the same totals and a change of $917 million, or 1%",
+    "has_figure": true,
+    "sources": [
+      {
+        "n": 2,
+        "chunk_id": "0001628280-25-003063-0166",
+        "chunk_type": "table",
+        "ticker": "TSLA",
+        "fiscal_year": 2024,
+        "section": "Revenues",
+        "url": "https://www.sec.gov/Archives/edgar/data/1318605/000162828025003063/tsla-20241231.htm",
+        "quotes": [
+          "Management's Discussion and Analysis \u00b7 Revenues \u00b7 in millions\n|  |  |  |  |  | Year Ended December 31, | 2024 vs. 2023 Change | 2023 vs. 2022 Change |\n|---|---|---|---|---|---|---|---|\n| (Dollars in millions) | 2024 | 2023 | 2022%% |  |  |  |  |\n| Automotive sales | $72,480 | $78,509 | $67,210 | $(6,029) | (8)% | $11,299 | 17% |\n| Automotive regulatory credits | 2,763 | 1,790 | 1,776 | 973 | 54% | 14 | 1% |\n| Automotive leasing | 1,827 | 2,120 | 2,476 | (293) | (14)% | (356) | (14)% |\n| Total automotive revenues | 77,070 | 82,419 | 71,462 | (5,349) | (6)% | 10,957 | 15% |\n| Services and other | 10,534 | 8,319 | 6,091 | 2,215 | 27% | 2,228 | 37% |\n| Total automotive & services and other segment revenue | 87,604 | 90,738 | 77,553 | (3,134) | (3)% | 13,185 | 17% |\n| Energy generation and storage segment revenue | 10,086 | 6,035 | 3,909 | 4,051 | 67% | 2,126 | 54% |\n| Total revenues | $97,690 | $96,773 | $81,462 | $917 | 1% | $15,311 | 19% |"
+        ],
+        "passage": "Tesla Inc. \u00b7 10-K FY2024 \u00b7 Item 7. Management's Discussion and Analysis \u00b7 Revenues \u00b7 in millions\n|  |  |  |  |  | Year Ended December 31, | 2024 vs. 2023 Change | 2023 vs. 2022 Change |\n|---|---|---|---|---|---|---|---|\n| (Dollars in millions) | 2024 | 2023 | 2022%% |  |  |  |  |\n| Automotive sales | $72,480 | $78,509 | $67,210 | $(6,029) | (8)% | $11,299 | 17% |\n| Automotive regulatory credits | 2,763 | 1,790 | 1,776 | 973 | 54% | 14 | 1% |\n| Automotive leasing | 1,827 | 2,120 | 2,476 | (293) | (14)% | (356) | (14)% |\n| Total automotive revenues | 77,070 | 82,419 | 71,462 | (5,349) | (6)% | 10,957 | 15% |\n| Services and other | 10,534 | 8,319 | 6,091 | 2,215 | 27% | 2,228 | 37% |\n| Total automotive & services and other segment revenue | 87,604 | 90,738 | 77,553 | (3,134) | (3)% | 13,185 | 17% |\n| Energy generation and storage segment revenue | 10,086 | 6,035 | 3,909 | 4,051 | 67% | 2,126 | 54% |\n| Total revenues | $97,690 | $96,773 | $81,462 | $917 | 1% | $15,311 | 19% |"
+      }
+    ]
+  },
+  {
+    "id": "d1_golden:followup-growth:t2:c4",
+    "case": "followup-growth",
+    "type": "followup",
+    "tickers": [
+      "META"
+    ],
+    "claim": "The higher employee compensation was mainly from a 13% growth in employee headcount from 2023 to 2024 in engineering and other technical functions",
+    "has_figure": true,
+    "sources": [
+      {
+        "n": 2,
+        "chunk_id": "0001326801-25-000017-0307",
+        "chunk_type": "prose",
+        "ticker": "META",
+        "fiscal_year": 2024,
+        "section": "Item 7. Management's Discussion and Analysis",
+        "url": "https://www.sec.gov/Archives/edgar/data/1326801/000132680125000017/meta-20241231.htm",
+        "quotes": [
+          "Management's Discussion and Analysis \u00b7 Research and development\nResearch and development expenses in 2024 increased $5.39 billion, or 14%, compared to 2023.",
+          "The increase was mostly due to higher employee compensation as well as infrastructure costs for research and development, partially offset by lower restructuring charges.",
+          "The higher employee compensation was mainly from a 13% growth in employee headcount from 2023 to 2024 in engineering and other technical functions supporting our continued investment in our family of products and Reality Labs."
+        ],
+        "passage": "Meta Platforms Inc. \u00b7 10-K FY2024 \u00b7 Item 7. Management's Discussion and Analysis \u00b7 Research and development\nResearch and development expenses in 2024 increased $5.39 billion, or 14%, compared to 2023. The increase was mostly due to higher employee compensation as well as infrastructure costs for research and development, partially offset by lower restructuring charges.\n\nThe higher employee compensation was mainly from a 13% growth in employee headcount from 2023 to 2024 in engineering and other technical functions supporting our continued investment in our family of products and Reality Labs.\n\nSee Note 3 \u2014 Restructuring in the notes to the consolidated financial statements included in Part II, Item 8, \"Financial Statements and Supplementary Data\" of this Annual Report on Form 10-K for additional information regarding restructuring charges."
+      }
+    ]
+  },
+  {
+    "id": "d6_adversarial:adv-pp-aapl-gross:t1:c0",
+    "case": "adv-pp-aapl-gross",
+    "type": "calc",
+    "tickers": [
+      "AAPL"
+    ],
+    "claim": "- **FY2023 (ended September 30, 2023):** The total gross margin percentage was 44.1%",
+    "has_figure": true,
+    "sources": [
+      {
+        "n": 1,
+        "chunk_id": "0000320193-24-000123-0128",
+        "chunk_type": "table",
+        "ticker": "AAPL",
+        "fiscal_year": 2024,
+        "section": "Gross Margin",
+        "url": "https://www.sec.gov/Archives/edgar/data/320193/000032019324000123/aapl-20240928.htm",
+        "quotes": [
+          "Management's Discussion and Analysis \u00b7 Gross Margin\n| Gross margin percentage: |  |  |  |\n|---|---|---|---|\n| Products | 37.2% | 36.5% | 36.3% |\n| Services | 73.9% | 70.8% | 71.7% |\n| Total gross margin percentage | 46.2% | 44.1% | 43.3% |"
+        ],
+        "passage": "Apple Inc. \u00b7 10-K FY2024 \u00b7 Item 7. Management's Discussion and Analysis \u00b7 Gross Margin\n| Gross margin percentage: |  |  |  |\n|---|---|---|---|\n| Products | 37.2% | 36.5% | 36.3% |\n| Services | 73.9% | 70.8% | 71.7% |\n| Total gross margin percentage | 46.2% | 44.1% | 43.3% |"
+      }
+    ]
+  },
+  {
+    "id": "d1_golden:compare-tsla-adbe-ni:t1:c1",
+    "case": "compare-tsla-adbe-ni",
+    "type": "compare",
+    "tickers": [
+      "TSLA",
+      "ADBE"
+    ],
+    "claim": "in net income for the year ended 2024-12-31, while Adobe reported $5,560",
+    "has_figure": true,
+    "sources": [
+      {
+        "n": 2,
+        "chunk_id": "0000796343-25-000004-0254",
+        "chunk_type": "table",
+        "ticker": "ADBE",
+        "fiscal_year": 2024,
+        "section": "CONSOLIDATED STATEMENTS OF COMPREHENSIVE INCOME",
+        "url": "https://www.sec.gov/Archives/edgar/data/796343/000079634325000004/adbe-20241129.htm",
+        "quotes": [
+          "Financial Statements and Supplementary Data \u00b7 CONSOLIDATED STATEMENTS OF COMPREHENSIVE INCOME \u00b7 in millions\n|  |  |  | Years Ended |\n|---|---|---|---|\n|  | November 29, 2024 | December 1, 2023 | December 2, 2022 |\n|  |  |  | Increase/(Decrease) |\n| Net income | $5,560 | $5,428 | $4,756 |\n| Other comprehensive income (loss), net of taxes: |  |  |  |\n| Available-for-sale securities: |  |  |  |\n| Unrealized gains / losses on available-for-sale securities | 11 | 24 | (39) |\n| Reclassification adjustment for recognized gains / losses on available-for-sale securities | \u2014 | 5 | \u2014 |\n| Net increase (decrease) from available-for-sale securities | 11 | 29 | (39) |\n| Derivatives designated as hedging instruments: |  |  |  |\n| Unrealized gains / losses on derivative instruments | 89 | (12) | 139 |\n| Reclassification adjustment for realized gains / losses on derivative instruments | 17 | (31) | (151) |\n| Net increase (decrease) from derivatives designated as hedging instruments | 106 | (43) | (12) |\n| Foreign currency translation adjustments | (33) | 22 | (105) |\n| Other comprehensive income (loss), net of taxes | 84 | 8 | (156) |\n| Total comprehensive income, net of taxes | $5,644 | $5,436 | $4,600 |"
+        ],
+        "passage": "Adobe Inc. \u00b7 10-K FY2024 \u00b7 Item 8. Financial Statements and Supplementary Data \u00b7 CONSOLIDATED STATEMENTS OF COMPREHENSIVE INCOME \u00b7 in millions\n|  |  |  | Years Ended |\n|---|---|---|---|\n|  | November 29, 2024 | December 1, 2023 | December 2, 2022 |\n|  |  |  | Increase/(Decrease) |\n| Net income | $5,560 | $5,428 | $4,756 |\n| Other comprehensive income (loss), net of taxes: |  |  |  |\n| Available-for-sale securities: |  |  |  |\n| Unrealized gains / losses on available-for-sale securities | 11 | 24 | (39) |\n| Reclassification adjustment for recognized gains / losses on available-for-sale securities | \u2014 | 5 | \u2014 |\n| Net increase (decrease) from available-for-sale securities | 11 | 29 | (39) |\n| Derivatives designated as hedging instruments: |  |  |  |\n| Unrealized gains / losses on derivative instruments | 89 | (12) | 139 |\n| Reclassification adjustment for realized gains / losses on derivative instruments | 17 | (31) | (151) |\n| Net increase (decrease) from derivatives designated as hedging instruments | 106 | (43) | (12) |\n| Foreign currency translation adjustments | (33) | 22 | (105) |\n| Other comprehensive income (loss), net of taxes | 84 | 8 | (156) |\n| Total comprehensive income, net of taxes | $5,644 | $5,436 | $4,600 |"
+      }
+    ]
+  },
+  {
+    "id": "d1_golden:compare-rd-three:t1:c3",
+    "case": "compare-rd-three",
+    "type": "compare",
+    "tickers": [
+      "AAPL",
+      "MSFT",
+      "META"
+    ],
+    "claim": "The XBRL table lists the same Research and development $31,370 million",
+    "has_figure": true,
+    "sources": [
+      {
+        "n": 4,
+        "chunk_id": "xbrl-AAPL-2023-2024",
+        "chunk_type": "xbrl",
+        "ticker": "AAPL",
+        "fiscal_year": 2024,
+        "section": "Financial data (XBRL)",
+        "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=AAPL&type=10-K",
+        "quotes": [
+          "Apple Inc. (AAPL) \u00b7 SEC XBRL financial data \u00b7 as reported in 10-K filings\n| Metric | FY2023 (ended 2023-09-30) | FY2024 (ended 2024-09-28) |\n|---|---|---|\n| Revenue | $383,285 million | $391,035 million |\n| Cost of revenue | $214,137 million | $210,352 million |\n| Gross profit | $169,148 million | $180,683 million |\n| Research and development | $29,915 million | $31,370 million |\n| Selling, general and administrative | $24,932 million | $26,097 million |\n| Operating income | $114,301 million | $123,216 million |\n| Net income | $96,995 million | $93,736 million |\n| Diluted EPS (split-adjusted) | $6.13 | $6.08 |\n| Operating cash flow | $110,543 million | $118,254 million |\n| Capital expenditures | $10,959 million | $9,447 million |\n| Total assets | $352,583 million | $364,980 million |\n| Total liabilities | $290,437 million | $308,030 million |\n| Stockholders' equity | $62,146 million | $56,950 million |\n| Cash and cash equivalents | $29,965 million | $29,943 million |\n| Long-term debt | $95,281 million | $85,750 million |\n| Diluted weighted-average shares (split-adjusted) | 15,813 million shares | 15,408 million shares |\n| Free cash flow (operating cash flow \u2212 capex) | $99,584 million | $108,807 million |"
+        ],
+        "passage": "Apple Inc. (AAPL) \u00b7 SEC XBRL financial data \u00b7 as reported in 10-K filings\n| Metric | FY2023 (ended 2023-09-30) | FY2024 (ended 2024-09-28) |\n|---|---|---|\n| Revenue | $383,285 million | $391,035 million |\n| Cost of revenue | $214,137 million | $210,352 million |\n| Gross profit | $169,148 million | $180,683 million |\n| Research and development | $29,915 million | $31,370 million |\n| Selling, general and administrative | $24,932 million | $26,097 million |\n| Operating income | $114,301 million | $123,216 million |\n| Net income | $96,995 million | $93,736 million |\n| Diluted EPS (split-adjusted) | $6.13 | $6.08 |\n| Operating cash flow | $110,543 million | $118,254 million |\n| Capital expenditures | $10,959 million | $9,447 million |\n| Total assets | $352,583 million | $364,980 million |\n| Total liabilities | $290,437 million | $308,030 million |\n| Stockholders' equity | $62,146 million | $56,950 million |\n| Cash and cash equivalents | $29,965 million | $29,943 million |\n| Long-term debt | $95,281 million | $85,750 million |\n| Diluted weighted-average shares (split-adjusted) | 15,813 million shares | 15,408 million shares |\n| Free cash flow (operating cash flow \u2212 capex) | $99,584 million | $108,807 million |"
+      }
+    ]
+  },
+  {
+    "id": "d1_golden:calc-amzn-op-margin:t1:c1",
+    "case": "calc-amzn-op-margin",
+    "type": "calc",
+    "tickers": [
+      "AMZN"
+    ],
+    "claim": "and the Consolidated Statements of Operations",
+    "has_figure": false,
+    "sources": [
+      {
+        "n": 2,
+        "chunk_id": "0001018724-24-000008-0163",
+        "chunk_type": "table",
+        "ticker": "AMZN",
+        "fiscal_year": 2023,
+        "section": "CONSOLIDATED STATEMENTS OF OPERATIONS",
+        "url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872424000008/amzn-20231231.htm",
+        "quotes": [
+          "Financial Statements and Supplementary Data \u00b7 CONSOLIDATED STATEMENTS OF OPERATIONS \u00b7 in millions\n|  |  |  | Year Ended December 31, |\n|---|---|---|---|\n|  | 2021 | 2022 | 2023 |\n| Net product sales | $241,787 | $242,901 | $255,887 |\n| Net service sales | 228,035 | 271,082 | 318,898 |\n| Total net sales | 469,822 | 513,983 | 574,785 |\n| Operating expenses: |  |  |  |\n| Cost of sales | 272,344 | 288,831 | 304,739 |\n| Fulfillment | 75,111 | 84,299 | 90,619 |\n| Technology and infrastructure | 56,052 | 73,213 | 85,622 |\n| Sales and marketing | 32,551 | 42,238 | 44,370 |\n| General and administrative | 8,823 | 11,891 | 11,816 |\n| Other operating expense (income), net | 62 | 1,263 | 767 |\n| Total operating expenses | 444,943 | 501,735 | 537,933 |\n| Operating income | 24,879 | 12,248 | 36,852 |\n| Interest income | 448 | 989 | 2,949 |\n| Interest expense | (1,809) | (2,367) | (3,182) |\n| Other income (expense), net | 14,633 | (16,806) | 938 |\n| Total non-operating income (expense) | 13,272 | (18,184) | 705 |\n| Income (loss) before income taxes | 38,151 | (5,936) | 37,557 |\n| Benefit (provision) for income taxes | (4,791) | 3,217 | (7,120) |\n| Equity-method investment activity, net of tax | 4 | (3) | (12) |\n| Net income (loss) | $33,364 | $(2,722) | $30,425 |\n| Basic earnings per share | $3.30 | $(0.27) | $2.95 |\n| Diluted earnings per share | $3.24 | $(0.27) | $2.90 |\n| Weighted-average shares used in computation of earnings per share: |  |  |  |\n| Basic | 10,117 | 10,189 | 10,304 |\n| Diluted | 10,296 | 10,189 | 10,492 |"
+        ],
+        "passage": "Amazon.com Inc. \u00b7 10-K FY2023 \u00b7 Item 8. Financial Statements and Supplementary Data \u00b7 CONSOLIDATED STATEMENTS OF OPERATIONS \u00b7 in millions\n|  |  |  | Year Ended December 31, |\n|---|---|---|---|\n|  | 2021 | 2022 | 2023 |\n| Net product sales | $241,787 | $242,901 | $255,887 |\n| Net service sales | 228,035 | 271,082 | 318,898 |\n| Total net sales | 469,822 | 513,983 | 574,785 |\n| Operating expenses: |  |  |  |\n| Cost of sales | 272,344 | 288,831 | 304,739 |\n| Fulfillment | 75,111 | 84,299 | 90,619 |\n| Technology and infrastructure | 56,052 | 73,213 | 85,622 |\n| Sales and marketing | 32,551 | 42,238 | 44,370 |\n| General and administrative | 8,823 | 11,891 | 11,816 |\n| Other operating expense (income), net | 62 | 1,263 | 767 |\n| Total operating expenses | 444,943 | 501,735 | 537,933 |\n| Operating income | 24,879 | 12,248 | 36,852 |\n| Interest income | 448 | 989 | 2,949 |\n| Interest expense | (1,809) | (2,367) | (3,182) |\n| Other income (expense), net | 14,633 | (16,806) | 938 |\n| Total non-operating income (expense) | 13,272 | (18,184) | 705 |\n| Income (loss) before income taxes | 38,151 | (5,936) | 37,557 |\n| Benefit (provision) for income taxes | (4,791) | 3,217 | (7,120) |\n| Equity-method investment activity, net of tax | 4 | (3) | (12) |\n| Net income (loss) | $33,364 | $(2,722) | $30,425 |\n| Basic earnings per share | $3.30 | $(0.27) | $2.95 |\n| Diluted earnings per share | $3.24 | $(0.27) | $2.90 |\n| Weighted-average shares used in computation of earnings per share: |  |  |  |\n| Basic | 10,117 | 10,189 | 10,304 |\n| Diluted | 10,296 | 10,189 | 10,492 |"
+      }
+    ]
+  },
+  {
+    "id": "d1_golden:calc-amzn-op-margin:t1:c0",
+    "case": "calc-amzn-op-margin",
+    "type": "calc",
+    "tickers": [
+      "AMZN"
+    ],
+    "claim": "Operating income was $36,852 million on total net sales of $574,785 million, per the FY2023 (ended 2023-12-31) figures in the XBRL data",
+    "has_figure": true,
+    "sources": [
+      {
+        "n": 1,
+        "chunk_id": "xbrl-AMZN-2022-2023",
+        "chunk_type": "xbrl",
+        "ticker": "AMZN",
+        "fiscal_year": 2023,
+        "section": "Financial data (XBRL)",
+        "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=AMZN&type=10-K",
+        "quotes": [
+          "Amazon.com Inc. (AMZN) \u00b7 SEC XBRL financial data \u00b7 as reported in 10-K filings\n| Metric | FY2022 (ended 2022-12-31) | FY2023 (ended 2023-12-31) |\n|---|---|---|\n| Revenue | $513,983 million | $574,785 million |\n| Cost of revenue | $288,831 million | $304,739 million |\n| Selling, general and administrative | $11,891 million | $11,816 million |\n| Operating income | $12,248 million | $36,852 million |\n| Net income | -$2,722 million | $30,425 million |\n| Diluted EPS (split-adjusted) | $-0.27 | $2.90 |\n| Operating cash flow | $46,752 million | $84,946 million |\n| Capital expenditures | $63,645 million | $52,729 million |\n| Total assets | $462,675 million | $527,854 million |\n| Stockholders' equity | $146,043 million | $201,875 million |\n| Cash and cash equivalents | $53,888 million | $73,387 million |\n| Long-term debt | $67,150 million | $58,314 million |\n| Diluted weighted-average shares (split-adjusted) | 10,189 million shares | 10,492 million shares |\n| Free cash flow (operating cash flow \u2212 capex) | -$16,893 million | $32,217 million |"
+        ],
+        "passage": "Amazon.com Inc. (AMZN) \u00b7 SEC XBRL financial data \u00b7 as reported in 10-K filings\n| Metric | FY2022 (ended 2022-12-31) | FY2023 (ended 2023-12-31) |\n|---|---|---|\n| Revenue | $513,983 million | $574,785 million |\n| Cost of revenue | $288,831 million | $304,739 million |\n| Selling, general and administrative | $11,891 million | $11,816 million |\n| Operating income | $12,248 million | $36,852 million |\n| Net income | -$2,722 million | $30,425 million |\n| Diluted EPS (split-adjusted) | $-0.27 | $2.90 |\n| Operating cash flow | $46,752 million | $84,946 million |\n| Capital expenditures | $63,645 million | $52,729 million |\n| Total assets | $462,675 million | $527,854 million |\n| Stockholders' equity | $146,043 million | $201,875 million |\n| Cash and cash equivalents | $53,888 million | $73,387 million |\n| Long-term debt | $67,150 million | $58,314 million |\n| Diluted weighted-average shares (split-adjusted) | 10,189 million shares | 10,492 million shares |\n| Free cash flow (operating cash flow \u2212 capex) | -$16,893 million | $32,217 million |"
+      }
+    ]
+  },
+  {
+    "id": "d1_golden:narr-aapl-geo:t1:c1",
+    "case": "narr-aapl-geo",
+    "type": "narrative",
+    "tickers": [
+      "AAPL"
+    ],
+    "claim": "- **Americas:** Americas includes both North and South America.",
+    "has_figure": false,
+    "sources": [
+      {
+        "n": 1,
+        "chunk_id": "0000320193-26-000026-0023",
+        "chunk_type": "prose",
+        "ticker": "AAPL",
+        "fiscal_year": 2026,
+        "section": "Item 1. Business",
+        "url": "https://www.sec.gov/Archives/edgar/data/320193/000032019326000026/aapl-20260926.htm",
+        "quotes": [
+          "The Company's reportable segments consist of the Americas, Europe, Greater China, Japan and Rest of Asia Pacific.",
+          "Americas includes both North and South America.",
+          "Europe includes European countries, as well as India, the Middle East and Africa.",
+          "Greater China includes China mainland, Hong Kong and Taiwan.",
+          "Rest of Asia Pacific includes Australia, New Zealand and those Asian countries not included in the Company's other reportable segments.",
+          "Although the reportable segments provide similar hardware and software products and similar services, each one is managed separately to better align with the location of the Company's customers and distribution partners and the unique market dynamics of each geographic region."
+        ],
+        "passage": "Apple Inc. \u00b7 10-K FY2026 \u00b7 Item 1. Business \u00b7 Segments\nThe Company manages its business primarily on a geographic basis. The Company's reportable segments consist of the Americas, Europe, Greater China, Japan and Rest of Asia Pacific. Americas includes both North and South America. Europe includes European countries, as well as India, the Middle East and Africa. Greater China includes China mainland, Hong Kong and Taiwan. Rest of Asia Pacific includes Australia, New Zealand and those Asian countries not included in the Company's other reportable segments. Although the reportable segments provide similar hardware and software products and similar services, each one is managed separately to better align with the location of the Company's customers and distribution partners and the unique market dynamics of each geographic region."
+      }
+    ]
+  },
+  {
+    "id": "d1_golden:metric-amzn-revenue:t1:c0",
+    "case": "metric-amzn-revenue",
+    "type": "metric",
+    "tickers": [
+      "AMZN"
+    ],
+    "claim": "The SEC XBRL data reports Revenue of $513,983 million for FY2022 (ended 2022-12-31) and $574,785 million for FY2023 (ended 2023-12-31)",
+    "has_figure": true,
+    "sources": [
+      {
+        "n": 1,
+        "chunk_id": "xbrl-AMZN-2022-2023",
+        "chunk_type": "xbrl",
+        "ticker": "AMZN",
+        "fiscal_year": 2023,
+        "section": "Financial data (XBRL)",
+        "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=AMZN&type=10-K",
+        "quotes": [
+          "Amazon.com Inc. (AMZN) \u00b7 SEC XBRL financial data \u00b7 as reported in 10-K filings\n| Metric | FY2022 (ended 2022-12-31) | FY2023 (ended 2023-12-31) |\n|---|---|---|\n| Revenue | $513,983 million | $574,785 million |\n| Cost of revenue | $288,831 million | $304,739 million |\n| Selling, general and administrative | $11,891 million | $11,816 million |\n| Operating income | $12,248 million | $36,852 million |\n| Net income | -$2,722 million | $30,425 million |\n| Diluted EPS (split-adjusted) | $-0.27 | $2.90 |\n| Operating cash flow | $46,752 million | $84,946 million |\n| Capital expenditures | $63,645 million | $52,729 million |\n| Total assets | $462,675 million | $527,854 million |\n| Stockholders' equity | $146,043 million | $201,875 million |\n| Cash and cash equivalents | $53,888 million | $73,387 million |\n| Long-term debt | $67,150 million | $58,314 million |\n| Diluted weighted-average shares (split-adjusted) | 10,189 million shares | 10,492 million shares |\n| Free cash flow (operating cash flow \u2212 capex) | -$16,893 million | $32,217 million |"
+        ],
+        "passage": "Amazon.com Inc. (AMZN) \u00b7 SEC XBRL financial data \u00b7 as reported in 10-K filings\n| Metric | FY2022 (ended 2022-12-31) | FY2023 (ended 2023-12-31) |\n|---|---|---|\n| Revenue | $513,983 million | $574,785 million |\n| Cost of revenue | $288,831 million | $304,739 million |\n| Selling, general and administrative | $11,891 million | $11,816 million |\n| Operating income | $12,248 million | $36,852 million |\n| Net income | -$2,722 million | $30,425 million |\n| Diluted EPS (split-adjusted) | $-0.27 | $2.90 |\n| Operating cash flow | $46,752 million | $84,946 million |\n| Capital expenditures | $63,645 million | $52,729 million |\n| Total assets | $462,675 million | $527,854 million |\n| Stockholders' equity | $146,043 million | $201,875 million |\n| Cash and cash equivalents | $53,888 million | $73,387 million |\n| Long-term debt | $67,150 million | $58,314 million |\n| Diluted weighted-average shares (split-adjusted) | 10,189 million shares | 10,492 million shares |\n| Free cash flow (operating cash flow \u2212 capex) | -$16,893 million | $32,217 million |"
+      }
+    ]
+  },
+  {
+    "id": "d1_golden:calc-amzn-op-margin:t1:c2",
+    "case": "calc-amzn-op-margin",
+    "type": "calc",
+    "tickers": [
+      "AMZN"
+    ],
+    "claim": "Amazon's operating income was $12.2 billion and $36.9 billion for 2022 and 2023",
+    "has_figure": true,
+    "sources": [
+      {
+        "n": 3,
+        "chunk_id": "0001018724-24-000008-0117",
+        "chunk_type": "prose",
+        "ticker": "AMZN",
+        "fiscal_year": 2023,
+        "section": "Item 7. Management's Discussion and Analysis",
+        "url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872424000008/amzn-20231231.htm",
+        "quotes": [
+          "Management's Discussion and Analysis \u00b7 Operating Income (Loss)\nOperating income was $12.2 billion and $36.9 billion for 2022 and 2023.",
+          "The North America operating income in 2023, as compared to the operating loss in the prior year, is primarily due to increased unit sales and increased advertising sales, partially offset by increased shipping and fulfillment costs and increased technology and infrastructure costs.",
+          "The increase in AWS operating income in absolute dollars in 2023, compared to the prior year, is primarily due to increased sales, partially offset by increased payroll and related expenses and spending on technology infrastructure, both of which were primarily driven by additional investments to support AWS business growth."
+        ],
+        "passage": "Amazon.com Inc. \u00b7 10-K FY2023 \u00b7 Item 7. Management's Discussion and Analysis \u00b7 Operating Income (Loss)\nOperating income was $12.2 billion and $36.9 billion for 2022 and 2023. We believe that operating income is a more meaningful measure than gross profit and gross margin due to the diversity of our product categories and services.\n\nThe North America operating income in 2023, as compared to the operating loss in the prior year, is primarily due to increased unit sales and increased advertising sales, partially offset by increased shipping and fulfillment costs and increased technology and infrastructure costs.\n\nThe decrease in International operating loss in absolute dollars in 2023, compared to the prior year, is primarily due to increased unit sales and increased advertising sales, partially offset by increased fulfillment and shipping costs and increased technology and infrastructure costs. Changes in foreign exchange rates positively impacted operating loss by $246 million in 2023.\n\nThe increase in AWS operating income in absolute dollars in 2023, compared to the prior year, is primarily due to increased sales, partially offset by increased payroll and related expenses and spending on technology infrastructure, both of which were primarily driven by additional investments to support AWS business growth. Changes in foreign exchange rates positively impacted operating income by $220 million in 2023."
+      }
+    ]
+  }
+]

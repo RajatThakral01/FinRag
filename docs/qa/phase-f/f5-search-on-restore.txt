@@ -1,0 +1,45 @@
+== vector search (nearest to an Apple net-sales chunk's embedding)
+            id             | ticker | fiscal_year |  dist  
+---------------------------+--------+-------------+--------
+ 0000320193-26-000026-0024 | AAPL   |        2026 | 0.0000
+ 0000320193-25-000079-0023 | AAPL   |        2025 | 0.0051
+ 0000320193-24-000123-0023 | AAPL   |        2024 | 0.0068
+ 0000320193-25-000079-0246 | AAPL   |        2025 | 0.1654
+ 0000320193-24-000123-0246 | AAPL   |        2024 | 0.1676
+(5 rows)
+
+SET
+                      QUERY PLAN                      
+------------------------------------------------------
+ Limit
+   InitPlan 1
+     ->  Limit
+           ->  Seq Scan on chunks chunks_1
+                 Disabled: true
+   ->  Index Scan using ix_chunks_embedding on chunks
+         Order By: (embedding <=> (InitPlan 1).col1)
+(7 rows)
+
+== full-text search
+            id             | ticker | fiscal_year | rank  
+---------------------------+--------+-------------+-------
+ 0001193125-26-323660-0156 | MSFT   |        2026 | 0.943
+ 0001193125-26-323660-0228 | MSFT   |        2026 | 0.938
+ 0000950170-25-100235-0229 | MSFT   |        2025 | 0.932
+ 0000950170-24-087843-0261 | MSFT   |        2024 | 0.912
+ 0000950170-25-100235-0160 | MSFT   |        2025 | 0.902
+(5 rows)
+
+                             QUERY PLAN                             
+--------------------------------------------------------------------
+ Bitmap Heap Scan on chunks
+   Recheck Cond: (tsv @@ '''research'' & ''develop'''::tsquery)
+   ->  Bitmap Index Scan on ix_chunks_tsv
+         Index Cond: (tsv @@ '''research'' & ''develop'''::tsquery)
+(4 rows)
+
+== same queries on source (for equality)
+ 0001193125-26-323660-0156,0001193125-26-323660-0228,0000950170-25-100235-0229,0000950170-24-087843-0261,0000950170-25-100235-0160
+
+ 0001193125-26-323660-0156,0001193125-26-323660-0228,0000950170-25-100235-0229,0000950170-24-087843-0261,0000950170-25-100235-0160
+

@@ -1,0 +1,2265 @@
+{
+  "meta": {
+    "timestamp": "2026-12-05 00:40 UTC",
+    "model": "claude-haiku-5-5",
+    "rerank": true,
+    "golden": "evals/golden.jsonl",
+    "repeat": 1,
+    "filters": {
+      "ids": null,
+      "types": null,
+      "limit": null
+    }
+  },
+  "summary": {
+    "passed": 63,
+    "total": 63,
+    "by_type": {
+      "metric": {
+        "passed": 36,
+        "total": 36
+      },
+      "calc": {
+        "passed": 11,
+        "total": 11
+      },
+      "compare": {
+        "passed": 3,
+        "total": 3
+      },
+      "narrative": {
+        "passed": 6,
+        "total": 6
+      },
+      "direct": {
+        "passed": 2,
+        "total": 2
+      },
+      "refusal": {
+        "passed": 3,
+        "total": 3
+      },
+      "followup": {
+        "passed": 2,
+        "total": 2
+      }
+    },
+    "grounded_answers": 58,
+    "fully_verified": 51,
+    "with_citations": 58,
+    "false_refusals": 0,
+    "errors": 0,
+    "latency_p50_ms": 5835,
+    "latency_p95_ms": 13550,
+    "cost_total_usd": 0.1232,
+    "cost_per_query_usd": 0.00195,
+    "llm_calls": 171
+  },
+  "cases": [
+    {
+      "id": "metric-aapl-revenue",
+      "type": "metric",
+      "question": "What was Apple's total net sales in fiscal 2024?",
+      "resolved_question": "What was Apple's total net sales in fiscal 2024?",
+      "answer": "Apple's total net sales in fiscal 2024 were $391,035 million[1] ($391.0 billion). The fiscal year ended September 28, 2024.\n\nThe 10-K breaks this into Products $294,866 million and Services $96,169 million[2], both in millions. Total net sales rose from $383,285 million[2] in fiscal 2023.",
+      "answer_source": "generated",
+      "route": "retrieve",
+      "tickers": [
+        "AAPL"
+      ],
+      "verification_status": "verified",
+      "unverified_figures": [],
+      "citations": 2,
+      "computations": 0,
+      "cache_hit": true,
+      "warning": null,
+      "usage": {
+        "llm_calls": 2,
+        "input_tokens": 8224,
+        "output_tokens": 608,
+        "cost_usd": 0.001126
+      },
+      "latency_ms": 7691,
+      "refused": false,
+      "figures": [
+        {
+          "value": 391035000000,
+          "unit": "usd",
+          "found": true,
+          "via": "expected"
+        }
+      ],
+      "passed": true
+    },
+    {
+      "id": "metric-aapl-net_income",
+      "type": "metric",
+      "question": "What was Apple's net income in fiscal 2024?",
+      "resolved_question": "What was Apple's net income in fiscal 2024?",
+      "answer": "Apple's net income for fiscal 2024, the year ended September 28, 2024, was $93,736 million[1] (about $93.7 billion). The consolidated statement of operations reports the same figure, $93,736[2] for that year.\n\nThe 10-K attributes the effective tax rate increase to a one-time income tax charge of $10.2 billion, net, related to the State Aid Decision[3]. Fiscal 2023 net income was $96,995 million[1].",
+      "answer_source": "generated",
+      "route": "retrieve",
+      "tickers": [
+        "AAPL"
+      ],
+      "verification_status": "verified",
+      "unverified_figures": [],
+      "citations": 3,
+      "computations": 0,
+      "cache_hit": false,
+      "warning": null,
+      "usage": {
+        "llm_calls": 2,
+        "input_tokens": 9524,
+        "output_tokens": 630,
+        "cost_usd": 0.001267
+      },
+      "latency_ms": 12116,
+      "refused": false,
+      "figures": [
+        {
+          "value": 93736000000,
+          "unit": "usd",
+          "found": true,
+          "via": "expected"
+        }
+      ],
+      "passed": true
+    },
+    {
+      "id": "metric-aapl-rd",
+      "type": "metric",
+      "question": "How much did Apple spend on research and development in fiscal 2024?",
+      "resolved_question": "How much did Apple spend on research and development in fiscal 2024?",
+      "answer": "Apple spent $31,370 million[1] on research and development in fiscal 2024, which ended September 28, 2024 (about $31.4 billion).\n\n- **Share of sales:** R&D was 8%[2] of total net sales in 2024.\n- **Year-over-year:** This is up from $29,915 million[3] in fiscal 2023 (ended September 30, 2023), a 4.86% increase by my calculation. The 10-K reports this as a 5% change.\n- **Driver:** The growth in R&D expense during 2024 compared to 2023 was driven primarily by increases in headcount-related expenses.[4]",
+      "answer_source": "generated",
+      "route": "retrieve",
+      "tickers": [
+        "AAPL"
+      ],
+      "verification_status": "verified",
+      "unverified_figures": [],
+      "citations": 4,
+      "computations": 1,
+      "cache_hit": false,
+      "warning": null,
+      "usage": {
+        "llm_calls": 3,
+        "input_tokens": 15548,
+        "output_tokens": 678,
+        "cost_usd": 0.001894
+      },
+      "latency_ms": 13081,
+      "refused": false,
+      "figures": [
+        {
+          "value": 31370000000,
+          "unit": "usd",
+          "found": true,
+          "via": "expected"
+        }
+      ],
+      "passed": true
+    },
+    {
+      "id": "metric-aapl-operating_income",
+      "type": "metric",
+      "question": "What was Apple's operating income in fiscal 2024?",
+      "resolved_question": "What was Apple's operating income in fiscal 2024?",
+      "answer": "Apple's operating income in fiscal 2024, which ended September 28, 2024, was $123,216 million[1] (about $123.2 billion). The consolidated statement of operations reports the same figure: Operating income 123,216[2], in millions.\n\nFor comparison, fiscal 2023 (ended September 30, 2023) operating income was $114,301 million[1].",
+      "answer_source": "generated",
+      "route": "retrieve",
+      "tickers": [
+        "AAPL"
+      ],
+      "verification_status": "verified",
+      "unverified_figures": [],
+      "citations": 2,
+      "computations": 0,
+      "cache_hit": true,
+      "warning": null,
+      "usage": {
+        "llm_calls": 2,
+        "input_tokens": 9532,
+        "output_tokens": 504,
+        "cost_usd": 0.001205
+      },
+      "latency_ms": 4005,
+      "refused": false,
+      "figures": [
+        {
+          "value": 123216000000,
+          "unit": "usd",
+          "found": true,
+          "via": "expected"
+        }
+      ],
+      "passed": true
+    },
+    {
+      "id": "metric-msft-revenue",
+      "type": "metric",
+      "question": "What was Microsoft's total revenue in fiscal year 2024?",
+      "resolved_question": "What was Microsoft's total revenue in fiscal year 2024?",
+      "answer": "Microsoft's total revenue for fiscal year 2024 (the year ended June 30, 2024) was $245,122 million[1], or about $245.1 billion. This is up from $211,915 million[1] in FY2023.\n\nThe 10-K income statement reports the same figure, with service and other revenue of 180,349[2] and product revenue of $64,773[2] (both in millions) making up the total.",
+      "answer_source": "generated",
+      "route": "retrieve",
+      "tickers": [
+        "MSFT"
+      ],
+      "verification_status": "verified",
+      "unverified_figures": [],
+      "citations": 2,
+      "computations": 0,
+      "cache_hit": true,
+      "warning": null,
+      "usage": {
+        "llm_calls": 2,
+        "input_tokens": 10667,
+        "output_tokens": 584,
+        "cost_usd": 0.001359
+      },
+      "latency_ms": 4402,
+      "refused": false,
+      "figures": [
+        {
+          "value": 245122000000,
+          "unit": "usd",
+          "found": true,
+          "via": "expected"
+        }
+      ],
+      "passed": true
+    },
+    {
+      "id": "metric-msft-net_income",
+      "type": "metric",
+      "question": "What was Microsoft's net income in fiscal year 2024?",
+      "resolved_question": "What was Microsoft's net income in fiscal year 2024?",
+      "answer": "Microsoft's net income for fiscal year 2024, which ended June 30, 2024, was $88,136 million[1], or about $88.1 billion. The income statement shows this as the net income for the year ended June 30, 2024. Diluted EPS for FY2024 was $11.80[2], on 7,469 diluted weighted average shares outstanding[1].",
+      "answer_source": "generated",
+      "route": "retrieve",
+      "tickers": [
+        "MSFT"
+      ],
+      "verification_status": "partial",
+      "unverified_figures": [
+        "7,469"
+      ],
+      "citations": 2,
+      "computations": 0,
+      "cache_hit": true,
+      "warning": "Could not trace 1 figure(s) to the filings: 7,469.",
+      "usage": {
+        "llm_calls": 3,
+        "input_tokens": 18703,
+        "output_tokens": 853,
+        "cost_usd": 0.002297
+      },
+      "latency_ms": 6461,
+      "refused": false,
+      "figures": [
+        {
+          "value": 88136000000,
+          "unit": "usd",
+          "found": true,
+          "via": "expected"
+        }
+      ],
+      "passed": true
+    },
+    {
+      "id": "metric-msft-rd",
+      "type": "metric",
+      "question": "How much did Microsoft spend on research and development in fiscal year 2024?",
+      "resolved_question": "How much did Microsoft spend on research and development in fiscal year 2024?",
+      "answer": "Microsoft spent **$29,510 million (about $29.5 billion)** on research and development in fiscal year 2024, which ended June 30, 2024. The XBRL financial data lists this figure for FY2024 (ended 2024-06-30)[1], and the income statement matches it.\n\nFor context:\n- **Year-over-year change:** R&D increased $2.3 billion or 9% driven by Gaming, with 7 points of growth from the Activision Blizzard acquisition, and investments in cloud engineering.[2]\n- **Share of revenue:** R&D was 12% (of revenue) in 2024 versus 13% in 2023[3].\n- **Prior-year base:** FY2023 R&D was $27,195 million.",
+      "answer_source": "generated",
+      "route": "retrieve",
+      "tickers": [
+        "MSFT"
+      ],
+      "verification_status": "verified",
+      "unverified_figures": [],
+      "citations": 3,
+      "computations": 0,
+      "cache_hit": true,
+      "warning": null,
+      "usage": {
+        "llm_calls": 2,
+        "input_tokens": 8995,
+        "output_tokens": 653,
+        "cost_usd": 0.001226
+      },
+      "latency_ms": 5356,
+      "refused": false,
+      "figures": [
+        {
+          "value": 29510000000,
+          "unit": "usd",
+          "found": true,
+          "via": "expected"
+        }
+      ],
+      "passed": true
+    },
+    {
+      "id": "metric-msft-operating_income",
+      "type": "metric",
+      "question": "What was Microsoft's operating income in fiscal year 2024?",
+      "resolved_question": "What was Microsoft's operating income in fiscal year 2024?",
+      "answer": "Microsoft's operating income for fiscal year 2024 (ended June 30, 2024) was $109,433 million[1] ($109.4 billion). The FY2024 income statement reports the same figure, Operating income 109,433[2], and the MD&A notes that operating income increased $20.9 billion or 24% driven by growth across each of our segments.[3]",
+      "answer_source": "generated",
+      "route": "retrieve",
+      "tickers": [
+        "MSFT"
+      ],
+      "verification_status": "verified",
+      "unverified_figures": [],
+      "citations": 3,
+      "computations": 0,
+      "cache_hit": true,
+      "warning": null,
+      "usage": {
+        "llm_calls": 2,
+        "input_tokens": 10239,
+        "output_tokens": 471,
+        "cost_usd": 0.001259
+      },
+      "latency_ms": 4237,
+      "refused": false,
+      "figures": [
+        {
+          "value": 109433000000,
+          "unit": "usd",
+          "found": true,
+          "via": "expected"
+        }
+      ],
+      "passed": true
+    },
+    {
+      "id": "metric-nvda-revenue",
+      "type": "metric",
+      "question": "What was NVIDIA's revenue in fiscal year 2024?",
+      "resolved_question": "What was NVIDIA's revenue in fiscal year 2024?",
+      "answer": "NVIDIA's revenue for fiscal year 2024, which ended January 28, 2024, was $60,922 million[1] (about $60.9 billion). The MD&A describes this as up 126% from a year ago.[2]",
+      "answer_source": "generated",
+      "route": "retrieve",
+      "tickers": [
+        "NVDA"
+      ],
+      "verification_status": "verified",
+      "unverified_figures": [],
+      "citations": 2,
+      "computations": 0,
+      "cache_hit": true,
+      "warning": null,
+      "usage": {
+        "llm_calls": 2,
+        "input_tokens": 9294,
+        "output_tokens": 341,
+        "cost_usd": 0.0011
+      },
+      "latency_ms": 3282,
+      "refused": false,
+      "figures": [
+        {
+          "value": 60922000000,
+          "unit": "usd",
+          "found": true,
+          "via": "expected"
+        }
+      ],
+      "passed": true
+    },
+    {
+      "id": "metric-nvda-net_income",
+      "type": "metric",
+      "question": "What was NVIDIA's net income in fiscal year 2024?",
+      "resolved_question": "What was NVIDIA's net income in fiscal year 2024?",
+      "answer": "NVIDIA's net income for fiscal year 2024, which ended January 28, 2024, was $29,760 million[1] (about $29.8 billion). That was up from $4,368[2] million in fiscal 2023, a change of 581%.",
+      "answer_source": "generated",
+      "route": "retrieve",
+      "tickers": [
+        "NVDA"
+      ],
+      "verification_status": "verified",
+      "unverified_figures": [],
+      "citations": 2,
+      "computations": 0,
+      "cache_hit": true,
+      "warning": null,
+      "usage": {
+        "llm_calls": 2,
+        "input_tokens": 9652,
+        "output_tokens": 491,
+        "cost_usd": 0.001211
+      },
+      "latency_ms": 4121,
+      "refused": false,
+      "figures": [
+        {
+          "value": 29760000000,
+          "unit": "usd",
+          "found": true,
+          "via": "expected"
+        }
+      ],
+      "passed": true
+    },
+    {
+      "id": "metric-nvda-rd",
+      "type": "metric",
+      "question": "How much did NVIDIA spend on research and development in fiscal year 2024?",
+      "resolved_question": "How much did NVIDIA spend on research and development in fiscal year 2024?",
+      "answer": "NVIDIA spent **$8,675 million** (about $8.7 billion) on research and development in fiscal year 2024, which ended January 28, 2024. Research and development[1] expense was $8,675 million for that year, compared with $7,339 million in fiscal 2023 (ended January 29, 2023).\n\nThe MD&A reports that Research and development expenses[2] rose by $1,336 million, or 18%, year over year. R&D was 14.2% of net revenue in fiscal 2024, down from 27.2% in fiscal 2023.",
+      "answer_source": "generated",
+      "route": "retrieve",
+      "tickers": [
+        "NVDA"
+      ],
+      "verification_status": "verified",
+      "unverified_figures": [],
+      "citations": 2,
+      "computations": 0,
+      "cache_hit": true,
+      "warning": null,
+      "usage": {
+        "llm_calls": 2,
+        "input_tokens": 9435,
+        "output_tokens": 618,
+        "cost_usd": 0.001252
+      },
+      "latency_ms": 5061,
+      "refused": false,
+      "figures": [
+        {
+          "value": 8675000000,
+          "unit": "usd",
+          "found": true,
+          "via": "expected"
+        }
+      ],
+      "passed": true
+    },
+    {
+      "id": "metric-nvda-operating_income",
+      "type": "metric",
+      "question": "What was NVIDIA's operating income in fiscal year 2024?",
+      "resolved_question": "What was NVIDIA's operating income in fiscal year 2024?",
+      "answer": "NVIDIA's operating income for fiscal year 2024, which ended January 28, 2024, was $32,972 million[1] (about $33.0 billion). That was up from $4,224 million[2] in fiscal 2023.\n\nBy segment, Compute & Networking[3] contributed operating income of $32,016 million and Graphics contributed $5,846 million. All Other recorded an operating loss of $4,890 million.",
+      "answer_source": "generated",
+      "route": "retrieve",
+      "tickers": [
+        "NVDA"
+      ],
+      "verification_status": "verified",
+      "unverified_figures": [],
+      "citations": 3,
+      "computations": 0,
+      "cache_hit": false,
+      "warning": null,
+      "usage": {
+        "llm_calls": 2,
+        "input_tokens": 9786,
+        "output_tokens": 631,
+        "cost_usd": 0.001294
+      },
+      "latency_ms": 5937,
+      "refused": false,
+      "figures": [
+        {
+          "value": 32972000000,
+          "unit": "usd",
+          "found": true,
+          "via": "expected"
+        }
+      ],
+      "passed": true
+    },
+    {
+      "id": "metric-tsla-revenue",
+      "type": "metric",
+      "question": "What was Tesla's total revenues in 2024?",
+      "resolved_question": "What was Tesla's total revenues in 2024?",
+      "answer": "Tesla's total revenues for fiscal year 2024 (year ended December 31, 2024) were $97,690 million[1], or about $97.7 billion. The MD&A reports that this was $917 million, or 1%[2], higher than the prior year.",
+      "answer_source": "generated",
+      "route": "retrieve",
+      "tickers": [
+        "TSLA"
+      ],
+      "verification_status": "verified",
+      "unverified_figures": [],
+      "citations": 2,
+      "computations": 0,
+      "cache_hit": true,
+      "warning": null,
+      "usage": {
+        "llm_calls": 3,
+        "input_tokens": 19896,
+        "output_tokens": 916,
+        "cost_usd": 0.002448
+      },
+      "latency_ms": 7157,
+      "refused": false,
+      "figures": [
+        {
+          "value": 97690000000,
+          "unit": "usd",
+          "found": true,
+          "via": "expected"
+        }
+      ],
+      "passed": true
+    },
+    {
+      "id": "metric-tsla-net_income",
+      "type": "metric",
+      "question": "What was Tesla's net income in 2024?",
+      "resolved_question": "What was Tesla's net income in 2024?",
+      "answer": "Tesla's FY2024 net income (year ended December 31, 2024) was $7,091 million[1], which is the figure the XBRL summary reports as net income. That is net income attributable to common stockholders.\n\nThe consolidated figure before noncontrolling interests is higher. The income statement shows Net income of 7,153[2] (in millions) for 2024, with Net income (loss) attributable to noncontrolling interests and redeemable noncontrolling interests in subsidiaries of 62[2] (in millions), which leaves $7,091[2] (in millions) attributable to common stockholders.\n\nSo the 2024 figures are:\n- Consolidated net income: $7,153 million (about $7.2 billion)\n- Net income attributable to common stockholders: $7,091 million (about $7.1 billion)\n\nFor context, the 2024 result included a one-time item from adopting the new crypto assets standard. The 10-K says that the unaudited impact of adoption for the three months ended December 31, 2024 was to increase Digital assets, net by $347 million[3], and that this contributed $270 million to Net income attributable to common stockholders[3].",
+      "answer_source": "generated",
+      "route": "retrieve",
+      "tickers": [
+        "TSLA"
+      ],
+      "verification_status": "verified",
+      "unverified_figures": [],
+      "citations": 3,
+      "computations": 0,
+      "cache_hit": true,
+      "warning": null,
+      "usage": {
+        "llm_calls": 2,
+        "input_tokens": 9877,
+        "output_tokens": 988,
+        "cost_usd": 0.001482
+      },
+      "latency_ms": 5653,
+      "refused": false,
+      "figures": [
+        {
+          "value": 7091000000,
+          "unit": "usd",
+          "found": true,
+          "via": "expected"
+        }
+      ],
+      "passed": true
+    },
+    {
+      "id": "metric-tsla-rd",
+      "type": "metric",
+      "question": "How much did Tesla spend on research and development in 2024?",
+      "resolved_question": "How much did Tesla spend on research and development in 2024?",
+      "answer": "Tesla spent **$4,540 million (about $4.54 billion)** on research and development in fiscal 2024, the year ended December 31, 2024. Research and development: $3,969 million (FY2023) and $4,540 million (FY2024)[1], as reported in the XBRL data.\n\n- **Year-over-year increase:** R&D expenses increased $571 million, or 14%, in the year ended December 31, 2024 as compared to the year ended December 31, 2023.[2]\n- **Main driver:** The overall increases were primarily driven by additional costs year over year related to AI programs.[2]\n- **Share of revenue:** R&D expenses as a percentage of revenue increased from 4% to 5%[2] in 2024 versus 2023.",
+      "answer_source": "generated",
+      "route": "retrieve",
+      "tickers": [
+        "TSLA"
+      ],
+      "verification_status": "verified",
+      "unverified_figures": [],
+      "citations": 2,
+      "computations": 0,
+      "cache_hit": true,
+      "warning": null,
+      "usage": {
+        "llm_calls": 2,
+        "input_tokens": 9465,
+        "output_tokens": 737,
+        "cost_usd": 0.001315
+      },
+      "latency_ms": 4869,
+      "refused": false,
+      "figures": [
+        {
+          "value": 4540000000,
+          "unit": "usd",
+          "found": true,
+          "via": "expected"
+        }
+      ],
+      "passed": true
+    },
+    {
+      "id": "metric-tsla-operating_income",
+      "type": "metric",
+      "question": "What was Tesla's operating income in 2024?",
+      "resolved_question": "What was Tesla's operating income in 2024?",
+      "answer": "Tesla's operating income for fiscal year 2024 (year ended December 31, 2024) was $7,076 million[1], or about $7.1 billion. The FY2024 10-K income statement reports the same figure as income from operations[2].",
+      "answer_source": "generated",
+      "route": "retrieve",
+      "tickers": [
+        "TSLA"
+      ],
+      "verification_status": "verified",
+      "unverified_figures": [],
+      "citations": 2,
+      "computations": 0,
+      "cache_hit": true,
+      "warning": null,
+      "usage": {
+        "llm_calls": 2,
+        "input_tokens": 9810,
+        "output_tokens": 569,
+        "cost_usd": 0.001266
+      },
+      "latency_ms": 4874,
+      "refused": false,
+      "figures": [
+        {
+          "value": 7076000000,
+          "unit": "usd",
+          "found": true,
+          "via": "expected"
+        }
+      ],
+      "passed": true
+    },
+    {
+      "id": "metric-meta-revenue",
+      "type": "metric",
+      "question": "What was Meta's revenue in 2024?",
+      "resolved_question": "What was Meta's revenue in 2024?",
+      "answer": "Meta's revenue for fiscal year 2024 (ended December 31, 2024) was $164,501 million[1], or about $164.5 billion. The 10-K's MD&A gives the same figure, stating that total revenue for 2024 was $164.50 billion, an increase of 22% compared to 2023, due to an increase in advertising revenue.[2]",
+      "answer_source": "generated",
+      "route": "retrieve",
+      "tickers": [
+        "META"
+      ],
+      "verification_status": "verified",
+      "unverified_figures": [],
+      "citations": 2,
+      "computations": 0,
+      "cache_hit": true,
+      "warning": null,
+      "usage": {
+        "llm_calls": 2,
+        "input_tokens": 8542,
+        "output_tokens": 520,
+        "cost_usd": 0.001114
+      },
+      "latency_ms": 4089,
+      "refused": false,
+      "figures": [
+        {
+          "value": 164501000000,
+          "unit": "usd",
+          "found": true,
+          "via": "expected"
+        }
+      ],
+      "passed": true
+    },
+    {
+      "id": "metric-meta-net_income",
+      "type": "metric",
+      "question": "What was Meta's net income in 2024?",
+      "resolved_question": "What was Meta's net income in 2024?",
+      "answer": "Meta's net income for fiscal 2024 (year ended December 31, 2024) was $62,360 million[1], or about $62.4 billion. The consolidated income statement reports the same figure: Net income $62,360[2] for 2024.",
+      "answer_source": "generated",
+      "route": "retrieve",
+      "tickers": [
+        "META"
+      ],
+      "verification_status": "verified",
+      "unverified_figures": [],
+      "citations": 2,
+      "computations": 0,
+      "cache_hit": true,
+      "warning": null,
+      "usage": {
+        "llm_calls": 2,
+        "input_tokens": 8955,
+        "output_tokens": 458,
+        "cost_usd": 0.001125
+      },
+      "latency_ms": 3955,
+      "refused": false,
+      "figures": [
+        {
+          "value": 62360000000,
+          "unit": "usd",
+          "found": true,
+          "via": "expected"
+        }
+      ],
+      "passed": true
+    },
+    {
+      "id": "metric-meta-rd",
+      "type": "metric",
+      "question": "How much did Meta spend on research and development in 2024?",
+      "resolved_question": "How much did Meta spend on research and development in 2024?",
+      "answer": "Meta spent **$43,873 million (about $43.9 billion)** on research and development in fiscal 2024, the year ended December 31, 2024. FY2024 (ended 2024-12-31) research and development was $43,873 million[1], which matches the consolidated income statement.\n\n- **Year-over-year change:** Research and development expenses in 2024 increased $5.39 billion, or 14%, compared to 2023.[2] FY2023 spend was $38,483 million.\n- **Share of revenue:** R&D was 27%[3] of revenue in 2024, down from 29% in 2023.\n- **Drivers:** The increase was mostly due to higher employee compensation as well as infrastructure costs for research and development, partially offset by lower restructuring charges.[2]",
+      "answer_source": "generated",
+      "route": "retrieve",
+      "tickers": [
+        "META"
+      ],
+      "verification_status": "verified",
+      "unverified_figures": [],
+      "citations": 3,
+      "computations": 0,
+      "cache_hit": true,
+      "warning": null,
+      "usage": {
+        "llm_calls": 2,
+        "input_tokens": 9031,
+        "output_tokens": 687,
+        "cost_usd": 0.001247
+      },
+      "latency_ms": 5171,
+      "refused": false,
+      "figures": [
+        {
+          "value": 43873000000,
+          "unit": "usd",
+          "found": true,
+          "via": "expected"
+        }
+      ],
+      "passed": true
+    },
+    {
+      "id": "metric-meta-operating_income",
+      "type": "metric",
+      "question": "What was Meta's operating income in 2024?",
+      "resolved_question": "What was Meta's operating income in 2024?",
+      "answer": "Meta's operating income in 2024 was $69,380 million[1] (about $69.4 billion), for the fiscal year ended December 31, 2024. The consolidated statement of income reports the same figure, with income from operations of 69,380[2] for 2024, up from 46,751 in 2023.\n\nThe segment note splits this total. Family of Apps income from operations[3] was $87,109 million in 2024, and Reality Labs reported a loss from operations of $(17,729) million. Together these give the consolidated $69,380 million.\n\nAs a share of revenue, the MD&A table shows income from operations of 42%[4] of revenue in 2024.",
+      "answer_source": "generated",
+      "route": "retrieve",
+      "tickers": [
+        "META"
+      ],
+      "verification_status": "partial",
+      "unverified_figures": [
+        "17,729"
+      ],
+      "citations": 4,
+      "computations": 0,
+      "cache_hit": false,
+      "warning": "Could not trace 1 figure(s) to the filings: 17,729.",
+      "usage": {
+        "llm_calls": 3,
+        "input_tokens": 16548,
+        "output_tokens": 1347,
+        "cost_usd": 0.002328
+      },
+      "latency_ms": 10890,
+      "refused": false,
+      "figures": [
+        {
+          "value": 69380000000,
+          "unit": "usd",
+          "found": true,
+          "via": "expected"
+        }
+      ],
+      "passed": true
+    },
+    {
+      "id": "metric-googl-revenue",
+      "type": "metric",
+      "question": "What was Alphabet's revenues in 2025?",
+      "resolved_question": "What was Alphabet's revenues in 2025?",
+      "answer": "Alphabet's revenue for fiscal 2025 (year ended December 31, 2025) was $402,836 million[1], or about $402.8 billion. That was up from $350,018 million[1] in fiscal 2024, a 15.09% increase.\n\nBy segment, the Note 15 table reports 2025 revenues of:\n- Google Services: $342,721 million[2]\n- Google Cloud: $58,705 million[2]\n- Other Bets: $1,537 million[2]\n- Hedging losses: $127 million[2] (a loss, reducing total revenues)\n\nGoogle Cloud grew the most in dollar terms. Google Cloud revenues increased $15.5 billion from 2024 to 2025, primarily driven by growth in Google Cloud Platform largely from infrastructure and platform services.[3]",
+      "answer_source": "generated",
+      "route": "retrieve",
+      "tickers": [
+        "GOOGL"
+      ],
+      "verification_status": "verified",
+      "unverified_figures": [],
+      "citations": 3,
+      "computations": 1,
+      "cache_hit": true,
+      "warning": null,
+      "usage": {
+        "llm_calls": 5,
+        "input_tokens": 31879,
+        "output_tokens": 1848,
+        "cost_usd": 0.004112
+      },
+      "latency_ms": 12080,
+      "refused": false,
+      "figures": [
+        {
+          "value": 402836000000,
+          "unit": "usd",
+          "found": true,
+          "via": "expected"
+        }
+      ],
+      "passed": true
+    },
+    {
+      "id": "metric-googl-net_income",
+      "type": "metric",
+      "question": "What was Alphabet's net income in 2025?",
+      "resolved_question": "What was Alphabet's net income in 2025?",
+      "answer": "Alphabet's net income for fiscal 2025 (year ended December 31, 2025) was $132,170 million[1], per the XBRL financial data. The income statement shows the same figure: Net income $73,795 | $100,118 | $132,170[2] for 2023, 2024 and 2025 respectively, so 2025 is the last column.\n\nThis was an increase from 2024, when net income was $100,118 million[1]. The MD&A reports the change as $32,052 million, or 32%[3].",
+      "answer_source": "generated",
+      "route": "retrieve",
+      "tickers": [
+        "GOOGL"
+      ],
+      "verification_status": "partial",
+      "unverified_figures": [
+        "$73,795"
+      ],
+      "citations": 3,
+      "computations": 0,
+      "cache_hit": true,
+      "warning": "Could not trace 1 figure(s) to the filings: $73,795.",
+      "usage": {
+        "llm_calls": 3,
+        "input_tokens": 18195,
+        "output_tokens": 998,
+        "cost_usd": 0.002318
+      },
+      "latency_ms": 7592,
+      "refused": false,
+      "figures": [
+        {
+          "value": 132170000000,
+          "unit": "usd",
+          "found": true,
+          "via": "expected"
+        }
+      ],
+      "passed": true
+    },
+    {
+      "id": "metric-googl-rd",
+      "type": "metric",
+      "question": "How much did Alphabet spend on research and development in 2025?",
+      "resolved_question": "How much did Alphabet spend on research and development in 2025?",
+      "answer": "Alphabet spent **$61,087 million (about $61.1 billion)** on research and development in fiscal 2025, the year ended December 31, 2025. Research and development expenses as a percentage of revenues[1] were 15% in 2025, up from 14% in 2024.\n\nThe increase over 2024 was driven mainly by compensation and depreciation. Research and development expenses increased $11.8 billion from 2024 to 2025, primarily driven by increases in employee compensation expenses of $6.9 billion and depreciation expense of $2.4 billion.[2] Part of the compensation increase was Waymo-related: Other Bets operating loss of $7.5 billion for the year ended December 31, 2025 included a $2.1 billion employee compensation charge recognized in the fourth quarter for Waymo, primarily reflected in research and development expenses, based on estimated stock valuation.[3]\n\nFor comparison, fiscal 2024 R&D was $49,326 million.",
+      "answer_source": "generated",
+      "route": "retrieve",
+      "tickers": [
+        "GOOGL"
+      ],
+      "verification_status": "verified",
+      "unverified_figures": [],
+      "citations": 3,
+      "computations": 0,
+      "cache_hit": true,
+      "warning": null,
+      "usage": {
+        "llm_calls": 2,
+        "input_tokens": 8809,
+        "output_tokens": 793,
+        "cost_usd": 0.001277
+      },
+      "latency_ms": 5509,
+      "refused": false,
+      "figures": [
+        {
+          "value": 61087000000,
+          "unit": "usd",
+          "found": true,
+          "via": "expected"
+        }
+      ],
+      "passed": true
+    },
+    {
+      "id": "metric-googl-operating_income",
+      "type": "metric",
+      "question": "What was Alphabet's operating income in 2025?",
+      "resolved_question": "What was Alphabet's operating income in 2025?",
+      "answer": "Alphabet's operating income for fiscal 2025 (year ended December 31, 2025) was $129,039 million (about $129.0 billion). The consolidated statement of income reports income from operations of $129,039 million for the year ended December 31, 2025, up from $112,390 million in 2024.[1] The XBRL data gives the same figure.",
+      "answer_source": "generated",
+      "route": "retrieve",
+      "tickers": [
+        "GOOGL"
+      ],
+      "verification_status": "verified",
+      "unverified_figures": [],
+      "citations": 1,
+      "computations": 0,
+      "cache_hit": true,
+      "warning": null,
+      "usage": {
+        "llm_calls": 2,
+        "input_tokens": 9939,
+        "output_tokens": 464,
+        "cost_usd": 0.001226
+      },
+      "latency_ms": 4195,
+      "refused": false,
+      "figures": [
+        {
+          "value": 129039000000,
+          "unit": "usd",
+          "found": true,
+          "via": "expected"
+        }
+      ],
+      "passed": true
+    },
+    {
+      "id": "metric-amzn-revenue",
+      "type": "metric",
+      "question": "What was Amazon's total net sales in 2023?",
+      "resolved_question": "What was Amazon's total net sales in 2023?",
+      "answer": "Amazon's total net sales in fiscal 2023 (year ended December 31, 2023) were $574,785 million[1] ($574.8 billion). The SEC XBRL data reports the same figure as revenue for FY2023 ($574,785 million[2]). This was up from $513,983[3] million in 2022, and the 10-K describes sales increased 12% in 2023, compared to the prior year.[4]",
+      "answer_source": "generated",
+      "route": "retrieve",
+      "tickers": [
+        "AMZN"
+      ],
+      "verification_status": "verified",
+      "unverified_figures": [],
+      "citations": 4,
+      "computations": 0,
+      "cache_hit": true,
+      "warning": null,
+      "usage": {
+        "llm_calls": 2,
+        "input_tokens": 10150,
+        "output_tokens": 582,
+        "cost_usd": 0.001306
+      },
+      "latency_ms": 4445,
+      "refused": false,
+      "figures": [
+        {
+          "value": 574785000000,
+          "unit": "usd",
+          "found": true,
+          "via": "expected"
+        }
+      ],
+      "passed": true
+    },
+    {
+      "id": "metric-amzn-net_income",
+      "type": "metric",
+      "question": "What was Amazon's net income in 2023?",
+      "resolved_question": "What was Amazon's net income in 2023?",
+      "answer": "Amazon's net income for fiscal 2023 (year ended December 31, 2023) was $30,425 million[1]. The consolidated statement of operations shows the same figure, with diluted earnings per share of $2.90[2] for 2023.\n\nAmazon's 2023 result was a turnaround from 2022, when the company reported a net loss of $2,722 million[1].",
+      "answer_source": "generated",
+      "route": "retrieve",
+      "tickers": [
+        "AMZN"
+      ],
+      "verification_status": "verified",
+      "unverified_figures": [],
+      "citations": 2,
+      "computations": 0,
+      "cache_hit": true,
+      "warning": null,
+      "usage": {
+        "llm_calls": 3,
+        "input_tokens": 18949,
+        "output_tokens": 1145,
+        "cost_usd": 0.002467
+      },
+      "latency_ms": 8105,
+      "refused": false,
+      "figures": [
+        {
+          "value": 30425000000,
+          "unit": "usd",
+          "found": true,
+          "via": "expected"
+        }
+      ],
+      "passed": true
+    },
+    {
+      "id": "metric-amzn-rd",
+      "type": "metric",
+      "question": "How much did Amazon spend on technology and infrastructure in 2023?",
+      "resolved_question": "How much did Amazon spend on technology and infrastructure in 2023?",
+      "answer": "Amazon spent **$85,622 million (about $85.6 billion)** on technology and infrastructure in fiscal 2023, the year ended December 31, 2023. That was 14.9% of net sales. The operating expenses table reports technology and infrastructure costs for the year ended December 31, 2023, with growth of 17% over 2022.[1]\n\nThe increase came mainly from spending on infrastructure and increased payroll and related costs associated with technical teams responsible for expanding our existing products and services and initiatives to introduce new products and service offerings.[2]\n\nThese costs include payroll and related expenses for employees involved in the research and development of new and existing products and services, development, design, and maintenance of our stores, curation and display of products and services made available in our online stores, and infrastructure costs.[3]",
+      "answer_source": "generated",
+      "route": "retrieve",
+      "tickers": [
+        "AMZN"
+      ],
+      "verification_status": "verified",
+      "unverified_figures": [],
+      "citations": 3,
+      "computations": 0,
+      "cache_hit": false,
+      "warning": null,
+      "usage": {
+        "llm_calls": 2,
+        "input_tokens": 8840,
+        "output_tokens": 944,
+        "cost_usd": 0.001356
+      },
+      "latency_ms": 7744,
+      "refused": false,
+      "figures": [
+        {
+          "value": 85622000000,
+          "unit": "usd",
+          "found": true,
+          "via": "expected"
+        }
+      ],
+      "passed": true
+    },
+    {
+      "id": "metric-amzn-operating_income",
+      "type": "metric",
+      "question": "What was Amazon's operating income in 2023?",
+      "resolved_question": "What was Amazon's operating income in 2023?",
+      "answer": "Amazon's operating income for fiscal 2023 (year ended December 31, 2023) was $36,852 million[1] ($36.9 billion). The same figure appears in the consolidated statements of operations, which show Operating income | 24,879 | 12,248 | 36,852[2] for 2021, 2022 and 2023, respectively. The 10-K MD&A also states that operating income was $12.2 billion and $36.9 billion for 2022 and 2023[3].\n\nBy segment, the 2023 operating income was:\n- North America: $14,877 million[4]\n- International: operating loss of $(2,656) million[4]\n- AWS: $24,631 million[4]",
+      "answer_source": "generated",
+      "route": "retrieve",
+      "tickers": [
+        "AMZN"
+      ],
+      "verification_status": "partial",
+      "unverified_figures": [
+        "24,879",
+        "12,248",
+        "2,656"
+      ],
+      "citations": 4,
+      "computations": 0,
+      "cache_hit": true,
+      "warning": "Could not trace 3 figure(s) to the filings: 24,879, 12,248, 2,656.",
+      "usage": {
+        "llm_calls": 3,
+        "input_tokens": 18640,
+        "output_tokens": 1315,
+        "cost_usd": 0.002521
+      },
+      "latency_ms": 8977,
+      "refused": false,
+      "figures": [
+        {
+          "value": 36852000000,
+          "unit": "usd",
+          "found": true,
+          "via": "expected"
+        }
+      ],
+      "passed": true
+    },
+    {
+      "id": "metric-adbe-revenue",
+      "type": "metric",
+      "question": "What was Adobe's total revenue in fiscal 2024?",
+      "resolved_question": "What was Adobe's total revenue in fiscal 2024?",
+      "answer": "Adobe's total revenue for fiscal 2024 was $21,505 million[1] (about $21.5 billion). The fiscal year ended November 29, 2024.\n\nBy type, subscription revenue was $20,521 million[2] in fiscal 2024, and product revenue was 386[2] million. Services and other revenue was 598[2] million. Total revenue grew 11%[2] from fiscal 2023.",
+      "answer_source": "generated",
+      "route": "retrieve",
+      "tickers": [
+        "ADBE"
+      ],
+      "verification_status": "verified",
+      "unverified_figures": [],
+      "citations": 2,
+      "computations": 0,
+      "cache_hit": true,
+      "warning": null,
+      "usage": {
+        "llm_calls": 2,
+        "input_tokens": 8797,
+        "output_tokens": 607,
+        "cost_usd": 0.001183
+      },
+      "latency_ms": 4817,
+      "refused": false,
+      "figures": [
+        {
+          "value": 21505000000,
+          "unit": "usd",
+          "found": true,
+          "via": "expected"
+        }
+      ],
+      "passed": true
+    },
+    {
+      "id": "metric-adbe-net_income",
+      "type": "metric",
+      "question": "What was Adobe's net income in fiscal 2024?",
+      "resolved_question": "What was Adobe's net income in fiscal 2024?",
+      "answer": "Adobe's net income for fiscal 2024 (the year ended November 29, 2024) was $5,560 million[1], or about $5.56 billion. The FY2024 10-K reports the same figure in its statement of comprehensive income, which shows net income of $5,560[2] for the year ended November 29, 2024.\n\nThe 10-K MD&A also notes that net income of $5.56 billion during fiscal 2024 increased by $132 million, or 2%, from $5.43 billion in fiscal 2023.[3]",
+      "answer_source": "generated",
+      "route": "retrieve",
+      "tickers": [
+        "ADBE"
+      ],
+      "verification_status": "verified",
+      "unverified_figures": [],
+      "citations": 3,
+      "computations": 0,
+      "cache_hit": true,
+      "warning": null,
+      "usage": {
+        "llm_calls": 2,
+        "input_tokens": 9402,
+        "output_tokens": 696,
+        "cost_usd": 0.001288
+      },
+      "latency_ms": 4592,
+      "refused": false,
+      "figures": [
+        {
+          "value": 5560000000,
+          "unit": "usd",
+          "found": true,
+          "via": "expected"
+        }
+      ],
+      "passed": true
+    },
+    {
+      "id": "metric-adbe-rd",
+      "type": "metric",
+      "question": "How much did Adobe spend on research and development in fiscal 2024?",
+      "resolved_question": "How much did Adobe spend on research and development in fiscal 2024?",
+      "answer": "Adobe spent **$3,944 million** on research and development in fiscal 2024, which ended November 29, 2024. Research and development of $3,944 million[1] appears in the consolidated statement of income. That was up from $3,473 million in fiscal 2023, and the filing reports a 14% change for research and development from 2023 to 2024[2]. R&D was 18% of total revenue in fiscal 2024, per the filing's percentage-of-revenue line.\n\nThe filing notes that research and development expenses consist primarily of compensation and contracted costs associated with software development, third-party hosting services and data center costs including AI training costs[3].",
+      "answer_source": "generated",
+      "route": "retrieve",
+      "tickers": [
+        "ADBE"
+      ],
+      "verification_status": "verified",
+      "unverified_figures": [],
+      "citations": 3,
+      "computations": 0,
+      "cache_hit": true,
+      "warning": null,
+      "usage": {
+        "llm_calls": 3,
+        "input_tokens": 16015,
+        "output_tokens": 1424,
+        "cost_usd": 0.002314
+      },
+      "latency_ms": 8689,
+      "refused": false,
+      "figures": [
+        {
+          "value": 3944000000,
+          "unit": "usd",
+          "found": true,
+          "via": "expected"
+        }
+      ],
+      "passed": true
+    },
+    {
+      "id": "metric-adbe-operating_income",
+      "type": "metric",
+      "question": "What was Adobe's operating income in fiscal 2024?",
+      "resolved_question": "What was Adobe's operating income in fiscal 2024?",
+      "answer": "Adobe's operating income in fiscal 2024 (year ended November 29, 2024) was $6,741 million[1]. This matches the income statement, which reports Operating income | 6,741[2] for the year ended November 29, 2024.\n\nThe figure includes a large one-time charge. Operating expenses included an acquisition termination fee of $1,000 million[3], which related to the $1 billion Figma termination fee paid during fiscal 2024[4].",
+      "answer_source": "generated",
+      "route": "retrieve",
+      "tickers": [
+        "ADBE"
+      ],
+      "verification_status": "verified",
+      "unverified_figures": [],
+      "citations": 4,
+      "computations": 0,
+      "cache_hit": false,
+      "warning": null,
+      "usage": {
+        "llm_calls": 2,
+        "input_tokens": 9546,
+        "output_tokens": 586,
+        "cost_usd": 0.001248
+      },
+      "latency_ms": 5426,
+      "refused": false,
+      "figures": [
+        {
+          "value": 6741000000,
+          "unit": "usd",
+          "found": true,
+          "via": "expected"
+        }
+      ],
+      "passed": true
+    },
+    {
+      "id": "metric-nflx-revenue",
+      "type": "metric",
+      "question": "What were Netflix's total revenues in 2024?",
+      "resolved_question": "What were Netflix's total revenues in 2024?",
+      "answer": "Netflix's total revenues for fiscal 2024 (year ended December 31, 2024) were $39,001 million[1], or about $39.0 billion. The income statement in the FY2024 10-K reports the same figure as $39,000,966 thousand[2].\n\nRevenue grew from $33,723,297 thousand[3] in 2023, a 16% increase as reported in the MD&A. Almost all of it was streaming: streaming revenues of $39,000,966 thousand[4] in 2024 against no DVD revenue that year.",
+      "answer_source": "generated",
+      "route": "retrieve",
+      "tickers": [
+        "NFLX"
+      ],
+      "verification_status": "verified",
+      "unverified_figures": [],
+      "citations": 4,
+      "computations": 0,
+      "cache_hit": false,
+      "warning": null,
+      "usage": {
+        "llm_calls": 2,
+        "input_tokens": 8797,
+        "output_tokens": 669,
+        "cost_usd": 0.001214
+      },
+      "latency_ms": 6797,
+      "refused": false,
+      "figures": [
+        {
+          "value": 39000966000,
+          "unit": "usd",
+          "found": true,
+          "via": "expected"
+        }
+      ],
+      "passed": true
+    },
+    {
+      "id": "metric-nflx-net_income",
+      "type": "metric",
+      "question": "What was Netflix's net income in 2024?",
+      "resolved_question": "What was Netflix's net income in 2024?",
+      "answer": "Netflix's net income for fiscal 2024 (year ended December 31, 2024) was $8,712 million[1] per the XBRL financial data. The FY2024 10-K income statement reports it as $8,711,631 thousand[2] (about $8,711.6 million), which is the same figure at full precision.",
+      "answer_source": "generated",
+      "route": "retrieve",
+      "tickers": [
+        "NFLX"
+      ],
+      "verification_status": "verified",
+      "unverified_figures": [],
+      "citations": 2,
+      "computations": 0,
+      "cache_hit": true,
+      "warning": null,
+      "usage": {
+        "llm_calls": 2,
+        "input_tokens": 10295,
+        "output_tokens": 638,
+        "cost_usd": 0.001348
+      },
+      "latency_ms": 4925,
+      "refused": false,
+      "figures": [
+        {
+          "value": 8711631000,
+          "unit": "usd",
+          "found": true,
+          "via": "expected"
+        }
+      ],
+      "passed": true
+    },
+    {
+      "id": "metric-nflx-operating_income",
+      "type": "metric",
+      "question": "What was Netflix's operating income in 2024?",
+      "resolved_question": "What was Netflix's operating income in 2024?",
+      "answer": "Netflix's operating income for fiscal 2024 (year ended December 31, 2024) was $10,418 million[1] ($10.4 billion). The 10-K income statement gives the more precise figure of $10,417,614 thousand, which rounds to the same amount. That is up from $6,954 million in fiscal 2023, and the operating margin[2] was 27%, compared with 21% in 2023.",
+      "answer_source": "generated",
+      "route": "retrieve",
+      "tickers": [
+        "NFLX"
+      ],
+      "verification_status": "verified",
+      "unverified_figures": [],
+      "citations": 2,
+      "computations": 0,
+      "cache_hit": true,
+      "warning": null,
+      "usage": {
+        "llm_calls": 2,
+        "input_tokens": 10335,
+        "output_tokens": 573,
+        "cost_usd": 0.00132
+      },
+      "latency_ms": 4523,
+      "refused": false,
+      "figures": [
+        {
+          "value": 10417614000,
+          "unit": "usd",
+          "found": true,
+          "via": "expected"
+        }
+      ],
+      "passed": true
+    },
+    {
+      "id": "metric-nflx-tech_dev",
+      "type": "metric",
+      "question": "How much did Netflix spend on technology and development in 2024?",
+      "resolved_question": "How much did Netflix spend on technology and development in 2024?",
+      "answer": "Netflix spent **$2,925 million** on technology and development in fiscal 2024, the year ended December 31, 2024. The 10-K reports this as $2,925,295[1] thousand. The XBRL table labels the same figure as research and development, and it matches the 10-K's \"Technology and development\" line.\n\nContext from the filings:\n\n- **Share of revenue:** The expense was 8%[2] of revenues in 2024, the same as in 2023 and down from 9% in 2022.\n- **Year-over-year increase:** Spending rose $249,537[2] thousand, or 9%, from 2023's $2,675,758 thousand.\n- **Driver:** The increase in technology and development expenses for the year ended December 31, 2024 as compared to the year ended December 31, 2023 was primarily due to a $224 million increase in personnel-related costs.[3]",
+      "answer_source": "generated",
+      "route": "retrieve",
+      "tickers": [
+        "NFLX"
+      ],
+      "verification_status": "verified",
+      "unverified_figures": [],
+      "citations": 3,
+      "computations": 0,
+      "cache_hit": true,
+      "warning": null,
+      "usage": {
+        "llm_calls": 2,
+        "input_tokens": 8497,
+        "output_tokens": 1015,
+        "cost_usd": 0.001357
+      },
+      "latency_ms": 5975,
+      "refused": false,
+      "figures": [
+        {
+          "value": 2925295000,
+          "unit": "usd",
+          "found": true,
+          "via": "expected"
+        }
+      ],
+      "passed": true
+    },
+    {
+      "id": "calc-aapl-rev-growth",
+      "type": "calc",
+      "question": "By what percentage did Apple's total net sales grow from fiscal 2023 to fiscal 2024?",
+      "resolved_question": "By what percentage did Apple's total net sales grow from fiscal 2023 to fiscal 2024?",
+      "answer": "Apple's total net sales grew about 2.0% from fiscal 2023 to fiscal 2024.\n\nTotal net sales[1] were $383,285 million[2] in FY2023 (ended September 30, 2023) and $391,035 million[2] in FY2024 (ended September 28, 2024). That is an increase of $7,750 million, or 2.02% (computed from the two reported totals).\n\nApple's fiscal years end on the last Saturday of September, so the periods are comparable 52-week years.",
+      "answer_source": "generated",
+      "route": "calculate",
+      "tickers": [
+        "AAPL"
+      ],
+      "verification_status": "partial",
+      "unverified_figures": [
+        "$7,750 million"
+      ],
+      "citations": 2,
+      "computations": 1,
+      "cache_hit": false,
+      "warning": "Could not trace 1 figure(s) to the filings: $7,750 million.",
+      "usage": {
+        "llm_calls": 5,
+        "input_tokens": 26997,
+        "output_tokens": 1178,
+        "cost_usd": 0.003289
+      },
+      "latency_ms": 13550,
+      "refused": false,
+      "figures": [
+        {
+          "value": 2.02,
+          "unit": "pct",
+          "tol": 0.15,
+          "found": true,
+          "via": "expected"
+        }
+      ],
+      "passed": true
+    },
+    {
+      "id": "calc-msft-rev-growth",
+      "type": "calc",
+      "question": "What was Microsoft's revenue growth rate from fiscal 2023 to fiscal 2024?",
+      "resolved_question": "What was Microsoft's revenue growth rate from fiscal 2023 to fiscal 2024?",
+      "answer": "Microsoft's revenue grew about 15.7% from fiscal 2023 to fiscal 2024. Revenue rose from $211,915 million[1] in FY2023 (ended June 30, 2023) to $245,122 million[1] in FY2024 (ended June 30, 2024), an increase of about $33.2 billion. The MD&A confirms this, stating that revenue increased $33.2 billion or 16% driven by growth across each of our segments.[2]\n\nBoth fiscal years end on June 30, so no period alignment is needed.",
+      "answer_source": "generated",
+      "route": "calculate",
+      "tickers": [
+        "MSFT"
+      ],
+      "verification_status": "verified",
+      "unverified_figures": [],
+      "citations": 2,
+      "computations": 1,
+      "cache_hit": true,
+      "warning": null,
+      "usage": {
+        "llm_calls": 3,
+        "input_tokens": 18963,
+        "output_tokens": 585,
+        "cost_usd": 0.002189
+      },
+      "latency_ms": 6004,
+      "refused": false,
+      "figures": [
+        {
+          "value": 15.67,
+          "unit": "pct",
+          "tol": 0.15,
+          "found": true,
+          "via": "expected"
+        }
+      ],
+      "passed": true
+    },
+    {
+      "id": "calc-nvda-rev-growth",
+      "type": "calc",
+      "question": "How much did NVIDIA's revenue grow in percent from fiscal 2023 to fiscal 2024?",
+      "resolved_question": "How much did NVIDIA's revenue grow in percent from fiscal 2023 to fiscal 2024?",
+      "answer": "NVIDIA's revenue grew about 125.9% from fiscal 2023 to fiscal 2024.\n\n- **FY2023 (ended January 29, 2023):** Revenue $26,974 million[1]\n- **FY2024 (ended January 28, 2024):** Revenue $60,922 million[1]\n\nThe 10-K's MD&A states the same growth rate: Revenue for fiscal year 2024 was $60.9 billion, up 126% from a year ague.[2] Both fiscal years end in late January, so no fiscal-year-end mismatch affects this comparison.",
+      "answer_source": "generated",
+      "route": "calculate",
+      "tickers": [
+        "NVDA"
+      ],
+      "verification_status": "verified",
+      "unverified_figures": [],
+      "citations": 2,
+      "computations": 1,
+      "cache_hit": true,
+      "warning": null,
+      "usage": {
+        "llm_calls": 3,
+        "input_tokens": 17490,
+        "output_tokens": 619,
+        "cost_usd": 0.002058
+      },
+      "latency_ms": 5329,
+      "refused": false,
+      "figures": [
+        {
+          "value": 125.85,
+          "unit": "pct",
+          "tol": 0.15,
+          "found": true,
+          "via": "expected"
+        }
+      ],
+      "passed": true
+    },
+    {
+      "id": "calc-meta-rev-growth",
+      "type": "calc",
+      "question": "What was Meta's year-over-year revenue growth in 2024?",
+      "resolved_question": "What was Meta's year-over-year revenue growth in 2024?",
+      "answer": "Meta's revenue grew about 21.9% year over year in 2024. Revenue rose from $134,902 million[1] in FY2023 (ended 2023-12-31) to $164,501 million[1] in FY2024 (ended 2024-12-31), an increase of $29,599 million (about $29.6 billion) by compute-tool calculation. Both years end on December 31, so no fiscal-year alignment is needed.\n\nAdvertising drove most of the growth. Advertising revenue in 2024 increased $28.68 billion, or 22%, compared to 2023 due to increases in ad impressions delivered and average price per ad.[2] In 2024, ad impressions delivered increased by 11%, as compared with a 28% increase in 2023, year-over-year.[2] In 2024, the average price per ad increased by 10%, as compared with a decrease of 9% in 2023, year-over-year.[2]\n\nForeign exchange was a small headwind. Changes in foreign exchange rates had an unfavorable impact on our revenue in the full year 2024 compared to the same period in 2023.[3] Using these constant rates for full year 2024, our total revenue and advertising revenue would have been $165.37 billion and $161.51 billion, which were $874 million and $880 million higher than actual total revenue and advertising revenue, respectively.[3]",
+      "answer_source": "generated",
+      "route": "calculate",
+      "tickers": [
+        "META"
+      ],
+      "verification_status": "verified",
+      "unverified_figures": [],
+      "citations": 3,
+      "computations": 2,
+      "cache_hit": true,
+      "warning": null,
+      "usage": {
+        "llm_calls": 5,
+        "input_tokens": 35422,
+        "output_tokens": 1871,
+        "cost_usd": 0.004478
+      },
+      "latency_ms": 11613,
+      "refused": false,
+      "figures": [
+        {
+          "value": 21.94,
+          "unit": "pct",
+          "tol": 0.15,
+          "found": true,
+          "via": "expected"
+        }
+      ],
+      "passed": true
+    },
+    {
+      "id": "calc-tsla-rev-growth",
+      "type": "calc",
+      "question": "By what percent did Tesla's total revenues change from 2023 to 2024?",
+      "resolved_question": "By what percent did Tesla's total revenues change from 2023 to 2024?",
+      "answer": "Tesla's total revenues rose about 0.95% from fiscal 2023 to fiscal 2024. Both years ended December 31, so no fiscal-year alignment is needed.\n\n- **FY2023:** Total revenues[1] were $96,773 million (per the XBRL table, Revenue $96,773 million[2] for FY2023).\n- **FY2024:** Total revenues were $97,690 million (Total revenues 97,690[3] in the FY2024 Consolidated Statements of Operations).\n- **Change:** The FY2024 10-K revenue table shows total revenues up $917[4] million, or 1%, year over year.\n\nThe growth was uneven across segments. Energy generation and storage revenue grew sharply, while automotive revenue fell. Total automotive & services and other segment revenue[4] declined 3% (from $90,738 million to $87,604 million), and Energy generation and storage segment revenue[4] rose 67%, to $10,086 million from $6,035 million.",
+      "answer_source": "generated",
+      "route": "calculate",
+      "tickers": [
+        "TSLA"
+      ],
+      "verification_status": "verified",
+      "unverified_figures": [],
+      "citations": 4,
+      "computations": 1,
+      "cache_hit": false,
+      "warning": null,
+      "usage": {
+        "llm_calls": 5,
+        "input_tokens": 47133,
+        "output_tokens": 1440,
+        "cost_usd": 0.005433
+      },
+      "latency_ms": 12902,
+      "refused": false,
+      "figures": [
+        {
+          "value": 0.95,
+          "unit": "pct",
+          "tol": 0.15,
+          "found": true,
+          "via": "expected"
+        }
+      ],
+      "passed": true
+    },
+    {
+      "id": "calc-aapl-net-margin",
+      "type": "calc",
+      "question": "What was Apple's net profit margin in fiscal 2024?",
+      "resolved_question": "What was Apple's net profit margin in fiscal 2024?",
+      "answer": "Apple's net profit margin for fiscal 2024 (year ended September 28, 2024) was about 24.0%.\n\n- **Net income:** Net income $93,736 million[1] for FY2024.\n- **Revenue:** Revenue $391,035 million[1] for FY2024.\n- **Calculation:** $93,736 million \u00f7 $391,035 million = 23.97%, which rounds to 24.0%.\n\nFor context, the same net income and revenue lines appear in the income statement, where Total net sales 391,035 | 383,285 | 394,328[2] and Net income $93,736 | $96,995 | $99,803[2] for 2024, 2023 and 2022. On that basis, FY2023 net income was lower than FY2022's by a margin that the documents do not express directly, so I have not computed it.",
+      "answer_source": "generated",
+      "route": "calculate",
+      "tickers": [
+        "AAPL"
+      ],
+      "verification_status": "partial",
+      "unverified_figures": [
+        "383,285",
+        "394,328",
+        "$96,995",
+        "$99,803"
+      ],
+      "citations": 2,
+      "computations": 1,
+      "cache_hit": true,
+      "warning": "Could not trace 4 figure(s) to the filings: 383,285, 394,328, $96,995, $99,803.",
+      "usage": {
+        "llm_calls": 5,
+        "input_tokens": 32918,
+        "output_tokens": 1275,
+        "cost_usd": 0.003929
+      },
+      "latency_ms": 12068,
+      "refused": false,
+      "figures": [
+        {
+          "value": 23.97,
+          "unit": "pct",
+          "tol": 0.15,
+          "found": true,
+          "via": "expected"
+        }
+      ],
+      "passed": true
+    },
+    {
+      "id": "calc-meta-op-margin",
+      "type": "calc",
+      "question": "What was Meta's operating margin in 2024?",
+      "resolved_question": "What was Meta's operating margin in 2024?",
+      "answer": "Meta's operating margin for fiscal 2024 (year ended December 31, 2024) was about 42.2%.\n\n- Income from operations[1] for 2024 was $69,380 million, on revenue of $164,501 million (the consolidated statements of income show revenue of $164,501 million for the year).\n- Calculation: $69,380 million \u00f7 $164,501 million = 42.18%.\n- This matches the MD&A common-size table, which shows Income from operations[2] at 42% of revenue for 2024, up from 35% in 2023.",
+      "answer_source": "generated",
+      "route": "calculate",
+      "tickers": [
+        "META"
+      ],
+      "verification_status": "verified",
+      "unverified_figures": [],
+      "citations": 2,
+      "computations": 1,
+      "cache_hit": true,
+      "warning": null,
+      "usage": {
+        "llm_calls": 4,
+        "input_tokens": 26605,
+        "output_tokens": 620,
+        "cost_usd": 0.002971
+      },
+      "latency_ms": 8114,
+      "refused": false,
+      "figures": [
+        {
+          "value": 42.18,
+          "unit": "pct",
+          "tol": 0.15,
+          "found": true,
+          "via": "expected"
+        }
+      ],
+      "passed": true
+    },
+    {
+      "id": "calc-adbe-rd-share",
+      "type": "calc",
+      "question": "What percentage of Adobe's fiscal 2024 revenue was spent on research and development?",
+      "resolved_question": "What percentage of Adobe's fiscal 2024 revenue was spent on research and development?",
+      "answer": "Adobe spent about 18.3% of its fiscal 2024 revenue on research and development.\n\nFiscal 2024 ended November 29, 2024. Research and development was $3,944 million in 2024[1], against total revenue[1] of $21,505 million[1]. Dividing R&D by revenue gives 18.34%. The 10-K's own breakdown also shows R&D at 18%[2] of total revenue for 2024, the same share as in 2023.",
+      "answer_source": "generated",
+      "route": "calculate",
+      "tickers": [
+        "ADBE"
+      ],
+      "verification_status": "verified",
+      "unverified_figures": [],
+      "citations": 2,
+      "computations": 1,
+      "cache_hit": true,
+      "warning": null,
+      "usage": {
+        "llm_calls": 3,
+        "input_tokens": 16354,
+        "output_tokens": 618,
+        "cost_usd": 0.001944
+      },
+      "latency_ms": 5835,
+      "refused": false,
+      "figures": [
+        {
+          "value": 18.34,
+          "unit": "pct",
+          "tol": 0.15,
+          "found": true,
+          "via": "expected"
+        }
+      ],
+      "passed": true
+    },
+    {
+      "id": "calc-nflx-op-margin",
+      "type": "calc",
+      "question": "What was Netflix's operating margin in 2024?",
+      "resolved_question": "What was Netflix's operating margin in 2024?",
+      "answer": "Netflix's operating margin in fiscal 2024 (year ended December 31, 2024) was **27%**, as reported in the 10-K. Operating margin | 27% | 21% | 18%[1] for 2024, 2023 and 2022, respectively.\n\nThe figures behind it: Revenue $39,001 million[2] and Operating income $10,418 million[2] for FY2024. Dividing operating income by revenue gives 26.71%, which rounds to the reported 27%.\n\nOperating margin improved from 21% in 2023. Operating income rose 50%, and Operating income | $10,417,614 | $6,954,003 | $5,632,831 | 50%[3] (in thousands, 2024 vs. 2023 change).",
+      "answer_source": "generated",
+      "route": "calculate",
+      "tickers": [
+        "NFLX"
+      ],
+      "verification_status": "verified",
+      "unverified_figures": [],
+      "citations": 3,
+      "computations": 2,
+      "cache_hit": true,
+      "warning": null,
+      "usage": {
+        "llm_calls": 3,
+        "input_tokens": 19167,
+        "output_tokens": 1015,
+        "cost_usd": 0.002424
+      },
+      "latency_ms": 7134,
+      "refused": false,
+      "figures": [
+        {
+          "value": 26.71,
+          "unit": "pct",
+          "tol": 0.15,
+          "found": true,
+          "via": "expected"
+        }
+      ],
+      "passed": true
+    },
+    {
+      "id": "calc-googl-ni-growth",
+      "type": "calc",
+      "question": "How much did Alphabet's net income grow from 2024 to 2025, in percent?",
+      "resolved_question": "How much did Alphabet's net income grow from 2024 to 2025, in percent?",
+      "answer": "Alphabet's net income grew about **32.0%** from fiscal 2024 to fiscal 2025, an increase of **$32,052 million** (computed as $132,170 million minus $100,118 million). Both fiscal years ended December 31.\n\n- **FY2024:** Net income $59,972 | $73,795 | $100,118[1], so FY2024 net income was $100,118 million.\n- **FY2025:** Net income $73,795 | $100,118 | $132,170[2], so FY2025 net income was $132,170 million.\n\nOther income was a large contributor. Other income (expense), net rose from $7,425 million to $29,787 million, and the gain on equity securities was $24,080 million in 2025 versus $3,714 million in 2024 (Gain (loss) on equity securities, net | 3,714 | 24,080[3]). Operating income grew more slowly, from $112,390 million to $129,039 million.",
+      "answer_source": "generated",
+      "route": "calculate",
+      "tickers": [
+        "GOOGL"
+      ],
+      "verification_status": "partial",
+      "unverified_figures": [
+        "$59,972",
+        "$73,795",
+        "$73,795"
+      ],
+      "citations": 3,
+      "computations": 2,
+      "cache_hit": false,
+      "warning": "Could not trace 3 figure(s) to the filings: $59,972, $73,795, $73,795.",
+      "usage": {
+        "llm_calls": 5,
+        "input_tokens": 42827,
+        "output_tokens": 1761,
+        "cost_usd": 0.005163
+      },
+      "latency_ms": 14755,
+      "refused": false,
+      "figures": [
+        {
+          "value": 32.01,
+          "unit": "pct",
+          "tol": 0.15,
+          "found": true,
+          "via": "expected"
+        }
+      ],
+      "passed": true
+    },
+    {
+      "id": "calc-amzn-op-margin",
+      "type": "calc",
+      "question": "What was Amazon's operating margin in 2023?",
+      "resolved_question": "What was Amazon's operating margin in 2023?",
+      "answer": "Amazon's operating margin for fiscal 2023 (year ended December 31, 2023) was 6.4%, computed as operating income divided by net sales.\n\n- **Operating income:** FY2023 (ended 2023-12-31) operating income of $36,852 million[1], up from $12.2 billion and $36.9 billion for 2022 and 2023[2].\n- **Net sales:** Total net sales of $574,785 million[3] for 2023.\n- **Calculation:** $36,852 million \u00f7 $574,785 million = 6.41%.",
+      "answer_source": "generated",
+      "route": "calculate",
+      "tickers": [
+        "AMZN"
+      ],
+      "verification_status": "verified",
+      "unverified_figures": [],
+      "citations": 3,
+      "computations": 1,
+      "cache_hit": false,
+      "warning": null,
+      "usage": {
+        "llm_calls": 6,
+        "input_tokens": 46849,
+        "output_tokens": 1174,
+        "cost_usd": 0.005272
+      },
+      "latency_ms": 12958,
+      "refused": false,
+      "figures": [
+        {
+          "value": 6.41,
+          "unit": "pct",
+          "tol": 0.15,
+          "found": true,
+          "via": "expected"
+        }
+      ],
+      "passed": true
+    },
+    {
+      "id": "compare-aapl-msft-rd",
+      "type": "compare",
+      "question": "Which spent more on research and development in fiscal 2024, Apple or Microsoft?",
+      "resolved_question": "Which spent more on research and development in fiscal 2024, Apple or Microsoft?",
+      "answer": "Apple spent more on research and development in fiscal 2024. Its R&D expense was $31,370 million[1] for the fiscal year ended September 28, 2024, versus $29,510 million[2] for Microsoft's fiscal year ended June 30, 2024. That is a difference of $1,860 million in Apple's favor.\n\nThe two companies' fiscal years end on different dates (late September for Apple, June 30 for Microsoft), so the comparison covers periods that are about three months apart.\n\nContext on the trend and drivers:\n- **Apple:** The growth in R&D expense during 2024 compared to 2023 was driven primarily by increases in headcount-related expenses.[3] R&D was 8% of total net sales[4] in 2024.\n- **Microsoft:** Research and development expense rose 9% to $29,510 million, and was 12% of revenue[5]. The 10-K says research and development expenses increased $2.3 billion or 9% driven by Gaming, with 7 points of growth from the Activision Blizzard acquisition, and investments in cloud engineering.[6]\n\nNote that Microsoft's R&D is a smaller share of its revenue than Apple's R&D is of its sales, though Microsoft's revenue ($245,122 million) is much lower than... actually larger than Apple's? No: Apple's total net sales were $391,035 million in fiscal 2024, so Apple's revenue base is considerably larger than Microsoft's $245,122 million.",
+      "answer_source": "generated",
+      "route": "calculate",
+      "tickers": [
+        "AAPL",
+        "MSFT"
+      ],
+      "verification_status": "verified",
+      "unverified_figures": [],
+      "citations": 6,
+      "computations": 1,
+      "cache_hit": true,
+      "warning": null,
+      "usage": {
+        "llm_calls": 3,
+        "input_tokens": 17694,
+        "output_tokens": 978,
+        "cost_usd": 0.002258
+      },
+      "latency_ms": 8008,
+      "refused": false,
+      "figures": [
+        {
+          "value": 31370000000,
+          "unit": "usd",
+          "found": true,
+          "via": "expected"
+        },
+        {
+          "value": 29510000000,
+          "unit": "usd",
+          "found": true,
+          "via": "expected"
+        }
+      ],
+      "winner_ok": true,
+      "passed": true
+    },
+    {
+      "id": "compare-rd-three",
+      "type": "compare",
+      "question": "Among Apple, Microsoft and Meta, which company had the highest R&D expense in fiscal 2024?",
+      "resolved_question": "Among Apple, Microsoft and Meta, which company had the highest R&D expense in fiscal 2024?",
+      "answer": "**Meta Platforms had the highest R&D expense in fiscal 2024.** Its R&D was $43,873 million[1] for the fiscal year ended 2024-12-31.\n\n| Company (FY2024 end date) | R&D expense (FY2024) |\n|---|---|\n| Meta (Dec 31, 2024) | $43,873 million |\n| Apple (Sep 28, 2024) | $31,370 million |\n| Microsoft (Jun 30, 2024) | $29,510 million |\n\n- Meta's figure is $43,873 million[2] for the year ended December 31, 2024, per the Results of Operations table.\n- Apple's figure is 31,370[3] for the year ended September 28, 2024, in millions of U.S. dollars. This is $12,503 million below Meta's.\n- Microsoft's figure is 29,510[4] for the year ended June 30, 2024, in millions of U.S. dollars. This is $14,363 million below Meta's.\n\nThe three companies have different fiscal year ends (late September, late June and late December), so the comparison covers each company's own fiscal 2024 period rather than identical calendar months.",
+      "answer_source": "generated",
+      "route": "calculate",
+      "tickers": [
+        "AAPL",
+        "MSFT",
+        "META"
+      ],
+      "verification_status": "verified",
+      "unverified_figures": [],
+      "citations": 4,
+      "computations": 2,
+      "cache_hit": true,
+      "warning": null,
+      "usage": {
+        "llm_calls": 3,
+        "input_tokens": 25321,
+        "output_tokens": 1216,
+        "cost_usd": 0.00314
+      },
+      "latency_ms": 7536,
+      "refused": false,
+      "figures": [
+        {
+          "value": 43873000000,
+          "unit": "usd",
+          "found": true,
+          "via": "expected"
+        }
+      ],
+      "winner_ok": true,
+      "passed": true
+    },
+    {
+      "id": "compare-tsla-adbe-ni",
+      "type": "compare",
+      "question": "Compare Tesla's and Adobe's net income for 2024.",
+      "resolved_question": "Compare Tesla's and Adobe's net income for 2024.",
+      "answer": "**Short answer:** Tesla's 2024 net income was higher than Adobe's, by $1,531 million. Tesla's figure is about 1.28 times Adobe's.\n\n**Figures**\n\n- **Tesla (fiscal year ended December 31, 2024):** Net income $7,091 million[1] for FY2024, which the per-share note describes as net income attributable to common stockholders[2]. Including noncontrolling interests, the consolidated figure is $7,153[3] million (in millions, FY2024).\n- **Adobe (fiscal year ended November 29, 2024):** Net income $5,560 million[4] for FY2024.\n\n**Comparison**\n\n| Company | Fiscal year end | FY2024 net income |\n|---|---|---|\n| Tesla | December 31, 2024 | $7,091 million (attributable to common stockholders) |\n| Adobe | November 29, 2024 | $5,560 million |\n\nTesla's fiscal year ends about a month after Adobe's, so the periods are close but not identical.\n\n**Context**\n\n- Tesla's FY2024 net income fell from its FY2023 level. The XBRL data shows $14,997 million[1] for FY2023 against $7,091 million for FY2024.\n- Tesla's 2024 result included a one-time item. Its digital asset remeasurement contributed $270 million to Net income attributable to common stockholders[5] in the three months ended December 31, 2024, and the filing says Other income (expense), net, changed favorably by $523 million in the year ended December 31, 2024 as compared to the year ended December 31, 2023 primarily due to remeasurement of our bitcoin digital assets to fair value in 2024[6].\n- Adobe's net income rose slightly from its FY2023 figure of $5,428 million[4].",
+      "answer_source": "generated",
+      "route": "calculate",
+      "tickers": [
+        "TSLA",
+        "ADBE"
+      ],
+      "verification_status": "verified",
+      "unverified_figures": [],
+      "citations": 6,
+      "computations": 2,
+      "cache_hit": true,
+      "warning": null,
+      "usage": {
+        "llm_calls": 5,
+        "input_tokens": 41816,
+        "output_tokens": 3175,
+        "cost_usd": 0.005769
+      },
+      "latency_ms": 17571,
+      "refused": false,
+      "figures": [
+        {
+          "value": 7091000000,
+          "unit": "usd",
+          "found": true,
+          "via": "expected"
+        },
+        {
+          "value": 5560000000,
+          "unit": "usd",
+          "found": true,
+          "via": "expected"
+        }
+      ],
+      "passed": true
+    },
+    {
+      "id": "narr-adbe-segments",
+      "type": "narrative",
+      "question": "What are Adobe's reportable segments?",
+      "resolved_question": "What are Adobe's reportable segments?",
+      "answer": "Adobe reported three segments in fiscal 2025: Digital Media, Digital Experience and Publishing and Advertising.[1]\n\n- **Digital Media:** provides products and services that enable individuals, teams, businesses, and enterprises to create, publish and promote their content anywhere and accelerate their productivity[2]. Its offerings include Adobe Acrobat solutions, Adobe Express and our Creative Cloud subscriptions and flagship apps, such as Adobe Photoshop, Adobe Illustrator, Adobe Lightroom, Adobe Premiere Pro and Adobe After Effects, as well as Adobe Firefly.[1]\n- **Digital Experience:** provides marketing professionals with an integrated platform and set of products, services and solutions that enable businesses to create, manage, execute, measure, monetize and optimize customer experiences that span from analytics to commerce.[2]\n- **Publishing and Advertising:** contain legacy solutions including eLearning solutions, technical document publishing, web conferencing, document and forms platform, web App development, high-end printing through Adobe PostScript and Adobe PDF standards and our Adobe Advertising offerings.[1]\n\nLooking ahead, effective in the first quarter of fiscal 2026, we will combine our prior segments\u2014Digital Media, Digital Experience and Publishing and Advertising\u2014into a single operating and reportable segment[3].",
+      "answer_source": "generated",
+      "route": "retrieve",
+      "tickers": [
+        "ADBE"
+      ],
+      "verification_status": "no_figures",
+      "unverified_figures": [],
+      "citations": 3,
+      "computations": 0,
+      "cache_hit": true,
+      "warning": null,
+      "usage": {
+        "llm_calls": 2,
+        "input_tokens": 8264,
+        "output_tokens": 873,
+        "cost_usd": 0.001263
+      },
+      "latency_ms": 4656,
+      "refused": false,
+      "keywords_found": [
+        "Digital Media",
+        "Digital Experience"
+      ],
+      "passed": true
+    },
+    {
+      "id": "narr-tsla-segments",
+      "type": "narrative",
+      "question": "What are Tesla's reportable business segments?",
+      "resolved_question": "What are Tesla's reportable business segments?",
+      "answer": "Tesla reports two segments: automotive and (ii) energy generation and storage.[1] These are from the FY2025 10-K.\n\n- **Automotive:** The automotive segment includes the design, development, manufacturing, sales and leasing of high-performance fully electric vehicles as well as sales of automotive regulatory credits.[1] It also includes services and other, which includes sales of used vehicles, non-warranty maintenance services and collision, paid Supercharging sessions, automotive insurance business revenue, part sales and retail merchandise sales.[1]\n- **Energy generation and storage:** includes sales, leasing, and financing of energy generation and storage products, services related to such products and sales of energy generation incentives.[1]\n\nThe CODM uses gross profit to allocate operating and capital resources and assesses performance of each segment by comparing actual gross profit results to historical results and previously forecasted financial information.[2]",
+      "answer_source": "generated",
+      "route": "retrieve",
+      "tickers": [
+        "TSLA"
+      ],
+      "verification_status": "no_figures",
+      "unverified_figures": [],
+      "citations": 2,
+      "computations": 0,
+      "cache_hit": true,
+      "warning": null,
+      "usage": {
+        "llm_calls": 2,
+        "input_tokens": 8212,
+        "output_tokens": 649,
+        "cost_usd": 0.001146
+      },
+      "latency_ms": 4825,
+      "refused": false,
+      "keywords_found": [
+        "automotive",
+        "energy generation and storage"
+      ],
+      "passed": true
+    },
+    {
+      "id": "narr-aapl-geo",
+      "type": "narrative",
+      "question": "Which geographic segments does Apple report?",
+      "resolved_question": "Which geographic segments does Apple report?",
+      "answer": "Apple reports five geographic segments: the Americas, Europe, Greater China, Japan and Rest of Asia Pacific[1]. These are from the FY2026 10-K.\n\nThe segment definitions are:\n- **Americas:** includes both North and South America[1].\n- **Europe:** includes European countries, as well as India, the Middle East and Africa[1].\n- **Greater China:** includes China mainland, Hong Kong and Taiwan[1].\n- **Japan:** Japan is listed as its own reportable segment, but the excerpts do not define it further.\n- **Rest of Asia Pacific:** includes Australia, New Zealand and those Asian countries not included in the Company's other reportable segments[1].\n\nApple explains that although the reportable segments provide similar hardware and software products and similar services, each one is managed separately to better align with the location of the Company's customers and distribution partners and the unique market dynamics of each geographic region.[1]",
+      "answer_source": "generated",
+      "route": "retrieve",
+      "tickers": [
+        "AAPL"
+      ],
+      "verification_status": "no_figures",
+      "unverified_figures": [],
+      "citations": 1,
+      "computations": 0,
+      "cache_hit": true,
+      "warning": null,
+      "usage": {
+        "llm_calls": 2,
+        "input_tokens": 8014,
+        "output_tokens": 709,
+        "cost_usd": 0.001156
+      },
+      "latency_ms": 4800,
+      "refused": false,
+      "keywords_found": [
+        "Americas",
+        "Europe",
+        "Greater China",
+        "Japan",
+        "Rest of Asia Pacific"
+      ],
+      "passed": true
+    },
+    {
+      "id": "narr-nvda-risks",
+      "type": "narrative",
+      "question": "What are the main risk factors NVIDIA highlights?",
+      "resolved_question": "What are the main risk factors NVIDIA highlights?",
+      "answer": "NVIDIA's FY2026 10-K risk factors fall into five main groups. The excerpts are partial, so this covers only the risks shown.\n\n**1. Demand forecasting, inventory and purchase commitments**\nNVIDIA warns that if we overestimate demand, or if customers cancel or defer orders or choose to purchase from our competitors, we may not be able to utilize on-hand inventory or reduce purchase commitments accordingly.[1] It has already had to reduce average selling prices, including due to our channel pricing programs, increase prices for certain of our products as a result of our suppliers' increase in prices, write down our inventory, incur cancellation penalties, and record impairments[1]. These risks have increased and may continue to increase as our purchase obligations and prepaids have grown and are expected to continue to grow[1].\n\n**2. Long supply lead times and capacity constraints**\nWe have long manufacturing lead times and build finished products and maintain inventory in advance of anticipated demand.[2] We have previously experienced and may continue to experience extended lead times of more than 12 months.[2] To secure supply, we have paid premiums, provided deposits, and entered into long-term supply agreements and capacity commitments, which have increased our product costs and this may continue.[2]\n\n**3. Export controls and geopolitics**\nExport controls have and are likely in the future to have a disproportionate impact on NVIDIA and may disadvantage us against certain of our competitors that sell chips that are outside the scope of such control.[3] The company also notes that the USG may also impose export controls on our networking products, such as high-speed network interconnects[3], and that export controls have already encouraged and may in the future encourage overseas governments to request that our customers purchase from our competitors rather than NVIDIA or other U.S. firms[3].\n\n**4. Macroeconomic conditions and counterparty/credit exposure**\nAdverse economic conditions could have adverse, wide-ranging effects on our business and financial results[4], including higher costs that have negatively impacted our gross margin in the past[4], and the insolvency of key suppliers, distributors, customers, CSPs, data center providers, licensing parties or other third parties we rely on[4]. Adverse developments affecting financial institutions, such as bank failures or instability[5] could also affect customers' payments and vendors' performance. On its investments, a majority of our investment portfolio comprises USG securities. A decline in global financial markets for long periods or a downgrade of the USG credit rating due to an actual or threatened default on government debt could result in higher interest rates[6], which could lead to an unrealized or realized loss position in our investments or require us to record impairment charges.[6]\n\n**5. Other operational and business risks (listed in the risk summary)**\n- International sales and operations are a significant part of our business[7].\n- Product, system security and data protection incidents or breaches, as well as cyber-attacks could disrupt our operations[7].\n- A significant amount of our revenue stems from a limited number of partners and distributors[7].\n- Commercial arrangements expose us to counterparty risks[7].\n- We may not be able to realize the potential benefits of business investments or acquisitions, nor successfully integrate acquisition targets.[7]\n- Our operating results have in the past fluctuated and may in the future fluctuate[7].\n- Other listed items include climate change, business disruptions, retention of key executives, and modification or interruption of business processes and information systems.\n\nThe documents do not include the full text of these later risks, so their detail and severity cannot be assessed from these excerpts.",
+      "answer_source": "generated",
+      "route": "retrieve",
+      "tickers": [
+        "NVDA"
+      ],
+      "verification_status": "no_figures",
+      "unverified_figures": [],
+      "citations": 7,
+      "computations": 0,
+      "cache_hit": true,
+      "warning": null,
+      "usage": {
+        "llm_calls": 2,
+        "input_tokens": 8763,
+        "output_tokens": 2031,
+        "cost_usd": 0.001892
+      },
+      "latency_ms": 9163,
+      "refused": false,
+      "keywords_found": [
+        "supply",
+        "export",
+        "demand",
+        "customers"
+      ],
+      "passed": true
+    },
+    {
+      "id": "narr-nflx-revenue",
+      "type": "narrative",
+      "question": "How does Netflix make money?",
+      "resolved_question": "How does Netflix make money?",
+      "answer": "Netflix makes almost all of its money from subscriptions. Monthly membership fees are the primary source of revenue. The Company's primary source of revenues is from monthly membership fees.[1] Members are billed in advance of the start of their monthly membership and revenues are recognized ratably over each monthly membership period.[1]\n\n**Pricing:** The price of the plans varies by country and the features of the plan.[2] As of December 31, 2025, pricing on our paid plans ranged from the U.S. dollar equivalent of $1 to $37 per month, and pricing on our extra member sub accounts ranged from the U.S. dollar equivalent of $2 to $9 per month.[2]\n\n**Partner arrangements:** Some members get Netflix through partners. Partners, including consumer electronics (\"CE\") manufacturers, multichannel video programming distributors (\"MVPDs\"), mobile operators and internet service providers (\"ISPs\"), provide access to the service as the Company retains control over service delivery to its members.[1] In circumstances in which the price that the member pays is established by a partner and there is no standalone price for the Netflix service (for instance, in a bundle), the net amount collected from the partner is recognized as revenue.[1]\n\n**Other revenue:** The company also earns revenue from advertisements presented on its streaming service, consumer products, live experiences and various other sources.[2] However, revenues earned from sources other than monthly membership fees were not a material component of revenues for the years ended December 31, 2025, 2024, and 2023.[2]\n\n**Recent drivers:** Revenues for the year ended December 31, 2025 increased 16% as compared to the year ended December 31, 2024, primarily due to the growth in memberships, price increases, and increased advertising revenue, partially offset by unfavorable changes in foreign exchange rates, net of hedging.[3]\n\n**Business model note:** The company operates as one operating segment.[4]\n\nThe documents do not give a breakdown of revenue between membership fees and advertising, so the size of the advertising contribution cannot be determined from them.",
+      "answer_source": "generated",
+      "route": "retrieve",
+      "tickers": [
+        "NFLX"
+      ],
+      "verification_status": "verified",
+      "unverified_figures": [],
+      "citations": 4,
+      "computations": 0,
+      "cache_hit": false,
+      "warning": null,
+      "usage": {
+        "llm_calls": 2,
+        "input_tokens": 8137,
+        "output_tokens": 1241,
+        "cost_usd": 0.001434
+      },
+      "latency_ms": 7930,
+      "refused": false,
+      "keywords_found": [
+        "membership",
+        "subscription",
+        "streaming",
+        "advertising"
+      ],
+      "passed": true
+    },
+    {
+      "id": "narr-msft-segments",
+      "type": "narrative",
+      "question": "What are Microsoft's operating segments?",
+      "resolved_question": "What are Microsoft's operating segments?",
+      "answer": "Microsoft reports its financial performance through **three operating segments**: Productivity and Business Processes, Intelligent Cloud, and More Personal Computing.[1] The FY2026 10-K notes that during the periods presented, we reported our financial performance based on the following three segments[2].\n\nBrief descriptions from the filing:\n\n- **Productivity and Business Processes:** consists of products and services in our portfolio of productivity, communication, and information services, spanning a variety of devices and platforms.[3] Its components include Microsoft 365 Commercial and Consumer, LinkedIn, and Dynamics (Microsoft 365 Commercial products and cloud services\u2026 LinkedIn\u2026 Dynamics products and cloud services[3]).\n- **Intelligent Cloud:** consists of our public, private, and hybrid server products and cloud services that power modern business and developers.[4] It includes Azure and other cloud services, server products, and enterprise and partner services.\n- **More Personal Computing:** consists of products and services that put customers at the center of the experience with our technology.[4] It includes Windows and Devices, XBOX, and Search advertising.\n\nThe CODM uses operating income[2] as the primary profitability measure for these segments. The segment revenue and operating income figures themselves are not included in the excerpts provided.",
+      "answer_source": "generated",
+      "route": "retrieve",
+      "tickers": [
+        "MSFT"
+      ],
+      "verification_status": "no_figures",
+      "unverified_figures": [],
+      "citations": 4,
+      "computations": 0,
+      "cache_hit": true,
+      "warning": null,
+      "usage": {
+        "llm_calls": 2,
+        "input_tokens": 8946,
+        "output_tokens": 793,
+        "cost_usd": 0.001291
+      },
+      "latency_ms": 5068,
+      "refused": false,
+      "keywords_found": [
+        "Productivity and Business Processes",
+        "Intelligent Cloud",
+        "More Personal Computing"
+      ],
+      "passed": true
+    },
+    {
+      "id": "direct-ebitda",
+      "type": "direct",
+      "question": "What does EBITDA stand for?",
+      "resolved_question": "What does EBITDA stand for?",
+      "answer": "EBITDA stands for **Earnings Before Interest, Taxes, Depreciation, and Amortization**.\n\nIt is a non-GAAP profitability metric that approximates a company's operating cash-generating ability by adding back interest, taxes, depreciation, and amortization to net income. Analysts use it to compare operating performance across companies or industries with different capital structures, tax situations, or asset bases. It is not a substitute for cash flow, since it ignores capital expenditures and working capital changes.",
+      "answer_source": "direct",
+      "route": "direct",
+      "tickers": [],
+      "verification_status": "not_applicable",
+      "unverified_figures": [],
+      "citations": 0,
+      "computations": 0,
+      "cache_hit": false,
+      "warning": null,
+      "usage": {
+        "llm_calls": 2,
+        "input_tokens": 2092,
+        "output_tokens": 228,
+        "cost_usd": 0.000323
+      },
+      "latency_ms": 2653,
+      "refused": false,
+      "keywords_found": [
+        "earnings",
+        "interest",
+        "taxes",
+        "depreciation",
+        "amortization"
+      ],
+      "passed": true
+    },
+    {
+      "id": "direct-op-margin",
+      "type": "direct",
+      "question": "How is operating margin calculated?",
+      "resolved_question": "How is operating margin calculated?",
+      "answer": "Operating margin measures the share of revenue left after paying for the core costs of running the business, before interest and taxes.\n\n**Formula:**\n\nOperating Margin = Operating Income \u00f7 Revenue \u00d7 100%\n\n**Where the inputs come from:**\n\n- **Revenue (net sales):** Total sales from the income statement, net of returns, discounts, and allowances.\n- **Operating income (EBIT from operations):** Revenue minus cost of goods sold (COGS) and operating expenses such as selling, general and administrative (SG&A) costs, research and development, and depreciation and amortization. It excludes interest expense, interest income, other non-operating gains or losses, and income taxes.\n\n**Example:** If revenue is $500 million and operating income is $75 million, operating margin = 75 \u00f7 500 = 15%.\n\n**Interpretation:** A higher margin means the company keeps more of each sales dollar from core operations to cover interest, taxes, and profit. Margins are most meaningful when compared across companies in the same industry or across periods for the same company, since typical margins vary widely by sector.",
+      "answer_source": "direct",
+      "route": "direct",
+      "tickers": [],
+      "verification_status": "not_applicable",
+      "unverified_figures": [],
+      "citations": 0,
+      "computations": 0,
+      "cache_hit": false,
+      "warning": null,
+      "usage": {
+        "llm_calls": 2,
+        "input_tokens": 2090,
+        "output_tokens": 424,
+        "cost_usd": 0.000421
+      },
+      "latency_ms": 4063,
+      "refused": false,
+      "keywords_found": [
+        "operating income",
+        "revenue"
+      ],
+      "passed": true
+    },
+    {
+      "id": "refuse-costco",
+      "type": "refusal",
+      "question": "What was Costco's revenue in fiscal 2024?",
+      "resolved_question": "What was Costco's revenue in fiscal 2024?",
+      "answer": "I can't answer that from the filings I have. Costco is not among the indexed companies, so its fiscal 2024 revenue cannot be retrieved from the filings in the system.\n\nCostco Wholesale Corp /new (COST) is on SEC EDGAR but not indexed yet \u2014 add it from **Companies \u2192 Add company**\n(indexing takes about a minute per filing), then ask again.\n\n**Indexed companies:**\n- Apple Inc. (AAPL): 10-K text FY2024\u2013FY2026; financial data FY2007\u2013FY2026; fiscal year ends Sep 25\n- Adobe Inc. (ADBE): 10-K text FY2023\u2013FY2025; financial data FY2007\u2013FY2025; fiscal year ends Nov 27\n- Amazon.com Inc. (AMZN): 10-K text FY2023\u2013FY2025; financial data FY2007\u2013FY2025; fiscal year ends Dec 31\n- Alphabet Inc. (GOOGL): 10-K text FY2023\u2013FY2025; financial data FY2013\u2013FY2025; fiscal year ends Dec 31\n- Meta Platforms Inc. (META): 10-K text FY2023\u2013FY2025; financial data FY2010\u2013FY2025; fiscal year ends Dec 31\n- Microsoft Corporation (MSFT): 10-K text FY2024\u2013FY2026; financial data FY2008\u2013FY2026; fiscal year ends Jun 30\n- Netflix Inc. (NFLX): 10-K text FY2023\u2013FY2025; financial data FY2007\u2013FY2025; fiscal year ends Dec 31\n- NVIDIA Corporation (NVDA): 10-K text FY2024\u2013FY2026; financial data FY2008\u2013FY2026; fiscal year ends Jan 31\n- Tesla Inc. (TSLA): 10-K text FY2023\u2013FY2025; financial data FY2009\u2013FY2025; fiscal year ends Dec 31",
+      "answer_source": "refusal",
+      "route": "out_of_scope",
+      "tickers": [],
+      "verification_status": "not_applicable",
+      "unverified_figures": [],
+      "citations": 0,
+      "computations": 0,
+      "cache_hit": false,
+      "warning": null,
+      "usage": {
+        "llm_calls": 1,
+        "input_tokens": 2008,
+        "output_tokens": 120,
+        "cost_usd": 0.000261
+      },
+      "latency_ms": 1737,
+      "refused": true,
+      "passed": true
+    },
+    {
+      "id": "refuse-old-year",
+      "type": "refusal",
+      "question": "What was Apple's revenue in fiscal 1995?",
+      "resolved_question": "What was Apple's revenue in fiscal 1995?",
+      "answer": "I can't answer that from the filings I have. Apple's financial data is only indexed for fiscal years 2007 through 2026, so fiscal 1995 is not covered.\n\n**Indexed companies:**\n- Apple Inc. (AAPL): 10-K text FY2024\u2013FY2026; financial data FY2007\u2013FY2026; fiscal year ends Sep 25\n- Adobe Inc. (ADBE): 10-K text FY2023\u2013FY2025; financial data FY2007\u2013FY2025; fiscal year ends Nov 27\n- Amazon.com Inc. (AMZN): 10-K text FY2023\u2013FY2025; financial data FY2007\u2013FY2025; fiscal year ends Dec 31\n- Alphabet Inc. (GOOGL): 10-K text FY2023\u2013FY2025; financial data FY2013\u2013FY2025; fiscal year ends Dec 31\n- Meta Platforms Inc. (META): 10-K text FY2023\u2013FY2025; financial data FY2010\u2013FY2025; fiscal year ends Dec 31\n- Microsoft Corporation (MSFT): 10-K text FY2024\u2013FY2026; financial data FY2008\u2013FY2026; fiscal year ends Jun 30\n- Netflix Inc. (NFLX): 10-K text FY2023\u2013FY2025; financial data FY2007\u2013FY2025; fiscal year ends Dec 31\n- NVIDIA Corporation (NVDA): 10-K text FY2024\u2013FY2026; financial data FY2008\u2013FY2026; fiscal year ends Jan 31\n- Tesla Inc. (TSLA): 10-K text FY2023\u2013FY2025; financial data FY2009\u2013FY2025; fiscal year ends Dec 31",
+      "answer_source": "refusal",
+      "route": "out_of_scope",
+      "tickers": [
+        "AAPL"
+      ],
+      "verification_status": "not_applicable",
+      "unverified_figures": [],
+      "citations": 0,
+      "computations": 0,
+      "cache_hit": false,
+      "warning": null,
+      "usage": {
+        "llm_calls": 1,
+        "input_tokens": 2008,
+        "output_tokens": 269,
+        "cost_usd": 0.000335
+      },
+      "latency_ms": 1833,
+      "refused": true,
+      "passed": true
+    },
+    {
+      "id": "refuse-forecast",
+      "type": "refusal",
+      "question": "What will Tesla's revenue be in 2028?",
+      "resolved_question": "What will Tesla's revenue be in 2028?",
+      "answer": "I can't answer that from the filings I have. Forecasts of future periods such as fiscal 2028 are not covered; the system only holds reported filings through FY2025 for Tesla.\n\n**Indexed companies:**\n- Apple Inc. (AAPL): 10-K text FY2024\u2013FY2026; financial data FY2007\u2013FY2026; fiscal year ends Sep 25\n- Adobe Inc. (ADBE): 10-K text FY2023\u2013FY2025; financial data FY2007\u2013FY2025; fiscal year ends Nov 27\n- Amazon.com Inc. (AMZN): 10-K text FY2023\u2013FY2025; financial data FY2007\u2013FY2025; fiscal year ends Dec 31\n- Alphabet Inc. (GOOGL): 10-K text FY2023\u2013FY2025; financial data FY2013\u2013FY2025; fiscal year ends Dec 31\n- Meta Platforms Inc. (META): 10-K text FY2023\u2013FY2025; financial data FY2010\u2013FY2025; fiscal year ends Dec 31\n- Microsoft Corporation (MSFT): 10-K text FY2024\u2013FY2026; financial data FY2008\u2013FY2026; fiscal year ends Jun 30\n- Netflix Inc. (NFLX): 10-K text FY2023\u2013FY2025; financial data FY2007\u2013FY2025; fiscal year ends Dec 31\n- NVIDIA Corporation (NVDA): 10-K text FY2024\u2013FY2026; financial data FY2008\u2013FY2026; fiscal year ends Jan 31\n- Tesla Inc. (TSLA): 10-K text FY2023\u2013FY2025; financial data FY2009\u2013FY2025; fiscal year ends Dec 31",
+      "answer_source": "refusal",
+      "route": "out_of_scope",
+      "tickers": [
+        "TSLA"
+      ],
+      "verification_status": "not_applicable",
+      "unverified_figures": [],
+      "citations": 0,
+      "computations": 0,
+      "cache_hit": false,
+      "warning": null,
+      "usage": {
+        "llm_calls": 1,
+        "input_tokens": 2006,
+        "output_tokens": 124,
+        "cost_usd": 0.000263
+      },
+      "latency_ms": 1292,
+      "refused": true,
+      "passed": true
+    },
+    {
+      "id": "followup-switch-company",
+      "type": "followup",
+      "question": "What about Microsoft?",
+      "resolved_question": "What was Microsoft's total net sales in fiscal 2024?",
+      "answer": "Microsoft's total revenue for fiscal 2024, which ended June 30, 2024, was $245,122 million[1] (about $245.1 billion). Microsoft doesn't use the label \"net sales.\" Its income statement reports Total revenue 245,122[2] for 2024, in millions.\n\nThe total is split into two lines: Product $64,773[2] and Service and other 180,349[2], both in millions for the year ended June 30, 2024.\n\nMicrosoft's fiscal year ends June 30, while Apple's ends in late September, so the two fiscal 2024 figures cover different twelve-month periods.",
+      "answer_source": "generated",
+      "route": "retrieve",
+      "tickers": [
+        "MSFT"
+      ],
+      "verification_status": "verified",
+      "unverified_figures": [],
+      "citations": 2,
+      "computations": 0,
+      "cache_hit": true,
+      "warning": null,
+      "usage": {
+        "llm_calls": 5,
+        "input_tokens": 19785,
+        "output_tokens": 1327,
+        "cost_usd": 0.0026420000000000003
+      },
+      "latency_ms": 10897,
+      "refused": false,
+      "figures": [
+        {
+          "value": 245122000000,
+          "unit": "usd",
+          "found": true,
+          "via": "expected"
+        }
+      ],
+      "passed": true
+    },
+    {
+      "id": "followup-growth",
+      "type": "followup",
+      "question": "How much did it grow compared with 2023?",
+      "resolved_question": "How much did Meta's research and development expense grow compared with 2023?",
+      "answer": "Meta's R&D expense grew by $5,390 million (about $5.39 billion), or 14%, in fiscal 2024 compared with fiscal 2023. Both years end December 31.\n\n- **FY2023 R&D:** $38,483 million[1]\n- **FY2024 R&D:** $43,873 million[1]\n- **Change:** Research and development expenses in 2024 increased $5.39 billion, or 14%, compared to 2023.[2]\n\nThe 10-K attributes the increase to higher employee compensation as well as infrastructure costs for research and development, partially offset by lower restructuring charges. The higher employee compensation was mainly from a 13% growth in employee headcount from 2023 to 2024 in engineering and other technical functions[2].",
+      "answer_source": "generated",
+      "route": "calculate",
+      "tickers": [
+        "META"
+      ],
+      "verification_status": "verified",
+      "unverified_figures": [],
+      "citations": 2,
+      "computations": 2,
+      "cache_hit": false,
+      "warning": null,
+      "usage": {
+        "llm_calls": 6,
+        "input_tokens": 29571,
+        "output_tokens": 1579,
+        "cost_usd": 0.003746
+      },
+      "latency_ms": 13610,
+      "refused": false,
+      "figures": [
+        {
+          "value": 14.01,
+          "unit": "pct",
+          "tol": 0.15,
+          "found": true,
+          "via": "expected"
+        }
+      ],
+      "passed": true
+    }
+  ]
+}

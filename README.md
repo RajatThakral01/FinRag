@@ -1,208 +1,264 @@
-# FinRAG — Financial Intelligence Terminal
+# FinRAG — verified answers from SEC filings
 
-> A Retrieval-Augmented Generation system for querying SEC 10-K filings in natural language. Built with LangGraph, FastAPI, ChromaDB, BM25, and a React terminal interface.
+> Ask questions about any US public company in plain English. FinRAG pulls its 10-K filings and
+> XBRL financials straight from SEC EDGAR, answers with sentence-level citations, and checks
+> every figure against the source before you see it.
+
+![FinRAG landing page](docs/images/landing-dark.png)
+
+**Read more:** [Case study](docs/CASE_STUDY.md) · [Deploy](docs/DEPLOY.md) ·
+[Runbook](docs/RUNBOOK.md) · [Demo script](docs/DEMO_SCRIPT.md) · [Roadmap](docs/ROADMAP.md)
+
+## Results
+
+Latest measured results (5 December 2026). `make scorecard` regenerates them from
+`backend/evals/results` and the test suites into the file the landing page reads:
+
+| Result | What it measures |
+|---|---|
+| **50/50** golden questions | the evidence needed reached the model (hybrid search + XBRL facts, recall@8) |
+| **90 %** recall@8 | retrieval on filing text alone (vector + full-text, RRF, cross-encoder rerank) |
+| **100 %** of figures checked | each number matched to a cited passage, XBRL fact or calculation; anything unmatched is flagged |
+| **297** automated tests | backend unit/DB/integration, frontend unit, Playwright end-to-end |
+
+Answer accuracy, verification rate, latency and cost per answer on the 63-question golden set
+come from `make eval` (needs the API key) and are added to the scorecard automatically.
 
 ---
 
-## What It Does
+## What it does
 
-FinRAG lets you ask financial questions in plain English and get answers grounded in exact SEC filing excerpts — with every figure verified before it reaches you.
-
-- **Natural language queries** — revenues, margins, cash flows, R&D, risk factors, and more
-- **Multi-company comparisons** — query any subset of the 9 supported companies in one shot
-- **Conversational follow-ups** — pronouns and implicit references auto-resolve to prior context
-- **Hallucination detection** — every figure is verified against source chunks before the response is returned
-- **Deterministic math** — a calculator node extracts numbers from documents and runs Python arithmetic; the LLM never does the math
-- **Semantic answer caching** — paraphrased repeats skip retrieval but always re-run generation and verification
-- **Full source inspection** — every citation links to the full raw chunk text in a slide-in panel
+- **Any company, any year** — type a ticker; a background job downloads its last 5 10-Ks and
+  ~15 years of XBRL financial data from EDGAR, parses and indexes them (≈1 min per filing).
+- **Cited answers** — every sentence links to the exact passage it came from (Claude citations).
+- **Verified figures** — each number in an answer is traced to a source passage, the XBRL data, or
+  a deterministic calculation. Untraceable figures are repaired once; any left are flagged in the
+  answer, and an answer with no traceable figures is withheld.
+- **Exact math** — growth rates, margins and ratios come from a calculator tool, never the model.
+- **Correct fiscal periods** — fiscal years come from the filings themselves (NVIDIA's FY2025
+  ended January 2025; Apple's ends in September).
+- **Conversational** — follow-ups ("what about Microsoft?") are resolved against the session.
+- **Cost-aware** — a typical answer is 2 Claude Haiku 5.5 calls; tokens, cost and latency are
+  reported per answer.
+- **Your own documents** — upload PDFs, HTML or text and ask across them and the filings.
+- **A research workspace** — answers stream stage by stage; citation chips open the source passage
+  highlighted in its filing; verification badges list every figure; charts and company pages
+  come straight from XBRL data; compare companies side by side; share or export threads.
+- **Accounts and an API** — use it as a guest, create an account to keep your work, or call the
+  same REST API (with streaming) from scripts using API keys.
+- **Production-ready** — one Docker image (API + web app + worker), quotas and a daily spend cap
+  (verified answers are replayed from history once it's spent), security headers and CSP, an
+  operations dashboard, webhook alerts, tested backups, CI with end-to-end and nightly answer-quality
+  gates. See [DEPLOY](docs/DEPLOY.md) and the [runbook](docs/RUNBOOK.md).
 
 ---
 
-## Data Corpus
+## Screenshots
 
-**3,063 chunks** from **9 technology companies**, sourced from their 2024 Annual 10-K filings:
+| | |
+|---|---|
+| ![Company page with XBRL charts](docs/images/company.png) | ![Comparing companies](docs/images/compare.png) |
+| **Company pages** built from XBRL data: KPIs, 15-year history, filings | **Compare** any metric across companies |
+| ![Research workspace](docs/images/workspace.png) | ![Light theme](docs/images/landing-light.png) |
+| **Workspace**: threads, streaming stages, citations, evidence panel | Light and dark themes |
 
-| Company | Ticker | Chunks |
-|---|---|---:|
-| Microsoft | MSFT | 471 |
-| Meta Platforms | META | 419 |
-| Tesla | TSLA | 344 |
-| Adobe | ADBE | 340 |
-| Apple | AAPL | 317 |
-| Alphabet | GOOGL | 315 |
-| NVIDIA | NVDA | 308 |
-| Amazon | AMZN | 278 |
-| Netflix | NFLX | 271 |
+<img src="docs/images/mobile-company.png" alt="Company page on a phone" width="260">
 
 ---
 
 ## Architecture
 
+```mermaid
+flowchart LR
+  UI["React app<br/>(served by the API)"] -- "REST + SSE" --> API[FastAPI]
+  API --> R[Resolve follow-up]
+  R --> P{Plan}
+  P -- direct --> F[Finalize]
+  P -- refuse --> F
+  P -- retrieve --> S["Hybrid search<br/>pgvector KNN + full-text<br/>→ RRF → rerank<br/>+ XBRL facts"]
+  S --> A["Answer<br/>Claude Haiku 5.5<br/>citations + compute tool"]
+  A --> V{"Verify<br/>every figure"}
+  V -- "fails once" --> A
+  V --> F
+  S <--> DB[("Postgres + pgvector<br/>passages · facts · threads<br/>cache · jobs · uploads")]
+  W[Ingestion worker] --> DB
+  EDGAR[(SEC EDGAR)] --> W
+  API -- "queue job" --> DB
 ```
-React Terminal (port 3000)
-        │  REST API (JSON, blocking)
-        ▼
-FastAPI  ·  api.py  (port 8000)
-        │
-  Pre-Graph Layer
-  ├── context_resolver.py   ← rewrites follow-ups into standalone questions
-  └── retrieval_cache.py    ← composite semantic cache check
-        │
-  LangGraph State Machine
-  ├── router       → classify route + extract companies + metric category
-  ├── cache_lookup → HIT: skip retrieve/grade → generate → hallucination_check
-  ├── retrieve     → hybrid BM25 + Vector (RRF fusion) per company
-  ├── grade        → relevance check; fails → rewrite → retrieve (loop)
-  ├── generate     → 70B Llama synthesis from labeled source chunks
-  ├── calculator   → extract operands → Python compute() → 70B format
-  └── hallucination_check → verify every figure traces to a source chunk
-        │
-  ┌─────┼──────────┐
-  ▼     ▼          ▼
-ChromaDB  BM25 Index  SQLite
-```
+
+| Stage | What happens |
+|---|---|
+| **Plan** | One structured-output call: route, tickers, fiscal years, metric, 10-K-style search queries |
+| **Retrieve** | Per company, scoped to the right 10-K(s): vector + full-text → RRF → rerank; XBRL table added for figure questions |
+| **Answer** | Chunks sent as citable documents; a strict `compute` tool for all arithmetic |
+| **Verify** | Deterministic: every figure matched to a source, XBRL value or compute result (unit/scale/rounding aware) |
+| **Finalize** | Verified → answer; partly verified → answer + warning; unverified after one repair → withheld |
 
 ---
 
-## Tech Stack
+## Tech stack
 
-**Backend:** Python 3.12 · FastAPI · LangGraph · Groq API (Llama 3.1 8B + 3.3 70B) · ChromaDB · BM25Okapi · `sentence-transformers/all-mpnet-base-v2` · Docling · SQLite
+**Backend:** Python 3.12 · FastAPI · LangGraph · Anthropic API (Claude Haiku 5.5) · Postgres 17 +
+pgvector · SQLAlchemy 2 + Alembic · sentence-transformers (`all-mpnet-base-v2`, local) ·
+cross-encoder reranker (local) · lxml
 
-**Frontend:** React 18 + TypeScript (Vite) · Vanilla CSS Modules · Lucide React
+**Frontend:** React 19 + TypeScript · Vite · Tailwind CSS v4 · Radix UI · TanStack Query ·
+Recharts · cmdk · types generated from the OpenAPI schema · Vitest + Testing Library · Playwright
+
+**Operations:** Docker (multi-stage, CPU-only torch, models baked in) · docker compose · Render
+blueprint · GitHub Actions (tests, e2e, image smoke test, nightly evals, release to GHCR) ·
+Dependabot · optional Sentry
 
 ---
 
-## Running Locally
+## Running locally
 
 ### Prerequisites
+- Python 3.12 and [uv](https://docs.astral.sh/uv/), Node.js 20+
+- Postgres 16+ with pgvector — Docker (`make db-up` uses `docker-compose.yml`), or a local
+  install (`brew install postgresql@17 pgvector`; `make db-up` then runs a cluster in `data/pg`)
+- An [Anthropic API key](https://console.anthropic.com/settings/keys)
 
-- Python 3.12+
-- Node.js 18+ and npm
-- A [Groq API Key](https://console.groq.com/) (free tier available)
-
-### 1 — Clone and configure
-
+### Setup
 ```bash
-git clone <repo-url>
-cd RAG_Project
-echo "GROQ_API_KEY=gsk_your_key_here" > .env
+cp .env.example .env        # add ANTHROPIC_API_KEY and SEC_USER_AGENT ("Name you@company.com")
+make install                # uv sync + npm install (+ npx playwright install chromium for e2e)
+make seed                   # 30 companies × 5 years from EDGAR (~2.5 h once; resumable) — or fewer:
+                            #   make ingest T="AAPL MSFT NVDA" Y=3   (~10 min)
+make dev                    # database + migrations + API :8000 + worker + web :3000, one terminal
 ```
 
-### 2 — Backend
+Open http://localhost:3000. Ports taken? `API_PORT=8010 WEB_PORT=3010 make dev`. The separate
+targets (`make db-up`, `migrate`, `dev-api`, `worker`, `dev-web`) still work on their own.
 
+Add more companies any time from **Library → Add company**, `make ingest T="INTC AMD" Y=5`, or
+`POST /api/v1/companies`.
+
+### Run it like production
 ```bash
-python3 -m venv venv
-source venv/bin/activate        # Windows: venv\Scripts\activate
-pip install -r requirements.txt
-uvicorn api:app --port 8000
+make serve                  # API serves the built web app on :8000 (one origin, as in the image)
+make up                     # or the whole stack in Docker: db + api + worker (needs SECRET_KEY in .env)
 ```
+Deploying to a server, Render or Fly.io: [docs/DEPLOY.md](docs/DEPLOY.md).
 
-Verify: `curl http://localhost:8000/health` → `{"status":"ok"}`  
-Interactive docs: `http://localhost:8000/docs`
-
-### 3 — Frontend
-
+### Quality checks
 ```bash
-cd frontend
-npm install
-npm run dev
-# → http://localhost:3000
+make lint                   # ruff + mypy + frontend lint/format
+make test-web               # frontend unit + component tests
+make test                   # unit + database tests
+make test-integration       # retrieval + EDGAR parsing against real data
+make eval-retrieval         # offline retrieval recall on the golden set (no API calls)
+make eval                   # full answer accuracy on 63 golden questions (uses the API)
+make scorecard              # regenerate the landing page / README results from eval output
+make e2e                    # Playwright end-to-end tests against a running server
 ```
-
-### 4 — (Optional) Rebuild corpus
-
-The `chroma_db/` and `bm25_index.pkl` are pre-built. To add PDFs or rebuild:
-
-```bash
-python ingestion/text_extractor.py  # PDF → markdown via Docling
-python ingestion/embed_and_store.py # chunk, embed, and store
-```
-
-> Rebuilding automatically invalidates the retrieval cache on next startup.
 
 ---
 
-## Key Design Decisions
+## Key design decisions
 
 | Decision | Rationale |
 |---|---|
-| **Answers are never streamed** | Streaming would expose unverified text before the hallucination check completes |
-| **Context resolution is pre-graph** | Every graph node always sees a self-contained, standalone question |
-| **Cache stores chunks, not answers** | `generate` and `hallucination_check` always run fresh — no stale answers |
-| **Composite cache key** | `route` + `companies` + `metric_category` + `cosine ≥ 0.88` — pure embedding similarity alone gave false hits across different metrics |
-| **BM25 + Vector RRF** | Pure vector search under-ranks numeric tables; BM25 corrects this by rewarding exact term density |
-| **Boilerplate filtering** | Chunks without a resolved SEC Item number (cover pages, TOCs) are excluded before embedding |
+| **Postgres is the only store** | Vectors, full-text, facts, sessions, cache and the job queue in one place — one thing to back up, migrate and host |
+| **EDGAR HTML, not PDFs** | Filings are published as HTML; parsing structure (Items, tables, units) directly beats PDF conversion |
+| **XBRL facts alongside text** | Headline figures come from what the company tagged, exactly; text explains them |
+| **Verification is code, not a second LLM** | It can name the exact figure that failed, and it is free |
+| **Cache stores retrieval, not answers** | Answering and verification always run fresh; entries are dropped when a company is re-ingested |
+| **Stream stages, not tokens** | Unverified text never reaches the user; the UI shows each pipeline stage live instead |
 
 ---
 
-## API Reference
+## API
+
+All endpoints live under `/api/v1` (OpenAPI docs at `/docs`; TypeScript types via `make api-types`).
+Errors share one shape: `{"error": {"code", "message", "request_id"}}`. Request bodies are
+limited (64 KB JSON, `MAX_UPLOAD_MB` uploads); over the daily budget, questions return `budget_exceeded`
+unless a verified answer to the same question can be replayed.
 
 | Method | Endpoint | Description |
 |---|---|---|
-| `GET` | `/health` | Backend connectivity check |
-| `POST` | `/sessions` | Create a new research session |
-| `GET` | `/sessions` | List all sessions |
-| `GET` | `/sessions/{id}/turns` | Full turn history |
-| `POST` | `/sessions/{id}/query` | Submit a financial query |
-| `PUT` | `/sessions/{id}/title` | Rename a session |
-| `GET` | `/chunks/{chunk_id}` | Fetch raw chunk text + metadata |
+| `GET` | `/health` · `/ready` | Liveness · readiness (database reachable and migrated); also unversioned for probes |
+| `GET` | `/me` · `POST` `/auth/register` · `/auth/login` · `/auth/logout` | Identity: every browser gets a visitor cookie; registering keeps its work |
+| `GET` | `/usage` | Questions today, daily quota, remaining |
+| `GET` / `POST` / `DELETE` | `/api-keys` | Keys for scripts (`Authorization: Bearer frk_…`) |
+| `POST` | `/sessions` · `GET` `/sessions` | Create / list your conversations |
+| `POST` | `/sessions/{id}/query` | Ask (answer, citations, verification, chart, usage) |
+| `POST` | `/sessions/{id}/query/stream` | Same, as Server-Sent Events: `stage` → `chart` → `answer` → `done` |
+| `GET` | `/sessions/{id}/turns` | Full history with answer details |
+| `PUT` | `/sessions/{id}/documents` | Attach your uploaded documents to a conversation |
+| `PUT` / `DELETE` | `/sessions/{id}/title`, `/sessions/{id}` | Rename / delete |
+| `POST` / `GET` / `DELETE` | `/documents` | Upload PDF/HTML/TXT/MD (indexed in the background), list, delete |
+| `GET` | `/companies` | Indexed companies with filing and data years |
+| `GET` | `/companies/search?q=` | Find any SEC registrant by ticker or name |
+| `POST` / `DELETE` | `/companies`, `/companies/{ticker}` | Queue ingestion `{ticker, years}` → job / remove (admins in production) |
+| `GET` | `/companies/{ticker}`, `/companies/{ticker}/facts?metrics=` | Filings, sections, metrics; XBRL time series |
+| `GET` | `/jobs`, `/jobs/{id}` | Ingestion progress |
+| `GET` | `/chunks/{id}`, `/chunks/{id}/context` | Source passage + filing metadata and SEC link; neighbouring passages |
+| `POST` / `DELETE` | `/sessions/{id}/share` · `GET` `/shared/{token}` | Read-only share links |
+| `GET` | `/stats` | Corpus size (companies, filings, passages, facts) |
+| `GET` | `/showcase` | Public: up to 3 verified answers an admin featured on the landing page |
+| `POST` / `DELETE` | `/sessions/{id}/feature` | Admins: feature a thread on the landing page (also shares it) / remove it |
+| `DELETE` | `/me` | Delete the caller's identity and everything attached (threads, uploads, keys) |
+| `GET` | `/admin/metrics?days=14` | Admins: questions, verification, latency, cost, jobs per day |
+| `POST` | `/jobs/{id}/retry` | Admins: re-queue a failed job |
 
 ---
 
-## Example Queries
-
-```
-"What was Apple's total revenue in fiscal year 2024?"
-"Compare Apple and Microsoft operating income for 2024"
-"Which company had the highest R&D spend in 2024?"
-"What was Amazon's revenue growth rate from 2023 to 2024?"
-"What are NVIDIA's main risk factors?"
-
-# Follow-ups work too:
-"What was Apple's revenue?"  →  "What about their R&D?"  →  "What about Tesla?"
-```
-
----
-
-## Project Structure
+## Project structure
 
 ```
 RAG_Project/
-├── api.py                  # FastAPI REST layer
-├── config.py               # All tunable parameters
-├── graph/                  # LangGraph state machine
-│   ├── state.py            # GraphState TypedDict
-│   ├── nodes.py            # All node functions + prompts
-│   ├── edges.py            # Conditional edge routing
-│   └── graph.py            # build_graph(), run_session_query()
-├── tools/                  # Shared utilities
-│   ├── vectorstore.py      # ChromaDB singleton
-│   ├── bm25_index.py       # BM25 build / cache / query
-│   ├── calculator.py       # Deterministic Python arithmetic
-│   ├── context_resolver.py # Pre-graph follow-up resolution
-│   ├── retrieval_cache.py  # Semantic cache + invalidation
-│   └── session_store.py    # SQLite CRUD
-├── ingestion/              # One-time corpus pipeline
-│   ├── chunker.py
-│   ├── metadata_tagger.py
-│   └── embed_and_store.py
-└── frontend/               # React terminal UI
-    └── src/
-        ├── components/chat/
-        ├── components/sidebar/
-        └── api/
+├── backend/
+│   ├── app/
+│   │   ├── core/        settings, logging, Anthropic gateway (llm.py)
+│   │   ├── api/         FastAPI app + routes
+│   │   ├── pipeline/    LangGraph graph, nodes, prompts, verification
+│   │   ├── retrieval/   hybrid search, reranker, embeddings, company registry, XBRL facts, calculator
+│   │   ├── edgar/       EDGAR client, filing index, 10-K HTML parser, chunker, XBRL normalisation
+│   │   ├── ingestion/   ingest_company pipeline + CLI
+│   │   ├── sessions/    conversation store, follow-up resolver, retrieval cache
+│   │   ├── db/          SQLAlchemy models + engine
+│   │   ├── jobs.py      Postgres job queue
+│   │   └── worker.py    ingestion worker
+│   ├── alembic/         migrations
+│   ├── evals/           golden set, retrieval eval, full answer eval
+│   └── tests/           unit/ · db/ · integration/
+├── frontend/            React + TypeScript UI (e2e/ = Playwright tests)
+├── docker/              container entrypoint
+├── scripts/             dev.sh (make dev), local Postgres, backup.sh, restore.sh
+├── Dockerfile           one image: API + web app + worker
+├── docker-compose.yml   db + api + worker
+├── render.yaml          Render blueprint
+├── data/                EDGAR download cache, local Postgres (gitignored)
+└── docs/                roadmap, per-phase plans, DEPLOY, RUNBOOK
 ```
 
 ---
 
-## Environment Variables
+## Environment variables
 
 | Variable | Required | Description |
 |---|:---:|---|
-| `GROQ_API_KEY` | ✅ | Obtain from [console.groq.com](https://console.groq.com) |
+| `ANTHROPIC_API_KEY` | ✅ | Every LLM call uses this key ([console.anthropic.com](https://console.anthropic.com/settings/keys)) |
+| `SEC_USER_AGENT` | ✅ to ingest | Your name and contact email — SEC requires it for automated access |
+| `DATABASE_URL` | ✅ | Postgres with pgvector (default `postgresql+psycopg://finrag@localhost:5433/finrag`) |
+| `WORKER_IN_PROCESS` | | `true` runs the ingestion worker inside the API (single-container deploys) |
+| `SECRET_KEY` | prod | Signs visitor cookies (dev generates one in `data/.secret_key`) |
+| `ADMIN_EMAILS` | | Accounts that become admins (the first account always does) |
+| `QUOTA_ANONYMOUS` / `QUOTA_USER` | | Questions per day (default 20 / 200; admins unlimited) |
+| `DAILY_BUDGET_USD` | | Spend cap for all users per UTC day (default 10; 0 = no cap) |
+| `ALLOW_PUBLIC_INGEST` | | Let anyone add companies (default: yes in dev, admins only in production) |
+| `ENVIRONMENT` | | `production` turns on JSON logs, HSTS and startup config checks |
+| `ALERT_WEBHOOK_URL` | | Slack/Discord webhook for spend (80 %/100 %), failed jobs and errors |
+| `SENTRY_DSN` | | Error reporting |
+| `WEB_DIST` | | Serve a built web app from the API (set in the Docker image) |
 
-All other configuration lives in `config.py`.
+All other settings live in `backend/app/core/config.py` (see `.env.example`).
+
+**Web build (operator details for the footer, privacy and terms pages):** `VITE_OPERATOR_NAME`,
+`VITE_OPERATOR_URL`, `VITE_CONTACT_EMAIL`, `VITE_JURISDICTION`, `VITE_SITE_URL`,
+`VITE_BUILT_BY_NAME`, `VITE_BUILT_BY_URL`, `VITE_SOURCE_URL` — see `frontend/.env.example`.
 
 ---
 
-> **Disclaimer:** This tool queries static 10-K filings for research purposes only. It is not financial advice.
+> **Disclaimer:** For research purposes only. Not financial advice. Data from SEC EDGAR.

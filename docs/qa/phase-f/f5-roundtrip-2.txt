@@ -1,0 +1,23 @@
+scratch source:
+ companies | documents | chunks | facts | users | sessions | turns | api_keys | jobs 
+-----------+-----------+--------+-------+-------+----------+-------+----------+------
+         9 |        27 |  11232 |  2505 |    28 |        3 |     1 |        0 |    0
+(1 row)
+
+backup: /private/tmp/claude-501/s/743501979953/scratchpad/backups2/finrag-20261204T211428Z.dump ( 45M)
+restored <scratch>/backups2/finrag-20261204T211428Z.dump → finrag_qa_restore2
+ migration | companies | documents | chunks | facts | users | sessions | turns 
+-----------+-----------+-----------+--------+-------+-------+----------+-------
+ 0005      |         9 |        27 |  11232 |  2505 |    28 |        3 |     1
+(1 row)
+
+restored copy 2:
+ companies | documents | chunks | facts | users | sessions | turns | api_keys | jobs 
+-----------+-----------+--------+-------+-------+----------+-------+----------+------
+         9 |        27 |  11232 |  2505 |    28 |        3 |     1 |        0 |    0
+(1 row)
+
+turn content identical:
+6214d8db53136d95b3114b4c64bc4d0b
+6214d8db53136d95b3114b4c64bc4d0b
+dropped finrag_qa_restore2, deleted dump 2

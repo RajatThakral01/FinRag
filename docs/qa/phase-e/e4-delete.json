@@ -1,0 +1,91 @@
+{
+  "out": {
+    "acct1": {
+      "me": {
+        "id": "bbbe57fb-a7d6-4983-a9f9-1b1107bddbc4",
+        "kind": "account",
+        "role": "admin",
+        "email": "qa-phase-e-1-1796413849521@example.com",
+        "can_ingest": true
+      },
+      "docs": 2,
+      "delete": {
+        "threadsBefore": 17,
+        "threadsAfter": 0,
+        "disabledBefore": true,
+        "dialogText": "Delete your account and all data?\n\nType “delete” to confirm. Shared links to your threads stop working.\n\nCancel\nDelete permanently",
+        "url": "http://localhost:3000/",
+        "toasts": [
+          "Your data was deleted\n\n17 threads and 2 documents removed."
+        ],
+        "shot": "docs/qa/phase-e/shots/e4-acct1-after-delete.png"
+      },
+      "meAfter": {
+        "id": "3c341190-4b5f-4913-a04d-08689f9d773b",
+        "kind": "anonymous",
+        "role": "user",
+        "email": null,
+        "can_ingest": true
+      },
+      "docsAfter": 0
+    },
+    "shareApiAfter": 404,
+    "shareAfter": "FinRAG\nShared research thread · read-only\nAsk your own question\nThis link doesn't work\n\nIt may have been revoked by its owner.",
+    "shareAfterShot": "docs/qa/phase-e/shots/e4-share-after-delete.png",
+    "threadAfter": "Thread not found\n\nIt may have been deleted, or it belongs to another account.\n\nStart a new thread",
+    "loginAfterDelete": {
+      "status": 401,
+      "body": "{\"error\":{\"code\":\"unauthorized\",\"message\":\"Wrong email or password.\",\"request_id\":\"cdd462c62ad3\"}}"
+    },
+    "acct1FollowUp": [],
+    "acct2": {
+      "me": {
+        "id": "d57afd4a-86f5-41df-8aa1-afb8a7a44c44",
+        "kind": "account",
+        "role": "user",
+        "email": "qa-phase-e-2-1796413849521@example.com",
+        "can_ingest": true
+      },
+      "docs": 0,
+      "delete": {
+        "threadsBefore": 0,
+        "threadsAfter": 0,
+        "disabledBefore": true,
+        "dialogText": "Delete your account and all data?\n\nType “delete” to confirm. Shared links to your threads stop working.\n\nCancel\nDelete permanently",
+        "url": "http://localhost:3000/",
+        "toasts": [
+          "Your data was deleted\n\n0 threads and 0 documents removed."
+        ],
+        "shot": "docs/qa/phase-e/shots/e4-acct2-after-delete.png"
+      },
+      "meAfter": {
+        "id": "2dd45bbe-bac6-4724-97a7-3620d18cc08d",
+        "kind": "anonymous",
+        "role": "user",
+        "email": null,
+        "can_ingest": true
+      },
+      "docsAfter": 0
+    }
+  },
+  "consoleLog": [
+    {
+      "tag": "share-after-delete",
+      "url": "http://localhost:3000/shared/58-FKNEhEtNZpx1AzHcS_A",
+      "type": "error",
+      "text": "Failed to load resource: the server responded with a status of 404 (Not Found)"
+    },
+    {
+      "tag": "delete-acct1",
+      "url": "http://localhost:3000/app/s/e2463604-3f4c-425e-adf1-e4f4897d073b",
+      "type": "error",
+      "text": "Failed to load resource: the server responded with a status of 404 (Not Found)"
+    },
+    {
+      "tag": "delete-acct1",
+      "url": "http://localhost:3000/app/s/e2463604-3f4c-425e-adf1-e4f4897d073b",
+      "type": "error",
+      "text": "Failed to load resource: the server responded with a status of 404 (Not Found)"
+    }
+  ]
+}

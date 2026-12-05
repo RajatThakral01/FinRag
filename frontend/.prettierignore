@@ -1,0 +1,5 @@
+src/api/schema.d.ts
+src/api/openapi.json
+dist
+test-results
+playwright-report

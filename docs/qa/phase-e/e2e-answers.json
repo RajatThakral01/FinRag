@@ -1,0 +1,2126 @@
+{
+  "results": [
+    {
+      "name": "e2e-q1",
+      "answerText": "What was Netflix's diluted EPS in fiscal 2025, and how did it change from fiscal 2024?\n\nAnswer: Netflix's fiscal 2025 diluted EPS was $2.53, up $0.55 (27.78%) from $1.98 in fiscal 2024. Both figures are split-adjusted. All figures are for years ended December 31, so no fiscal-calendar adjustment is needed.\n\nWhy the basis matters: On November 14, 2025, the Company completed the Stock Split to all shareholders of record as of November 10, 2025.1 Outstanding share and per-share amounts disclosed for all periods provided have been retroactively adjusted to reflect the effects of the Stock Split.1 The XBRL table lists FY2024 diluted EPS as $19.83, which is the pre-split figure. The FY2025 10-K's EPS note shows the adjusted FY2024 figure of $1.98. Comparing $2.53 with $19.83 would wrongly suggest a large decline.\n\nSplit-adjusted figures from the FY2025 10-K EPS note (in thousands, except per-share):\n\nFiscal year (ended Dec 31)\tDiluted EPS\tDiluted weighted-average shares\tNet income\nFY2023\t$1.20\t4,494,966\t$5,407,990\nFY2024\t$1.98\t4,392,608\t$8,711,631\nFY2025\t$2.53\t4,343,863\t$10,981,201\n\nSource for these rows: Diluted earnings per share: Net income $10,981,201 | $8,711,631 | $5,407,990; Weighted-average number of shares 4,343,863 | 4,392,608 | 4,494,966; Diluted earnings per share $2.53 | $1.98 | $1.202.\n\nCorrection to my earlier answer: I said net income rose faster than EPS. That was wrong. Net income grew 26.05% ($8,711,631 thousand to $10,981,201 thousand), while diluted EPS grew 27.78%. EPS grew faster because the diluted share count fell from 4,392,608 thousand to 4,343,863 thousand, a buyback-type reduction the documents do not explain in detail.\n\nDrivers of the earnings increase: Net income for the year ended December 31, 2025 increased $2,270 million as compared to the prior comparative period, primarily due to a $2,909 million increase in operating income, driven by a $6,182 million increase in revenues and partially offset by a $2,237 million increase in cost of revenues primarily due to the increase in content amortization and other cost of revenues.3\n\nNote on the XBRL table: Its FY2025 diluted EPS ($2.53) is split-adjusted, but its FY2023 and FY2024 EPS ($12.03 and $19.83) and share counts (449 million and 439 million) are pre-split. Use the 10-K EPS note for like-for-like comparisons.\n\nRemoved from the prior answer: The 87% decline figure, which I had not computed, has been dropped.\n\nCould not trace 14 figure(s) to the filings: 4,494,966, $5,407,990, 4,392,608, $8,711,631, 4,343,863, $10,981,201, $10,981,201, $8,711,631, $5,407,990, 4,343,863, 4,392,608, 4,494,966, 4,392,608 thousand, 87%.\n\nDiluted EPS\n\nFrom SEC XBRL financial data · NFLX\n\nPNG\nFY2023\nFY2024\nFY2025\n$0.00\n$5.00\n$10.00\n$15.00\n$20.00\n\nSOURCES\n\n1\nNFLX FY2025 · Item 8. Financial Statements and Supplementary Data\n2\nNFLX FY2025 · 3.Earnings per Share\n3\nNFLX FY2025 · Item 7. Management's Discussion and Analysis\n28/42 figures verified\n29.6 s · $0.0067\nHow has NFLX's revenue changed over the last three years?\nWhat was NFLX's operating margin, and why did it change?\nCompare NFLX and META on net income and free cash flow.",
+      "shot": "docs/qa/phase-e/shots/e2e-q1-answer.png",
+      "chips": [
+        {
+          "label": "Source 1: NFLX FY2025 · Item 8. Financial Statements and Supplementary Data",
+          "sentence": "Why the basis matters: On November 14, 2025, the Company completed the Stock Split to all shareholders of record as of November 10, 2025.1 Outstanding share and per-share amounts disclosed for all periods provided have been retroactively adjusted to reflect the effects of the Stock Split.1 The XBRL table lists FY2024 diluted EPS as $19.83, which is the pre-split figure. The FY2025 10-K's EPS note ",
+          "loadMs": 59,
+          "text": "Evidence\nSource 1 of 3\n\nNetflix Inc.\n\nForm 10-K · FY2025 · period ended Dec 31, 2025\n\nItem 8. Financial Statements and Supplementary Data\n\nOpen the filing on SEC.gov\n(0001065280-26-000034)\n\t\t\tYear Ended December 31,\n\t2025\t2024\t2023\n(in thousands)\t\t\t\nUnited States and Canada (UCAN)\t$19,957,152\t$17,359,369\t$14,873,783\nEurope, Middle East, and Africa (EMEA)\t14,514,646\t12,387,035\t10,556,487\nLatin America (LATAM)\t5,357,521\t4,839,816\t4,446,461\nAsia-Pacific (APAC)\t5,353,717\t4,414,746\t3,763,727\nTotal Streaming Revenues\t$45,183,036\t$39,000,966\t$33,640,458\n\nDeferred revenue consists of membership fees billed that have not been recognized, as well as gift and other prepaid memberships that have not been fully redeemed. As of December 31, 2025, total deferred revenue was $1,776 million, the vast majority of which was related to membership fees billed that are expected to be recognized as revenue within the next month. The remaining deferred revenue balance, which is related to gift cards and other prepaid memberships, will be recognized as revenue over the period of service after redemption, which is expected to occur over the next 12 months. Deferred revenue increased $255 million from $1,521 million as of December 31, 2024 to $1,776 million as of December 31, 2025. Deferred revenue balances may fluctuate due to the number of paid memberships and the price of our memberships.\n\nOn November 14, 2025, the Company completed the Stock Split to all shareholders of record as of November 10, 20",
+          "marks": [
+            "Outstanding share and per-share amounts disclosed for all periods provided have been retroactively adjusted to reflect the effects of the Stock Split."
+          ],
+          "links": [
+            "https://www.sec.gov/Archives/edgar/data/1065280/000106528026000034/nflx-20251231.htm"
+          ],
+          "xbrl": false,
+          "linkStatus": {
+            "https://www.sec.gov/Archives/edgar/data/1065280/000106528026000034/nflx-20251231.htm": 200
+          },
+          "shot": "docs/qa/phase-e/shots/e2e-q1-chip1.png"
+        },
+        {
+          "label": "Source 1: NFLX FY2025 · Item 8. Financial Statements and Supplementary Data",
+          "sentence": "Why the basis matters: On November 14, 2025, the Company completed the Stock Split to all shareholders of record as of November 10, 2025.1 Outstanding share and per-share amounts disclosed for all periods provided have been retroactively adjusted to reflect the effects of the Stock Split.1 The XBRL table lists FY2024 diluted EPS as $19.83, which is the pre-split figure. The FY2025 10-K's EPS note ",
+          "loadMs": 1,
+          "text": "Evidence\nSource 1 of 3\n\nNetflix Inc.\n\nForm 10-K · FY2025 · period ended Dec 31, 2025\n\nItem 8. Financial Statements and Supplementary Data\n\nOpen the filing on SEC.gov\n(0001065280-26-000034)\n\t\t\tYear Ended December 31,\n\t2025\t2024\t2023\n(in thousands)\t\t\t\nUnited States and Canada (UCAN)\t$19,957,152\t$17,359,369\t$14,873,783\nEurope, Middle East, and Africa (EMEA)\t14,514,646\t12,387,035\t10,556,487\nLatin America (LATAM)\t5,357,521\t4,839,816\t4,446,461\nAsia-Pacific (APAC)\t5,353,717\t4,414,746\t3,763,727\nTotal Streaming Revenues\t$45,183,036\t$39,000,966\t$33,640,458\n\nDeferred revenue consists of membership fees billed that have not been recognized, as well as gift and other prepaid memberships that have not been fully redeemed. As of December 31, 2025, total deferred revenue was $1,776 million, the vast majority of which was related to membership fees billed that are expected to be recognized as revenue within the next month. The remaining deferred revenue balance, which is related to gift cards and other prepaid memberships, will be recognized as revenue over the period of service after redemption, which is expected to occur over the next 12 months. Deferred revenue increased $255 million from $1,521 million as of December 31, 2024 to $1,776 million as of December 31, 2025. Deferred revenue balances may fluctuate due to the number of paid memberships and the price of our memberships.\n\nOn November 14, 2025, the Company completed the Stock Split to all shareholders of record as of November 10, 20",
+          "marks": [
+            "Outstanding share and per-share amounts disclosed for all periods provided have been retroactively adjusted to reflect the effects of the Stock Split."
+          ],
+          "links": [
+            "https://www.sec.gov/Archives/edgar/data/1065280/000106528026000034/nflx-20251231.htm"
+          ],
+          "xbrl": false,
+          "linkStatus": {
+            "https://www.sec.gov/Archives/edgar/data/1065280/000106528026000034/nflx-20251231.htm": 200
+          },
+          "shot": "docs/qa/phase-e/shots/e2e-q1-chip2.png"
+        },
+        {
+          "label": "Source 2: NFLX FY2025 · 3.Earnings per Share",
+          "sentence": "Source for these rows: Diluted earnings per share: Net income $10,981,201 | $8,711,631 | $5,407,990; Weighted-average number of shares 4,343,863 | 4,392,608 | 4,494,966; Diluted earnings per share $2.53 | $1.98 | $1.202.",
+          "loadMs": 21,
+          "text": "Evidence\nSource 2 of 3\n\nNetflix Inc.\n\nForm 10-K · FY2025 · period ended Dec 31, 2025\n\nItem 8. Financial Statements and Supplementary Data › 3.Earnings per Share\n\nOpen the filing on SEC.gov\n(0001065280-26-000034)\n\nDeferred revenue consists of membership fees billed that have not been recognized, as well as gift and other prepaid memberships that have not been fully redeemed. As of December 31, 2025, total deferred revenue was $1,776 million, the vast majority of which was related to membership fees billed that are expected to be recognized as revenue within the next month. The remaining deferred revenue balance, which is related to gift cards and other prepaid memberships, will be recognized as revenue over the period of service after redemption, which is expected to occur over the next 12 months. Deferred revenue increased $255 million from $1,521 million as of December 31, 2024 to $1,776 million as of December 31, 2025. Deferred revenue balances may fluctuate due to the number of paid memberships and the price of our memberships.\n\nOn November 14, 2025, the Company completed the Stock Split to all shareholders of record as of November 10, 2025.\n\nOutstanding share and per-share amounts disclosed for all periods provided have been retroactively adjusted to reflect the effects of the Stock Split.\n\nBasic earnings per share is computed using the weighted-average number of outstanding shares of common stock during the period. Diluted earnings per share is computed using the weighte",
+          "marks": [],
+          "links": [
+            "https://www.sec.gov/Archives/edgar/data/1065280/000106528026000034/nflx-20251231.htm"
+          ],
+          "xbrl": false,
+          "linkStatus": {
+            "https://www.sec.gov/Archives/edgar/data/1065280/000106528026000034/nflx-20251231.htm": 200
+          },
+          "shot": "docs/qa/phase-e/shots/e2e-q1-chip3.png"
+        },
+        {
+          "label": "Source 3: NFLX FY2025 · Item 7. Management's Discussion and Analysis",
+          "sentence": "Drivers of the earnings increase: Net income for the year ended December 31, 2025 increased $2,270 million as compared to the prior comparative period, primarily due to a $2,909 million increase in operating income, driven by a $6,182 million increase in revenues and partially offset by a $2,237 million increase in cost of revenues primarily due to the increase in content amortization and other co",
+          "loadMs": 19,
+          "text": "Evidence\nSource 3 of 3\n\nNetflix Inc.\n\nForm 10-K · FY2025 · period ended Dec 31, 2025\n\nItem 7. Management's Discussion and Analysis\n\nOpen the filing on SEC.gov\n(0001065280-26-000034)\n\nThe following represents our consolidated performance highlights(1):\n\n\t\t\t\tYear Ended December 31,\tChange\n\t\t2025\t2024\t2023\t2025 vs. 2024\n(in thousands, except percentages)\t\t\t\t\t\nFinancial Results:\t\t\t\t\t\nStreaming revenues\t$45,183,036\t$39,000,966\t$33,640,458\t$6,182,070\t16%\nDVD revenues(2)\t$—\t$—\t$82,839\t$—\t—%\nTotal revenues\t$45,183,036\t$39,000,966\t$33,723,297\t$6,182,070\t16%\nConstant currency change in revenues(3)\t17%\t\t\t\t\nOperating income\t$13,326,603\t$10,417,614\t$6,954,003\t$2,908,989\t28%\nOperating margin\t29.5%\t26.7%\t20.6%\t2.8%\t\nNet income\t$10,981,201\t$8,711,631\t$5,407,990\t$2,269,570\t26%\n\n(1) During the year ended December 31, 2025, we discontinued the reporting of membership numbers, including average paying memberships and average monthly revenue per paying membership, focusing instead on revenue and operating margin as the primary financial metrics that we believe best represent our business performance.\n\n(2) We discontinued our DVD-by-mail service in the year ended December 31, 2023. The discontinuance of our DVD business had an immaterial impact on our operations and financial results.\n\n(3) See the “Non-GAAP Constant Currency Information” section below for additional details on our use of constant currency revenue.\n\nOperating margin for the year ended December 31, 2025 increased by approximately th",
+          "marks": [
+            "Net income for the year ended December 31, 2025 increased $2,270 million as compared to the prior comparative period, primarily due to a $2,909 million increase in operating income, driven by a $6,182"
+          ],
+          "links": [
+            "https://www.sec.gov/Archives/edgar/data/1065280/000106528026000034/nflx-20251231.htm"
+          ],
+          "xbrl": false,
+          "linkStatus": {
+            "https://www.sec.gov/Archives/edgar/data/1065280/000106528026000034/nflx-20251231.htm": 200
+          }
+        }
+      ],
+      "panelClosedByEscape": true,
+      "badge": "28/42 figures verified",
+      "figures": [
+        [],
+        [
+          "FY2023",
+          "$1.20",
+          "4,494,966",
+          "$5,407,990"
+        ],
+        [
+          "FY2024",
+          "$1.98",
+          "4,392,608",
+          "$8,711,631"
+        ],
+        [
+          "FY2025",
+          "$2.53",
+          "4,343,863",
+          "$10,981,201"
+        ],
+        [
+          "$2.53",
+          "In source",
+          ""
+        ],
+        [
+          "$0.55",
+          "Calculated",
+          "Calculation 2"
+        ],
+        [
+          "27.78%",
+          "Calculated",
+          "Calculation 1"
+        ],
+        [
+          "$1.98",
+          "In source",
+          "Source [2]"
+        ],
+        [
+          "$19.83",
+          "In source",
+          ""
+        ],
+        [
+          "$1.98",
+          "In source",
+          "Source [2]"
+        ],
+        [
+          "$2.53",
+          "In source",
+          ""
+        ],
+        [
+          "$19.83",
+          "In source",
+          ""
+        ],
+        [
+          "$1.20",
+          "In source",
+          "Source [2]"
+        ],
+        [
+          "4,494,966",
+          "Not found",
+          ""
+        ],
+        [
+          "$5,407,990",
+          "Not found",
+          ""
+        ],
+        [
+          "$1.98",
+          "In source",
+          "Source [2]"
+        ],
+        [
+          "4,392,608",
+          "Not found",
+          ""
+        ],
+        [
+          "$8,711,631",
+          "Not found",
+          ""
+        ],
+        [
+          "$2.53",
+          "In source",
+          ""
+        ],
+        [
+          "4,343,863",
+          "Not found",
+          ""
+        ],
+        [
+          "$10,981,201",
+          "Not found",
+          ""
+        ],
+        [
+          "$10,981,201",
+          "Not found",
+          ""
+        ],
+        [
+          "$8,711,631",
+          "Not found",
+          ""
+        ],
+        [
+          "$5,407,990",
+          "Not found",
+          ""
+        ],
+        [
+          "4,343,863",
+          "Not found",
+          ""
+        ],
+        [
+          "4,392,608",
+          "Not found",
+          ""
+        ],
+        [
+          "4,494,966",
+          "Not found",
+          ""
+        ],
+        [
+          "$2.53",
+          "In source",
+          ""
+        ],
+        [
+          "$1.98",
+          "In source",
+          "Source [2]"
+        ],
+        [
+          "$1.20",
+          "In source",
+          "Source [2]"
+        ],
+        [
+          "26.05%",
+          "Calculated",
+          "Calculation 3"
+        ],
+        [
+          "$8,711,631 thousand",
+          "In source",
+          "Source [2]"
+        ],
+        [
+          "$10,981,201 thousand",
+          "In source",
+          "Source [2]"
+        ],
+        [
+          "27.78%",
+          "Calculated",
+          "Calculation 1"
+        ],
+        [
+          "4,392,608 thousand",
+          "Not found",
+          ""
+        ],
+        [
+          "4,343,863 thousand",
+          "In source",
+          "Source [2]"
+        ],
+        [
+          "$2,270 million",
+          "In source",
+          "Source [3]"
+        ],
+        [
+          "$2,909 million",
+          "In source",
+          "Source [3]"
+        ],
+        [
+          "$6,182 million",
+          "In source",
+          "Source [3]"
+        ],
+        [
+          "$2,237 million",
+          "In source",
+          "Source [3]"
+        ],
+        [
+          "$2.53",
+          "In source",
+          ""
+        ],
+        [
+          "$12.03",
+          "In source",
+          ""
+        ],
+        [
+          "$19.83",
+          "In source",
+          ""
+        ],
+        [
+          "449 million",
+          "In source",
+          ""
+        ],
+        [
+          "439 million",
+          "In source",
+          ""
+        ],
+        [
+          "87%",
+          "Not found",
+          ""
+        ]
+      ],
+      "computations": [
+        "percent_change = 27.78%\n\nNetflix FY2024 diluted EPS, split-adjusted ($, FY2025 10-K) · Netflix FY2025 diluted EPS, split-adjusted ($, FY2025 10-K)",
+        "difference = 0.55\n\nNetflix FY2025 diluted EPS ($) · Netflix FY2024 diluted EPS ($)",
+        "percent_change = 26.05%\n\nNetflix FY2024 net income ($ thousands) · Netflix FY2025 net income ($ thousands)"
+      ],
+      "verifShot": "docs/qa/phase-e/shots/e2e-q1-verification.png",
+      "q": "What was Netflix's diluted EPS in fiscal 2025, and how did it change from fiscal 2024?",
+      "ms": 30556,
+      "sessionId": "0e4f7821-a7ab-48ac-860d-8916aafd8f56",
+      "turn": {
+        "turn_id": 156,
+        "turn_number": 1,
+        "raw_question": "What was Netflix's diluted EPS in fiscal 2025, and how did it change from fiscal 2024?",
+        "resolved_question": "What was Netflix's diluted EPS in fiscal 2025, and how did it change from fiscal 2024?",
+        "route": "calculate",
+        "companies": [
+          "NFLX"
+        ],
+        "final_answer": "**Answer:** Netflix's fiscal 2025 diluted EPS was **$2.53**, up **$0.55 (27.78%)** from **$1.98** in fiscal 2024. Both figures are split-adjusted. All figures are for years ended December 31, so no fiscal-calendar adjustment is needed.\n\n**Why the basis matters:** On November 14, 2025, the Company completed the Stock Split to all shareholders of record as of November 10, 2025.[1] Outstanding share and per-share amounts disclosed for all periods provided have been retroactively adjusted to reflect the effects of the Stock Split.[1] The XBRL table lists FY2024 diluted EPS as $19.83, which is the pre-split figure. The FY2025 10-K's EPS note shows the adjusted FY2024 figure of $1.98. Comparing $2.53 with $19.83 would wrongly suggest a large decline.\n\n**Split-adjusted figures from the FY2025 10-K EPS note (in thousands, except per-share):**\n\n| Fiscal year (ended Dec 31) | Diluted EPS | Diluted weighted-average shares | Net income |\n|---|---|---|---|\n| FY2023 | $1.20 | 4,494,966 | $5,407,990 |\n| FY2024 | $1.98 | 4,392,608 | $8,711,631 |\n| FY2025 | $2.53 | 4,343,863 | $10,981,201 |\n\nSource for these rows: Diluted earnings per share: Net income $10,981,201 | $8,711,631 | $5,407,990; Weighted-average number of shares 4,343,863 | 4,392,608 | 4,494,966; Diluted earnings per share $2.53 | $1.98 | $1.20[2].\n\n**Correction to my earlier answer:** I said net income rose faster than EPS. That was wrong. Net income grew 26.05% ($8,711,631 thousand to $10,981,201 thousand), while diluted EPS grew 27.78%. EPS grew faster because the diluted share count fell from 4,392,608 thousand to 4,343,863 thousand, a buyback-type reduction the documents do not explain in detail.\n\n**Drivers of the earnings increase:** Net income for the year ended December 31, 2025 increased $2,270 million as compared to the prior comparative period, primarily due to a $2,909 million increase in operating income, driven by a $6,182 million increase in revenues and partially offset by a $2,237 million increase in cost of revenues primarily due to the increase in content amortization and other cost of revenues.[3]\n\n**Note on the XBRL table:** Its FY2025 diluted EPS ($2.53) is split-adjusted, but its FY2023 and FY2024 EPS ($12.03 and $19.83) and share counts (449 million and 439 million) are pre-split. Use the 10-K EPS note for like-for-like comparisons.\n\n**Removed from the prior answer:** The 87% decline figure, which I had not computed, has been dropped.",
+        "error_message": "Could not trace 14 figure(s) to the filings: 4,494,966, $5,407,990, 4,392,608, $8,711,631, 4,343,863, $10,981,201, $10,981,201, $8,711,631, $5,407,990, 4,343,863, 4,392,608, 4,494,966, 4,392,608 thousand, 87%.",
+        "details": {
+          "answer_source": "generated",
+          "citations": [
+            {
+              "n": 1,
+              "chunk_id": "0001065280-26-000034-0236",
+              "company": "Netflix Inc.",
+              "ticker": "NFLX",
+              "fiscal_year": 2025,
+              "section_name": "Item 8. Financial Statements and Supplementary Data",
+              "table_name": "",
+              "chunk_type": "prose",
+              "source_url": "https://www.sec.gov/Archives/edgar/data/1065280/000106528026000034/nflx-20251231.htm",
+              "period_end": "2025-12-31",
+              "quotes": [
+                "Financial Statements and Supplementary Data · 3.Earnings per Share\nOn November 14, 2025, the Company completed the Stock Split to all shareholders of record as of November 10, 2025.",
+                "Outstanding share and per-share amounts disclosed for all periods provided have been retroactively adjusted to reflect the effects of the Stock Split."
+              ]
+            },
+            {
+              "n": 2,
+              "chunk_id": "0001065280-26-000034-0237",
+              "company": "Netflix Inc.",
+              "ticker": "NFLX",
+              "fiscal_year": 2025,
+              "section_name": "Item 8. Financial Statements and Supplementary Data",
+              "table_name": "3.Earnings per Share",
+              "chunk_type": "table",
+              "source_url": "https://www.sec.gov/Archives/edgar/data/1065280/000106528026000034/nflx-20251231.htm",
+              "period_end": "2025-12-31",
+              "quotes": [
+                "Financial Statements and Supplementary Data · 3.Earnings per Share · in thousands\n|  |  |  | Year Ended December 31, |\n|---|---|---|---|\n|  | 2025 | 2024 | 2023 |\n| (in thousands, except per share data) |  |  |  |\n| Basic earnings per share: |  |  |  |\n| Net income | $10,981,201 | $8,711,631 | $5,407,990 |\n| Shares used in computation: |  |  |  |\n| Weighted-average shares of common stock outstanding | 4,249,512 | 4,295,191 | 4,415,712 |\n| Basic earnings per share | $2.58 | $2.03 | $1.22 |\n| Diluted earnings per share: |  |  |  |\n| Net income | $10,981,201 | $8,711,631 | $5,407,990 |\n| Shares used in computation: |  |  |  |\n| Weighted-average shares of common stock outstanding | 4,249,512 | 4,295,191 | 4,415,712 |\n| Effect of dilutive stock-based awards | 94,351 | 97,417 | 79,254 |\n| Weighted-average number of shares | 4,343,863 | 4,392,608 | 4,494,966 |\n| Diluted earnings per share | $2.53 | $1.98 | $1.20 |"
+              ]
+            },
+            {
+              "n": 3,
+              "chunk_id": "0001065280-26-000034-0102",
+              "company": "Netflix Inc.",
+              "ticker": "NFLX",
+              "fiscal_year": 2025,
+              "section_name": "Item 7. Management's Discussion and Analysis",
+              "table_name": "",
+              "chunk_type": "prose",
+              "source_url": "https://www.sec.gov/Archives/edgar/data/1065280/000106528026000034/nflx-20251231.htm",
+              "period_end": "2025-12-31",
+              "quotes": [
+                "Net income for the year ended December 31, 2025 increased $2,270 million as compared to the prior comparative period, primarily due to a $2,909 million increase in operating income, driven by a $6,182 million increase in revenues and partially offset by a $2,237 million increase in cost of revenues primarily due to the increase in content amortization and other cost of revenues."
+              ]
+            }
+          ],
+          "computations": [
+            {
+              "operation": "percent_change",
+              "inputs": [
+                {
+                  "label": "Netflix FY2024 diluted EPS, split-adjusted ($, FY2025 10-K)",
+                  "value": 1.98,
+                  "source": "0001065280-26-000034-0237"
+                },
+                {
+                  "label": "Netflix FY2025 diluted EPS, split-adjusted ($, FY2025 10-K)",
+                  "value": 2.53,
+                  "source": "xbrl-NFLX-2023-2025"
+                }
+              ],
+              "result": 27.78,
+              "result_label": null,
+              "display": "percent_change = 27.78%",
+              "inputs_verified": true
+            },
+            {
+              "operation": "difference",
+              "inputs": [
+                {
+                  "label": "Netflix FY2025 diluted EPS ($)",
+                  "value": 2.53,
+                  "source": "xbrl-NFLX-2023-2025"
+                },
+                {
+                  "label": "Netflix FY2024 diluted EPS ($)",
+                  "value": 1.98,
+                  "source": "0001065280-26-000034-0237"
+                }
+              ],
+              "result": 0.55,
+              "result_label": null,
+              "display": "difference = 0.55",
+              "inputs_verified": true
+            },
+            {
+              "operation": "percent_change",
+              "inputs": [
+                {
+                  "label": "Netflix FY2024 net income ($ thousands)",
+                  "value": 8711631,
+                  "source": "0001065280-26-000034-0237"
+                },
+                {
+                  "label": "Netflix FY2025 net income ($ thousands)",
+                  "value": 10981201,
+                  "source": "0001065280-26-000034-0237"
+                }
+              ],
+              "result": 26.05,
+              "result_label": null,
+              "display": "percent_change = 26.05%",
+              "inputs_verified": true
+            }
+          ],
+          "verification": {
+            "status": "partial",
+            "total": 42,
+            "verified": 24,
+            "computed": 4,
+            "unverified": 14,
+            "figures": [
+              {
+                "text": "$2.53",
+                "kind": "amount",
+                "value": 2.53,
+                "status": "verified",
+                "source": "xbrl-NFLX-2023-2025"
+              },
+              {
+                "text": "$0.55",
+                "kind": "amount",
+                "value": 0.55,
+                "status": "computed",
+                "source": "compute:1"
+              },
+              {
+                "text": "27.78%",
+                "kind": "percent",
+                "value": 27.78,
+                "status": "computed",
+                "source": "compute:0"
+              },
+              {
+                "text": "$1.98",
+                "kind": "amount",
+                "value": 1.98,
+                "status": "verified",
+                "source": "0001065280-26-000034-0237"
+              },
+              {
+                "text": "$19.83",
+                "kind": "amount",
+                "value": 19.83,
+                "status": "verified",
+                "source": "xbrl-NFLX-2023-2025"
+              },
+              {
+                "text": "$1.98",
+                "kind": "amount",
+                "value": 1.98,
+                "status": "verified",
+                "source": "0001065280-26-000034-0237"
+              },
+              {
+                "text": "$2.53",
+                "kind": "amount",
+                "value": 2.53,
+                "status": "verified",
+                "source": "xbrl-NFLX-2023-2025"
+              },
+              {
+                "text": "$19.83",
+                "kind": "amount",
+                "value": 19.83,
+                "status": "verified",
+                "source": "xbrl-NFLX-2023-2025"
+              },
+              {
+                "text": "$1.20",
+                "kind": "amount",
+                "value": 1.2,
+                "status": "verified",
+                "source": "0001065280-26-000034-0237"
+              },
+              {
+                "text": "4,494,966",
+                "kind": "amount",
+                "value": 4494966,
+                "status": "unverified",
+                "source": null
+              },
+              {
+                "text": "$5,407,990",
+                "kind": "amount",
+                "value": 5407990,
+                "status": "unverified",
+                "source": null
+              },
+              {
+                "text": "$1.98",
+                "kind": "amount",
+                "value": 1.98,
+                "status": "verified",
+                "source": "0001065280-26-000034-0237"
+              },
+              {
+                "text": "4,392,608",
+                "kind": "amount",
+                "value": 4392608,
+                "status": "unverified",
+                "source": null
+              },
+              {
+                "text": "$8,711,631",
+                "kind": "amount",
+                "value": 8711631,
+                "status": "unverified",
+                "source": null
+              },
+              {
+                "text": "$2.53",
+                "kind": "amount",
+                "value": 2.53,
+                "status": "verified",
+                "source": "xbrl-NFLX-2023-2025"
+              },
+              {
+                "text": "4,343,863",
+                "kind": "amount",
+                "value": 4343863,
+                "status": "unverified",
+                "source": null
+              },
+              {
+                "text": "$10,981,201",
+                "kind": "amount",
+                "value": 10981201,
+                "status": "unverified",
+                "source": null
+              },
+              {
+                "text": "$10,981,201",
+                "kind": "amount",
+                "value": 10981201,
+                "status": "unverified",
+                "source": null
+              },
+              {
+                "text": "$8,711,631",
+                "kind": "amount",
+                "value": 8711631,
+                "status": "unverified",
+                "source": null
+              },
+              {
+                "text": "$5,407,990",
+                "kind": "amount",
+                "value": 5407990,
+                "status": "unverified",
+                "source": null
+              },
+              {
+                "text": "4,343,863",
+                "kind": "amount",
+                "value": 4343863,
+                "status": "unverified",
+                "source": null
+              },
+              {
+                "text": "4,392,608",
+                "kind": "amount",
+                "value": 4392608,
+                "status": "unverified",
+                "source": null
+              },
+              {
+                "text": "4,494,966",
+                "kind": "amount",
+                "value": 4494966,
+                "status": "unverified",
+                "source": null
+              },
+              {
+                "text": "$2.53",
+                "kind": "amount",
+                "value": 2.53,
+                "status": "verified",
+                "source": "xbrl-NFLX-2023-2025"
+              },
+              {
+                "text": "$1.98",
+                "kind": "amount",
+                "value": 1.98,
+                "status": "verified",
+                "source": "0001065280-26-000034-0237"
+              },
+              {
+                "text": "$1.20",
+                "kind": "amount",
+                "value": 1.2,
+                "status": "verified",
+                "source": "0001065280-26-000034-0237"
+              },
+              {
+                "text": "26.05%",
+                "kind": "percent",
+                "value": 26.05,
+                "status": "computed",
+                "source": "compute:2"
+              },
+              {
+                "text": "$8,711,631 thousand",
+                "kind": "amount",
+                "value": 8711631000,
+                "status": "verified",
+                "source": "0001065280-26-000034-0237"
+              },
+              {
+                "text": "$10,981,201 thousand",
+                "kind": "amount",
+                "value": 10981201000,
+                "status": "verified",
+                "source": "0001065280-26-000034-0237"
+              },
+              {
+                "text": "27.78%",
+                "kind": "percent",
+                "value": 27.78,
+                "status": "computed",
+                "source": "compute:0"
+              },
+              {
+                "text": "4,392,608 thousand",
+                "kind": "amount",
+                "value": 4392608000,
+                "status": "unverified",
+                "source": null
+              },
+              {
+                "text": "4,343,863 thousand",
+                "kind": "amount",
+                "value": 4343863000,
+                "status": "verified",
+                "source": "0001065280-26-000034-0237"
+              },
+              {
+                "text": "$2,270 million",
+                "kind": "amount",
+                "value": 2270000000,
+                "status": "verified",
+                "source": "0001065280-26-000034-0102"
+              },
+              {
+                "text": "$2,909 million",
+                "kind": "amount",
+                "value": 2909000000,
+                "status": "verified",
+                "source": "0001065280-26-000034-0102"
+              },
+              {
+                "text": "$6,182 million",
+                "kind": "amount",
+                "value": 6182000000,
+                "status": "verified",
+                "source": "0001065280-26-000034-0102"
+              },
+              {
+                "text": "$2,237 million",
+                "kind": "amount",
+                "value": 2237000000,
+                "status": "verified",
+                "source": "0001065280-26-000034-0102"
+              },
+              {
+                "text": "$2.53",
+                "kind": "amount",
+                "value": 2.53,
+                "status": "verified",
+                "source": "xbrl-NFLX-2023-2025"
+              },
+              {
+                "text": "$12.03",
+                "kind": "amount",
+                "value": 12.03,
+                "status": "verified",
+                "source": "xbrl-NFLX-2023-2025"
+              },
+              {
+                "text": "$19.83",
+                "kind": "amount",
+                "value": 19.83,
+                "status": "verified",
+                "source": "xbrl-NFLX-2023-2025"
+              },
+              {
+                "text": "449 million",
+                "kind": "amount",
+                "value": 449000000,
+                "status": "verified",
+                "source": "xbrl-NFLX-2023-2025"
+              },
+              {
+                "text": "439 million",
+                "kind": "amount",
+                "value": 439000000,
+                "status": "verified",
+                "source": "xbrl-NFLX-2023-2025"
+              },
+              {
+                "text": "87%",
+                "kind": "percent",
+                "value": 87,
+                "status": "unverified",
+                "source": null
+              }
+            ]
+          },
+          "confidence": "high",
+          "chunk_sources": [
+            {
+              "chunk_id": "0001065280-26-000034-0236",
+              "company": "Netflix Inc.",
+              "ticker": "NFLX",
+              "fiscal_year": 2025,
+              "section_name": "Item 8. Financial Statements and Supplementary Data",
+              "item_number": "8",
+              "chunk_type": "prose",
+              "table_name": "",
+              "rerank_score": 1.2406978607177734,
+              "source_url": "https://www.sec.gov/Archives/edgar/data/1065280/000106528026000034/nflx-20251231.htm",
+              "period_end": "2025-12-31",
+              "document_id": 22
+            },
+            {
+              "chunk_id": "0001065280-26-000034-0102",
+              "company": "Netflix Inc.",
+              "ticker": "NFLX",
+              "fiscal_year": 2025,
+              "section_name": "Item 7. Management's Discussion and Analysis",
+              "item_number": "7",
+              "chunk_type": "prose",
+              "table_name": "",
+              "rerank_score": 0.2756241261959076,
+              "source_url": "https://www.sec.gov/Archives/edgar/data/1065280/000106528026000034/nflx-20251231.htm",
+              "period_end": "2025-12-31",
+              "document_id": 22
+            },
+            {
+              "chunk_id": "0001065280-26-000034-0237",
+              "company": "Netflix Inc.",
+              "ticker": "NFLX",
+              "fiscal_year": 2025,
+              "section_name": "Item 8. Financial Statements and Supplementary Data",
+              "item_number": "8",
+              "chunk_type": "table",
+              "table_name": "3.Earnings per Share",
+              "rerank_score": -1.3340696096420288,
+              "source_url": "https://www.sec.gov/Archives/edgar/data/1065280/000106528026000034/nflx-20251231.htm",
+              "period_end": "2025-12-31",
+              "document_id": 22
+            },
+            {
+              "chunk_id": "xbrl-NFLX-2023-2025",
+              "company": "Netflix Inc.",
+              "ticker": "NFLX",
+              "fiscal_year": 2025,
+              "section_name": "SEC XBRL financial data",
+              "item_number": "",
+              "chunk_type": "xbrl",
+              "table_name": "Financial data (XBRL)",
+              "rerank_score": null,
+              "source_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=NFLX&type=10-K",
+              "period_end": "2025-12-31",
+              "document_id": null
+            },
+            {
+              "chunk_id": "0001065280-25-000044-0236",
+              "company": "Netflix Inc.",
+              "ticker": "NFLX",
+              "fiscal_year": 2024,
+              "section_name": "Item 8. Financial Statements and Supplementary Data",
+              "item_number": "8",
+              "chunk_type": "table",
+              "table_name": "3.Earnings per Share",
+              "rerank_score": -1.8200805187225342,
+              "source_url": "https://www.sec.gov/Archives/edgar/data/1065280/000106528025000044/nflx-20241231.htm",
+              "period_end": "2024-12-31",
+              "document_id": 23
+            },
+            {
+              "chunk_id": "0001065280-25-000044-0235",
+              "company": "Netflix Inc.",
+              "ticker": "NFLX",
+              "fiscal_year": 2024,
+              "section_name": "Item 8. Financial Statements and Supplementary Data",
+              "item_number": "8",
+              "chunk_type": "prose",
+              "table_name": "",
+              "rerank_score": -3.633211135864258,
+              "source_url": "https://www.sec.gov/Archives/edgar/data/1065280/000106528025000044/nflx-20241231.htm",
+              "period_end": "2024-12-31",
+              "document_id": 23
+            },
+            {
+              "chunk_id": "0001065280-26-000034-0196",
+              "company": "Netflix Inc.",
+              "ticker": "NFLX",
+              "fiscal_year": 2025,
+              "section_name": "Item 8. Financial Statements and Supplementary Data",
+              "item_number": "8",
+              "chunk_type": "table",
+              "table_name": "CONSOLIDATED STATEMENTS OF COMPREHENSIVE INCOME",
+              "rerank_score": -2.671285629272461,
+              "source_url": "https://www.sec.gov/Archives/edgar/data/1065280/000106528026000034/nflx-20251231.htm",
+              "period_end": "2025-12-31",
+              "document_id": 22
+            },
+            {
+              "chunk_id": "0001065280-25-000044-0307",
+              "company": "Netflix Inc.",
+              "ticker": "NFLX",
+              "fiscal_year": 2024,
+              "section_name": "Item 8. Financial Statements and Supplementary Data",
+              "item_number": "8",
+              "chunk_type": "table",
+              "table_name": "Accumulated Other Comprehensive Income (Loss)",
+              "rerank_score": -4.386439323425293,
+              "source_url": "https://www.sec.gov/Archives/edgar/data/1065280/000106528025000044/nflx-20241231.htm",
+              "period_end": "2024-12-31",
+              "document_id": 23
+            },
+            {
+              "chunk_id": "0001065280-26-000034-0318",
+              "company": "Netflix Inc.",
+              "ticker": "NFLX",
+              "fiscal_year": 2025,
+              "section_name": "Item 8. Financial Statements and Supplementary Data",
+              "item_number": "8",
+              "chunk_type": "table",
+              "table_name": "Accumulated Other Comprehensive Income (Loss)",
+              "rerank_score": -5.2456889152526855,
+              "source_url": "https://www.sec.gov/Archives/edgar/data/1065280/000106528026000034/nflx-20251231.htm",
+              "period_end": "2025-12-31",
+              "document_id": 22
+            },
+            {
+              "chunk_id": "0001065280-26-000034-0187",
+              "company": "Netflix Inc.",
+              "ticker": "NFLX",
+              "fiscal_year": 2025,
+              "section_name": "Item 8. Financial Statements and Supplementary Data",
+              "item_number": "8",
+              "chunk_type": "prose",
+              "table_name": "",
+              "rerank_score": -0.14247524738311768,
+              "source_url": "https://www.sec.gov/Archives/edgar/data/1065280/000106528026000034/nflx-20251231.htm",
+              "period_end": "2025-12-31",
+              "document_id": 22
+            },
+            {
+              "chunk_id": "0001065280-25-000044-0321",
+              "company": "Netflix Inc.",
+              "ticker": "NFLX",
+              "fiscal_year": 2024,
+              "section_name": "Item 8. Financial Statements and Supplementary Data",
+              "item_number": "8",
+              "chunk_type": "prose",
+              "table_name": "",
+              "rerank_score": -1.2223362922668457,
+              "source_url": "https://www.sec.gov/Archives/edgar/data/1065280/000106528025000044/nflx-20241231.htm",
+              "period_end": "2024-12-31",
+              "document_id": 23
+            }
+          ],
+          "cache_hit": false,
+          "replayed": false,
+          "chart": {
+            "title": "Diluted EPS",
+            "metric": "eps_diluted",
+            "unit": "USD/shares",
+            "series": [
+              {
+                "name": "NFLX",
+                "points": [
+                  {
+                    "x": "FY2023",
+                    "y": 12.03
+                  },
+                  {
+                    "x": "FY2024",
+                    "y": 19.83
+                  },
+                  {
+                    "x": "FY2025",
+                    "y": 2.53
+                  }
+                ]
+              }
+            ]
+          },
+          "suggested_tickers": [],
+          "usage": {
+            "llm_calls": 5,
+            "input_tokens": 44112,
+            "output_tokens": 4526,
+            "cost_usd": 0.006674,
+            "llm_latency_ms": 27732,
+            "latency_ms": 29559,
+            "by_node": [
+              {
+                "node": "plan",
+                "effort": "low",
+                "latency_ms": 1342,
+                "input_tokens": 2026,
+                "output_tokens": 104
+              },
+              {
+                "node": "answer",
+                "effort": "medium",
+                "latency_ms": 5473,
+                "input_tokens": 9512,
+                "output_tokens": 921
+              },
+              {
+                "node": "answer",
+                "effort": "medium",
+                "latency_ms": 4165,
+                "input_tokens": 10504,
+                "output_tokens": 708
+              },
+              {
+                "node": "answer",
+                "effort": "medium",
+                "latency_ms": 9685,
+                "input_tokens": 10277,
+                "output_tokens": 1411
+              },
+              {
+                "node": "answer",
+                "effort": "medium",
+                "latency_ms": 7067,
+                "input_tokens": 11793,
+                "output_tokens": 1382
+              }
+            ]
+          }
+        },
+        "created_at": "2026-12-05T01:37:24.648580+05:30"
+      }
+    },
+    {
+      "name": "e2e-q2",
+      "answerText": "What was Amazon's operating income in 2025?\n\nAmazon's operating income for fiscal 2025 (year ended December 31, 2025) was $79,975 million1, or about $80.0 billion. The MD&A rounds this to $80.0 billion for 20252, compared with $68.6 billion for 2024.\n\nThe 2025 figure includes two one-time charges: charges of $2.5 billion we recorded in Q3 2025 related to the settlement of a lawsuit with the FTC and $2.7 billion, of which $1.8 billion was recorded in Q3 2025, of estimated severance costs primarily related to planned role eliminations.2\n\nSOURCES\n\n1\nAMZN · SEC XBRL financial data\n2\nAMZN FY2025 · Item 7. Management's Discussion and Analysis\n7/7 figures verified\n6.0 s · $0.0013\nHow has AMZN's revenue changed over the last three years?\nWhat was AMZN's operating margin, and why did it change?\nCompare AMZN and MSFT on net income and free cash flow.",
+      "shot": "docs/qa/phase-e/shots/e2e-q2-answer.png",
+      "chips": [
+        {
+          "label": "Source 1: AMZN · SEC XBRL financial data",
+          "sentence": "Amazon's operating income for fiscal 2025 (year ended December 31, 2025) was $79,975 million1, or about $80.0 billion. The MD&A rounds this to $80.0 billion for 20252, compared with $68.6 billion for 2024.",
+          "loadMs": 2,
+          "text": "Evidence\nSource 1 of 2\nSEC XBRL financial data\n\nThis source is the structured financial data the company filed with the SEC alongside its 10-K (XBRL “Company Facts”): exact reported values for each fiscal year, not text.\n\nVALUES CITED\n\nAmazon.com Inc. (AMZN) · SEC XBRL financial data · as reported in 10-K filings | Metric | FY2024 (ended 2024-12-31) | FY2025 (ended 2025-12-31) | |---|---|---| | Revenue | $637,959 million | $716,924 million | | Cost of revenue | $326,288 million | $356,414 million | | Selling, general and administrative | $11,359 million | $11,172 million | | Operating income | $68,593 million | $79,975 million | | Net income | $59,248 million | $77,670 million | | Diluted EPS | $5.53 | $7.17 | | Operating cash flow | $115,877 million | $139,514 million | | Capital expenditures | $82,999 million | $131,819 million | | Total assets | $624,894 million | $818,042 million | | Stockholders' equity | $285,970 million | $411,065 million | | Cash and cash equivalents | $78,779 million | $86,810 million | | Long-term debt | $52,623 million | $65,648 million | | Diluted weighted-average shares | 10,721 million shares | 10,827 million shares | | Free cash flow (operating cash flow − capex) | $32,878 million | $7,695 million |\n\nOpen the filing on SEC.gov",
+          "marks": [],
+          "links": [
+            "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=AMZN&type=10-K"
+          ],
+          "xbrl": true,
+          "linkStatus": {
+            "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=AMZN&type=10-K": 200
+          },
+          "shot": "docs/qa/phase-e/shots/e2e-q2-chip1.png"
+        },
+        {
+          "label": "Source 2: AMZN FY2025 · Item 7. Management's Discussion and Analysis",
+          "sentence": "Amazon's operating income for fiscal 2025 (year ended December 31, 2025) was $79,975 million1, or about $80.0 billion. The MD&A rounds this to $80.0 billion for 20252, compared with $68.6 billion for 2024.",
+          "loadMs": 28,
+          "text": "Evidence\nSource 2 of 2\n\nAmazon.com Inc.\n\nForm 10-K · FY2025 · period ended Dec 31, 2025\n\nItem 7. Management's Discussion and Analysis\n\nOpen the filing on SEC.gov\n(0001018724-26-000004)\n\nOperating income by segment is as follows (in millions):\n\n\t\tYear Ended December 31,\n\t2024\t2025\nOperating Income\t\t\nNorth America\t$24,967\t$29,619\nInternational\t3,792\t4,750\nAWS\t39,834\t45,606\nConsolidated\t$68,593\t$79,975\n\nOperating income was $68.6 billion and $80.0 billion for 2024 and 2025. Operating income for 2025 includes charges of $2.5 billion we recorded in Q3 2025 related to the settlement of a lawsuit with the FTC and $2.7 billion, of which $1.8 billion was recorded in Q3 2025, of estimated severance costs primarily related to planned role eliminations. We believe that operating income is a more meaningful measure than gross profit and gross margin due to the diversity of our product categories and services. For more information on the operating expenses that impact segment operating income, see “Operating Expenses” and the descriptions of operating expense line item changes on pages 25 to 27, and “Note 10 — Segment Information” on page 67.\n\nThe increase in North America operating income in 2025, compared to the prior year, is primarily due to increased unit sales and increased advertising sales, partially offset by increased fulfillment, technology and infrastructure, shipping, and other operating costs. Changes in foreign exchange rates negatively impacted operating income by $204 mill",
+          "marks": [
+            "Operating income for 2025 includes charges of $2.5 billion we recorded in Q3 2025 related to the settlement of a lawsuit with the FTC and $2.7 billion, of which $1.8 billion was recorded in Q3 2025, o"
+          ],
+          "links": [
+            "https://www.sec.gov/Archives/edgar/data/1018724/000101872426000004/amzn-20251231.htm"
+          ],
+          "xbrl": false,
+          "linkStatus": {
+            "https://www.sec.gov/Archives/edgar/data/1018724/000101872426000004/amzn-20251231.htm": 200
+          },
+          "shot": "docs/qa/phase-e/shots/e2e-q2-chip2.png"
+        },
+        {
+          "label": "Source 2: AMZN FY2025 · Item 7. Management's Discussion and Analysis",
+          "sentence": "The 2025 figure includes two one-time charges: charges of $2.5 billion we recorded in Q3 2025 related to the settlement of a lawsuit with the FTC and $2.7 billion, of which $1.8 billion was recorded in Q3 2025, of estimated severance costs primarily related to planned role eliminations.2",
+          "loadMs": 1,
+          "text": "Evidence\nSource 2 of 2\n\nAmazon.com Inc.\n\nForm 10-K · FY2025 · period ended Dec 31, 2025\n\nItem 7. Management's Discussion and Analysis\n\nOpen the filing on SEC.gov\n(0001018724-26-000004)\n\nOperating income by segment is as follows (in millions):\n\n\t\tYear Ended December 31,\n\t2024\t2025\nOperating Income\t\t\nNorth America\t$24,967\t$29,619\nInternational\t3,792\t4,750\nAWS\t39,834\t45,606\nConsolidated\t$68,593\t$79,975\n\nOperating income was $68.6 billion and $80.0 billion for 2024 and 2025. Operating income for 2025 includes charges of $2.5 billion we recorded in Q3 2025 related to the settlement of a lawsuit with the FTC and $2.7 billion, of which $1.8 billion was recorded in Q3 2025, of estimated severance costs primarily related to planned role eliminations. We believe that operating income is a more meaningful measure than gross profit and gross margin due to the diversity of our product categories and services. For more information on the operating expenses that impact segment operating income, see “Operating Expenses” and the descriptions of operating expense line item changes on pages 25 to 27, and “Note 10 — Segment Information” on page 67.\n\nThe increase in North America operating income in 2025, compared to the prior year, is primarily due to increased unit sales and increased advertising sales, partially offset by increased fulfillment, technology and infrastructure, shipping, and other operating costs. Changes in foreign exchange rates negatively impacted operating income by $204 mill",
+          "marks": [
+            "Operating income for 2025 includes charges of $2.5 billion we recorded in Q3 2025 related to the settlement of a lawsuit with the FTC and $2.7 billion, of which $1.8 billion was recorded in Q3 2025, o"
+          ],
+          "links": [
+            "https://www.sec.gov/Archives/edgar/data/1018724/000101872426000004/amzn-20251231.htm"
+          ],
+          "xbrl": false,
+          "linkStatus": {
+            "https://www.sec.gov/Archives/edgar/data/1018724/000101872426000004/amzn-20251231.htm": 200
+          },
+          "shot": "docs/qa/phase-e/shots/e2e-q2-chip3.png"
+        }
+      ],
+      "panelClosedByEscape": true,
+      "badge": "7/7 figures verified",
+      "figures": [
+        [
+          "$79,975 million",
+          "In source",
+          "Source [1]"
+        ],
+        [
+          "$80.0 billion",
+          "In source",
+          "Source [1]"
+        ],
+        [
+          "$80.0 billion",
+          "In source",
+          "Source [1]"
+        ],
+        [
+          "$68.6 billion",
+          "In source",
+          "Source [1]"
+        ],
+        [
+          "$2.5 billion",
+          "In source",
+          "Source [2]"
+        ],
+        [
+          "$2.7 billion",
+          "In source",
+          "Source [2]"
+        ],
+        [
+          "$1.8 billion",
+          "In source",
+          "Source [2]"
+        ]
+      ],
+      "computations": [],
+      "verifShot": "docs/qa/phase-e/shots/e2e-q2-verification.png",
+      "q": "What was Amazon's operating income in 2025?",
+      "ms": 6942,
+      "sessionId": "cb2381a4-1c2d-42a2-9795-083a7a22384d",
+      "turn": {
+        "turn_id": 157,
+        "turn_number": 1,
+        "raw_question": "What was Amazon's operating income in 2025?",
+        "resolved_question": "What was Amazon's operating income in 2025?",
+        "route": "retrieve",
+        "companies": [
+          "AMZN"
+        ],
+        "final_answer": "Amazon's operating income for fiscal 2025 (year ended December 31, 2025) was $79,975 million[1], or about $80.0 billion. The MD&A rounds this to $80.0 billion for 2025[2], compared with $68.6 billion for 2024.\n\nThe 2025 figure includes two one-time charges: charges of $2.5 billion we recorded in Q3 2025 related to the settlement of a lawsuit with the FTC and $2.7 billion, of which $1.8 billion was recorded in Q3 2025, of estimated severance costs primarily related to planned role eliminations.[2]",
+        "error_message": null,
+        "details": {
+          "answer_source": "generated",
+          "citations": [
+            {
+              "n": 1,
+              "chunk_id": "xbrl-AMZN-2024-2025",
+              "company": "Amazon.com Inc.",
+              "ticker": "AMZN",
+              "fiscal_year": 2025,
+              "section_name": "SEC XBRL financial data",
+              "table_name": "Financial data (XBRL)",
+              "chunk_type": "xbrl",
+              "source_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=AMZN&type=10-K",
+              "period_end": "2025-12-31",
+              "quotes": [
+                "Amazon.com Inc. (AMZN) · SEC XBRL financial data · as reported in 10-K filings\n| Metric | FY2024 (ended 2024-12-31) | FY2025 (ended 2025-12-31) |\n|---|---|---|\n| Revenue | $637,959 million | $716,924 million |\n| Cost of revenue | $326,288 million | $356,414 million |\n| Selling, general and administrative | $11,359 million | $11,172 million |\n| Operating income | $68,593 million | $79,975 million |\n| Net income | $59,248 million | $77,670 million |\n| Diluted EPS | $5.53 | $7.17 |\n| Operating cash flow | $115,877 million | $139,514 million |\n| Capital expenditures | $82,999 million | $131,819 million |\n| Total assets | $624,894 million | $818,042 million |\n| Stockholders' equity | $285,970 million | $411,065 million |\n| Cash and cash equivalents | $78,779 million | $86,810 million |\n| Long-term debt | $52,623 million | $65,648 million |\n| Diluted weighted-average shares | 10,721 million shares | 10,827 million shares |\n| Free cash flow (operating cash flow − capex) | $32,878 million | $7,695 million |"
+              ]
+            },
+            {
+              "n": 2,
+              "chunk_id": "0001018724-26-000004-0129",
+              "company": "Amazon.com Inc.",
+              "ticker": "AMZN",
+              "fiscal_year": 2025,
+              "section_name": "Item 7. Management's Discussion and Analysis",
+              "table_name": "",
+              "chunk_type": "prose",
+              "source_url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872426000004/amzn-20251231.htm",
+              "period_end": "2025-12-31",
+              "quotes": [
+                "Management's Discussion and Analysis · Operating Income\nOperating income was $68.6 billion and $80.0 billion for 2024 and 2025.",
+                "Operating income for 2025 includes charges of $2.5 billion we recorded in Q3 2025 related to the settlement of a lawsuit with the FTC and $2.7 billion, of which $1.8 billion was recorded in Q3 2025, of estimated severance costs primarily related to planned role eliminations."
+              ]
+            }
+          ],
+          "computations": [],
+          "verification": {
+            "status": "verified",
+            "total": 7,
+            "verified": 7,
+            "computed": 0,
+            "unverified": 0,
+            "figures": [
+              {
+                "text": "$79,975 million",
+                "kind": "amount",
+                "value": 79975000000,
+                "status": "verified",
+                "source": "xbrl-AMZN-2024-2025"
+              },
+              {
+                "text": "$80.0 billion",
+                "kind": "amount",
+                "value": 80000000000,
+                "status": "verified",
+                "source": "xbrl-AMZN-2024-2025"
+              },
+              {
+                "text": "$80.0 billion",
+                "kind": "amount",
+                "value": 80000000000,
+                "status": "verified",
+                "source": "xbrl-AMZN-2024-2025"
+              },
+              {
+                "text": "$68.6 billion",
+                "kind": "amount",
+                "value": 68599999999.99999,
+                "status": "verified",
+                "source": "xbrl-AMZN-2024-2025"
+              },
+              {
+                "text": "$2.5 billion",
+                "kind": "amount",
+                "value": 2500000000,
+                "status": "verified",
+                "source": "0001018724-26-000004-0129"
+              },
+              {
+                "text": "$2.7 billion",
+                "kind": "amount",
+                "value": 2700000000,
+                "status": "verified",
+                "source": "0001018724-26-000004-0129"
+              },
+              {
+                "text": "$1.8 billion",
+                "kind": "amount",
+                "value": 1800000000,
+                "status": "verified",
+                "source": "0001018724-26-000004-0129"
+              }
+            ]
+          },
+          "confidence": "high",
+          "chunk_sources": [
+            {
+              "chunk_id": "xbrl-AMZN-2024-2025",
+              "company": "Amazon.com Inc.",
+              "ticker": "AMZN",
+              "fiscal_year": 2025,
+              "section_name": "SEC XBRL financial data",
+              "item_number": "",
+              "chunk_type": "xbrl",
+              "table_name": "Financial data (XBRL)",
+              "rerank_score": null,
+              "source_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=AMZN&type=10-K",
+              "period_end": "2025-12-31",
+              "document_id": null
+            },
+            {
+              "chunk_id": "0001018724-26-000004-0129",
+              "company": "Amazon.com Inc.",
+              "ticker": "AMZN",
+              "fiscal_year": 2025,
+              "section_name": "Item 7. Management's Discussion and Analysis",
+              "item_number": "7",
+              "chunk_type": "prose",
+              "table_name": "",
+              "rerank_score": 9.416533470153809,
+              "source_url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872426000004/amzn-20251231.htm",
+              "period_end": "2025-12-31",
+              "document_id": 7
+            },
+            {
+              "chunk_id": "0001018724-26-000004-0130",
+              "company": "Amazon.com Inc.",
+              "ticker": "AMZN",
+              "fiscal_year": 2025,
+              "section_name": "Item 7. Management's Discussion and Analysis",
+              "item_number": "7",
+              "chunk_type": "prose",
+              "table_name": "",
+              "rerank_score": 8.766878128051758,
+              "source_url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872426000004/amzn-20251231.htm",
+              "period_end": "2025-12-31",
+              "document_id": 7
+            },
+            {
+              "chunk_id": "0001018724-26-000004-0313",
+              "company": "Amazon.com Inc.",
+              "ticker": "AMZN",
+              "fiscal_year": 2025,
+              "section_name": "Item 8. Financial Statements and Supplementary Data",
+              "item_number": "8",
+              "chunk_type": "table",
+              "table_name": "International",
+              "rerank_score": 4.361164093017578,
+              "source_url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872426000004/amzn-20251231.htm",
+              "period_end": "2025-12-31",
+              "document_id": 7
+            },
+            {
+              "chunk_id": "0001018724-26-000004-0159",
+              "company": "Amazon.com Inc.",
+              "ticker": "AMZN",
+              "fiscal_year": 2025,
+              "section_name": "Item 8. Financial Statements and Supplementary Data",
+              "item_number": "8",
+              "chunk_type": "table",
+              "table_name": "CONSOLIDATED STATEMENTS OF CASH FLOWS",
+              "rerank_score": 3.2217257022857666,
+              "source_url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872426000004/amzn-20251231.htm",
+              "period_end": "2025-12-31",
+              "document_id": 7
+            },
+            {
+              "chunk_id": "0001018724-26-000004-0118",
+              "company": "Amazon.com Inc.",
+              "ticker": "AMZN",
+              "fiscal_year": 2025,
+              "section_name": "Item 7. Management's Discussion and Analysis",
+              "item_number": "7",
+              "chunk_type": "table",
+              "table_name": "Operating Expenses",
+              "rerank_score": 4.518228530883789,
+              "source_url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872426000004/amzn-20251231.htm",
+              "period_end": "2025-12-31",
+              "document_id": 7
+            },
+            {
+              "chunk_id": "0001018724-26-000004-0162",
+              "company": "Amazon.com Inc.",
+              "ticker": "AMZN",
+              "fiscal_year": 2025,
+              "section_name": "Item 8. Financial Statements and Supplementary Data",
+              "item_number": "8",
+              "chunk_type": "table",
+              "table_name": "CONSOLIDATED STATEMENTS OF OPERATIONS",
+              "rerank_score": 3.6378026008605957,
+              "source_url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872426000004/amzn-20251231.htm",
+              "period_end": "2025-12-31",
+              "document_id": 7
+            },
+            {
+              "chunk_id": "0001018724-26-000004-0164",
+              "company": "Amazon.com Inc.",
+              "ticker": "AMZN",
+              "fiscal_year": 2025,
+              "section_name": "Item 8. Financial Statements and Supplementary Data",
+              "item_number": "8",
+              "chunk_type": "table",
+              "table_name": "CONSOLIDATED STATEMENTS OF COMPREHENSIVE INCOME",
+              "rerank_score": 2.446922779083252,
+              "source_url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872426000004/amzn-20251231.htm",
+              "period_end": "2025-12-31",
+              "document_id": 7
+            },
+            {
+              "chunk_id": "0001018724-26-000004-0132",
+              "company": "Amazon.com Inc.",
+              "ticker": "AMZN",
+              "fiscal_year": 2025,
+              "section_name": "Item 7. Management's Discussion and Analysis",
+              "item_number": "7",
+              "chunk_type": "prose",
+              "table_name": "",
+              "rerank_score": 5.602049827575684,
+              "source_url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872426000004/amzn-20251231.htm",
+              "period_end": "2025-12-31",
+              "document_id": 7
+            }
+          ],
+          "cache_hit": false,
+          "replayed": false,
+          "chart": null,
+          "suggested_tickers": [],
+          "usage": {
+            "llm_calls": 2,
+            "input_tokens": 10133,
+            "output_tokens": 566,
+            "cost_usd": 0.001296,
+            "llm_latency_ms": 4386,
+            "latency_ms": 5972,
+            "by_node": [
+              {
+                "node": "plan",
+                "effort": "low",
+                "latency_ms": 1231,
+                "input_tokens": 2005,
+                "output_tokens": 98
+              },
+              {
+                "node": "answer",
+                "effort": "medium",
+                "latency_ms": 3155,
+                "input_tokens": 8128,
+                "output_tokens": 468
+              }
+            ]
+          }
+        },
+        "created_at": "2026-12-05T01:37:38.050826+05:30"
+      }
+    },
+    {
+      "name": "e2e-q3",
+      "answerText": "Why did Apple's revenue double in fiscal 2024?\n\nApple's revenue did not double in fiscal 2024. It grew about 2%, and the growth came from Services, not from products.\n\nTotal revenue: FY2024 (ended 2024-09-28) revenue was $391,035 million1, compared with $383,285 million1 in FY2023 (ended 2023-09-30). That is an increase of about 2.02%.\n\nWhat drove it:\n\nServices grew about 12.9%. Services net sales were $96,169 million in 2024 versus $85,200 million in 2023.2\nProducts fell about 1.1%. Products net sales were $294,866 million in 2024 versus $298,085 million in 2023.2\nProduct lines: iPhone net sales were relatively flat during 2024 compared to 2023.3 Mac net sales increased during 2024 compared to 2023 due primarily to higher net sales of laptops.3 iPad net sales decreased during 2024 compared to 2023 due primarily to lower net sales of iPad Pro and the entry-level iPad models, partially offset by higher net sales of iPad Air.3\nRegions: Americas net sales increased during 2024 compared to 2023 due primarily to higher net sales of Services.4 Greater China net sales decreased during 2024 compared to 2023 due primarily to lower net sales of iPhone and iPad.5\n\nProfitability: Gross margin rose to $180,683 million1 in FY2024 from $169,148 million1 in FY2023. Net income fell to $93,736 million1 from $96,995 million1. Diluted EPS was $6.082 in FY2024 and $6.132 in FY2023.\n\nApple's fiscal years end on different dates each year (late September), so the periods are compared as reported in each 10-K. The documents do not explain the revenue figure in terms of a doubling, so there is no source for that premise.\n\nRevenue\n\nFrom SEC XBRL financial data · AAPL\n\nPNG\nFY2022\nFY2023\nFY2024\n$0\n$100.0B\n$200.0B\n$300.0B\n$400.0B\n\nSOURCES\n\n1\nAAPL · SEC XBRL financial data\n2\nAAPL FY2024 · CONSOLIDATED STATEMENTS OF OPERATIONS\n3\nAAPL FY2024 · Item 7. Management's Discussion and Analysis\n4\nAAPL FY2024 · Item 7. Management's Discussion and Analysis\n5\nAAPL FY2024 · Item 7. Management's Discussion and Analysis\n16/16 figures verified\n11.8 s · $0.0025\nHow has AAPL's revenue changed over the last three years?\nWhat was AAPL's operating margin, and why did it change?\nCompare AAPL and MSFT on net income and free cash flow.",
+      "shot": "docs/qa/phase-e/shots/e2e-q3-answer.png",
+      "chips": [
+        {
+          "label": "Source 1: AAPL · SEC XBRL financial data",
+          "sentence": "Total revenue: FY2024 (ended 2024-09-28) revenue was $391,035 million1, compared with $383,285 million1 in FY2023 (ended 2023-09-30). That is an increase of about 2.02%.",
+          "loadMs": 3,
+          "text": "Evidence\nSource 1 of 5\nSEC XBRL financial data\n\nThis source is the structured financial data the company filed with the SEC alongside its 10-K (XBRL “Company Facts”): exact reported values for each fiscal year, not text.\n\nVALUES CITED\n\nApple Inc. (AAPL) · SEC XBRL financial data · as reported in 10-K filings | Metric | FY2022 (ended 2022-09-24) | FY2023 (ended 2023-09-30) | FY2024 (ended 2024-09-28) | |---|---|---|---| | Revenue | $394,328 million | $383,285 million | $391,035 million | | Cost of revenue | $223,546 million | $214,137 million | $210,352 million | | Gross profit | $170,782 million | $169,148 million | $180,683 million | | Research and development | $26,251 million | $29,915 million | $31,370 million | | Selling, general and administrative | $25,094 million | $24,932 million | $26,097 million | | Operating income | $119,437 million | $114,301 million | $123,216 million | | Net income | $99,803 million | $96,995 million | $93,736 million | | Diluted EPS | $6.11 | $6.13 | $6.08 | | Operating cash flow | $122,151 million | $110,543 million | $118,254 million | | Capital expenditures | $10,708 million | $10,959 million | $9,447 million | | Total assets | $352,755 million | $352,583 million | $364,980 million | | Total liabilities | $302,083 million | $290,437 million | $308,030 million | | Stockholders' equity | $50,672 million | $62,146 million | $56,950 million | | Cash and cash equivalents | $23,646 million | $29,965 million | $29,943 million | | Long-term debt |",
+          "marks": [],
+          "links": [
+            "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=AAPL&type=10-K"
+          ],
+          "xbrl": true,
+          "linkStatus": {
+            "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=AAPL&type=10-K": 200
+          },
+          "shot": "docs/qa/phase-e/shots/e2e-q3-chip1.png"
+        },
+        {
+          "label": "Source 1: AAPL · SEC XBRL financial data",
+          "sentence": "Total revenue: FY2024 (ended 2024-09-28) revenue was $391,035 million1, compared with $383,285 million1 in FY2023 (ended 2023-09-30). That is an increase of about 2.02%.",
+          "loadMs": 0,
+          "text": "Evidence\nSource 1 of 5\nSEC XBRL financial data\n\nThis source is the structured financial data the company filed with the SEC alongside its 10-K (XBRL “Company Facts”): exact reported values for each fiscal year, not text.\n\nVALUES CITED\n\nApple Inc. (AAPL) · SEC XBRL financial data · as reported in 10-K filings | Metric | FY2022 (ended 2022-09-24) | FY2023 (ended 2023-09-30) | FY2024 (ended 2024-09-28) | |---|---|---|---| | Revenue | $394,328 million | $383,285 million | $391,035 million | | Cost of revenue | $223,546 million | $214,137 million | $210,352 million | | Gross profit | $170,782 million | $169,148 million | $180,683 million | | Research and development | $26,251 million | $29,915 million | $31,370 million | | Selling, general and administrative | $25,094 million | $24,932 million | $26,097 million | | Operating income | $119,437 million | $114,301 million | $123,216 million | | Net income | $99,803 million | $96,995 million | $93,736 million | | Diluted EPS | $6.11 | $6.13 | $6.08 | | Operating cash flow | $122,151 million | $110,543 million | $118,254 million | | Capital expenditures | $10,708 million | $10,959 million | $9,447 million | | Total assets | $352,755 million | $352,583 million | $364,980 million | | Total liabilities | $302,083 million | $290,437 million | $308,030 million | | Stockholders' equity | $50,672 million | $62,146 million | $56,950 million | | Cash and cash equivalents | $23,646 million | $29,965 million | $29,943 million | | Long-term debt |",
+          "marks": [],
+          "links": [
+            "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=AAPL&type=10-K"
+          ],
+          "xbrl": true,
+          "linkStatus": {
+            "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=AAPL&type=10-K": 200
+          },
+          "shot": "docs/qa/phase-e/shots/e2e-q3-chip2.png"
+        },
+        {
+          "label": "Source 2: AAPL FY2024 · CONSOLIDATED STATEMENTS OF OPERATIONS",
+          "sentence": "Services grew about 12.9%. Services net sales were $96,169 million in 2024 versus $85,200 million in 2023.2",
+          "loadMs": 30,
+          "text": "Evidence\nSource 2 of 5\n\nApple Inc.\n\nForm 10-K · FY2024 · period ended Sep 28, 2024\n\nItem 8. Financial Statements and Supplementary Data › CONSOLIDATED STATEMENTS OF OPERATIONS\n\nOpen the filing on SEC.gov\n(0000320193-24-000123)\n\nAll financial statement schedules have been omitted, since the required information is not applicable or is not present in amounts sufficient to require submission of the schedule, or because the information required is included in the consolidated financial statements and accompanying notes.\n\n(In millions, except number of shares, which are reflected in thousands, and per-share amounts)\n\n“Financial Statements and Supplementary Data · CONSOLIDATED STATEMENTS OF OPERATIONS · in millions | | | | Years ended | |---|---|---|---| | | September 28, 2024 | September 30, 2023 | September 24, 2022 | | Net sales: | | | | | Products | $294,866 | $298,085 | $316,199 | | Services | 96,169 | 85,200 | 78,129 | | Total net sales | 391,035 | 383,285 | 394,328 | | Cost of sales: | | | | | Products | 185,233 | 189,282 | 201,471 | | Services | 25,119 | 24,855 | 22,075 | | Total cost of sales | 210,352 | 214,137 | 223,546 | | Gross margin | 180,683 | 169,148 | 170,782 | | Operating expenses: | | | | | Research and development | 31,370 | 29,915 | 26,251 | | Selling, general and administrative | 26,097 | 24,932 | 25,094 | | Total operating expenses | 57,467 | 54,847 | 51,345 | | Operating income | 123,216 | 114,301 | 119,437 | | Other income/(expense), net | 269 | (565) | (3",
+          "marks": [],
+          "links": [
+            "https://www.sec.gov/Archives/edgar/data/320193/000032019324000123/aapl-20240928.htm"
+          ],
+          "xbrl": false,
+          "linkStatus": {
+            "https://www.sec.gov/Archives/edgar/data/320193/000032019324000123/aapl-20240928.htm": 200
+          },
+          "shot": "docs/qa/phase-e/shots/e2e-q3-chip3.png"
+        },
+        {
+          "label": "Source 2: AAPL FY2024 · CONSOLIDATED STATEMENTS OF OPERATIONS",
+          "sentence": "Products fell about 1.1%. Products net sales were $294,866 million in 2024 versus $298,085 million in 2023.2",
+          "loadMs": 1,
+          "text": "Evidence\nSource 2 of 5\n\nApple Inc.\n\nForm 10-K · FY2024 · period ended Sep 28, 2024\n\nItem 8. Financial Statements and Supplementary Data › CONSOLIDATED STATEMENTS OF OPERATIONS\n\nOpen the filing on SEC.gov\n(0000320193-24-000123)\n\nAll financial statement schedules have been omitted, since the required information is not applicable or is not present in amounts sufficient to require submission of the schedule, or because the information required is included in the consolidated financial statements and accompanying notes.\n\n(In millions, except number of shares, which are reflected in thousands, and per-share amounts)\n\n“Financial Statements and Supplementary Data · CONSOLIDATED STATEMENTS OF OPERATIONS · in millions | | | | Years ended | |---|---|---|---| | | September 28, 2024 | September 30, 2023 | September 24, 2022 | | Net sales: | | | | | Products | $294,866 | $298,085 | $316,199 | | Services | 96,169 | 85,200 | 78,129 | | Total net sales | 391,035 | 383,285 | 394,328 | | Cost of sales: | | | | | Products | 185,233 | 189,282 | 201,471 | | Services | 25,119 | 24,855 | 22,075 | | Total cost of sales | 210,352 | 214,137 | 223,546 | | Gross margin | 180,683 | 169,148 | 170,782 | | Operating expenses: | | | | | Research and development | 31,370 | 29,915 | 26,251 | | Selling, general and administrative | 26,097 | 24,932 | 25,094 | | Total operating expenses | 57,467 | 54,847 | 51,345 | | Operating income | 123,216 | 114,301 | 119,437 | | Other income/(expense), net | 269 | (565) | (3",
+          "marks": [],
+          "links": [
+            "https://www.sec.gov/Archives/edgar/data/320193/000032019324000123/aapl-20240928.htm"
+          ],
+          "xbrl": false,
+          "linkStatus": {
+            "https://www.sec.gov/Archives/edgar/data/320193/000032019324000123/aapl-20240928.htm": 200
+          }
+        },
+        {
+          "label": "Source 3: AAPL FY2024 · Item 7. Management's Discussion and Analysis",
+          "sentence": "Product lines: iPhone net sales were relatively flat during 2024 compared to 2023.3 Mac net sales increased during 2024 compared to 2023 due primarily to higher net sales of laptops.3 iPad net sales decreased during 2024 compared to 2023 due primarily to lower net sales of iPad Pro and the entry-level iPad models, partially offset by higher net sales of iPad Air.3",
+          "loadMs": 16,
+          "text": "Evidence\nSource 3 of 5\n\nApple Inc.\n\nForm 10-K · FY2024 · period ended Sep 28, 2024\n\nItem 7. Management's Discussion and Analysis\n\nOpen the filing on SEC.gov\n(0000320193-24-000123)\n\nThe following table shows net sales by category for 2024, 2023 and 2022 (dollars in millions):\n\n\t2024\tChange\t2023\tChange\t2022\niPhone\t$201,183\t—%\t$200,583\t(2)%\t$205,489\nMac\t29,984\t2%\t29,357\t(27)%\t40,177\niPad\t26,694\t(6)%\t28,300\t(3)%\t29,292\nWearables, Home and Accessories\t37,005\t(7)%\t39,845\t(3)%\t41,241\nServices (1)\t96,169\t13%\t85,200\t9%\t78,129\nTotal net sales\t$391,035\t2%\t$383,285\t(3)%\t$394,328\n\n(1)Services net sales include amortization of the deferred value of services bundled in the sales price of certain products.\n\niPhone\n\niPhone net sales were relatively flat during 2024 compared to 2023.\n\nMac\n\nMac net sales increased during 2024 compared to 2023 due primarily to higher net sales of laptops.\n\niPad\n\niPad net sales decreased during 2024 compared to 2023 due primarily to lower net sales of iPad Pro and the entry-level iPad models, partially offset by higher net sales of iPad Air.\n\nWearables, Home and Accessories net sales decreased during 2024 compared to 2023 due primarily to lower net sales of Wearables and Accessories.\n\nServices net sales increased during 2024 compared to 2023 due primarily to higher net sales from advertising, the App Store® and cloud services.",
+          "marks": [
+            "iPhone",
+            "Mac",
+            "iPad"
+          ],
+          "links": [
+            "https://www.sec.gov/Archives/edgar/data/320193/000032019324000123/aapl-20240928.htm"
+          ],
+          "xbrl": false,
+          "linkStatus": {
+            "https://www.sec.gov/Archives/edgar/data/320193/000032019324000123/aapl-20240928.htm": 200
+          }
+        },
+        {
+          "label": "Source 3: AAPL FY2024 · Item 7. Management's Discussion and Analysis",
+          "sentence": "Product lines: iPhone net sales were relatively flat during 2024 compared to 2023.3 Mac net sales increased during 2024 compared to 2023 due primarily to higher net sales of laptops.3 iPad net sales decreased during 2024 compared to 2023 due primarily to lower net sales of iPad Pro and the entry-level iPad models, partially offset by higher net sales of iPad Air.3",
+          "loadMs": 0,
+          "text": "Evidence\nSource 3 of 5\n\nApple Inc.\n\nForm 10-K · FY2024 · period ended Sep 28, 2024\n\nItem 7. Management's Discussion and Analysis\n\nOpen the filing on SEC.gov\n(0000320193-24-000123)\n\nThe following table shows net sales by category for 2024, 2023 and 2022 (dollars in millions):\n\n\t2024\tChange\t2023\tChange\t2022\niPhone\t$201,183\t—%\t$200,583\t(2)%\t$205,489\nMac\t29,984\t2%\t29,357\t(27)%\t40,177\niPad\t26,694\t(6)%\t28,300\t(3)%\t29,292\nWearables, Home and Accessories\t37,005\t(7)%\t39,845\t(3)%\t41,241\nServices (1)\t96,169\t13%\t85,200\t9%\t78,129\nTotal net sales\t$391,035\t2%\t$383,285\t(3)%\t$394,328\n\n(1)Services net sales include amortization of the deferred value of services bundled in the sales price of certain products.\n\niPhone\n\niPhone net sales were relatively flat during 2024 compared to 2023.\n\nMac\n\nMac net sales increased during 2024 compared to 2023 due primarily to higher net sales of laptops.\n\niPad\n\niPad net sales decreased during 2024 compared to 2023 due primarily to lower net sales of iPad Pro and the entry-level iPad models, partially offset by higher net sales of iPad Air.\n\nWearables, Home and Accessories net sales decreased during 2024 compared to 2023 due primarily to lower net sales of Wearables and Accessories.\n\nServices net sales increased during 2024 compared to 2023 due primarily to higher net sales from advertising, the App Store® and cloud services.",
+          "marks": [
+            "iPhone",
+            "Mac",
+            "iPad"
+          ],
+          "links": [
+            "https://www.sec.gov/Archives/edgar/data/320193/000032019324000123/aapl-20240928.htm"
+          ],
+          "xbrl": false,
+          "linkStatus": {
+            "https://www.sec.gov/Archives/edgar/data/320193/000032019324000123/aapl-20240928.htm": 200
+          }
+        },
+        {
+          "label": "Source 3: AAPL FY2024 · Item 7. Management's Discussion and Analysis",
+          "sentence": "Product lines: iPhone net sales were relatively flat during 2024 compared to 2023.3 Mac net sales increased during 2024 compared to 2023 due primarily to higher net sales of laptops.3 iPad net sales decreased during 2024 compared to 2023 due primarily to lower net sales of iPad Pro and the entry-level iPad models, partially offset by higher net sales of iPad Air.3",
+          "loadMs": 1,
+          "text": "Evidence\nSource 3 of 5\n\nApple Inc.\n\nForm 10-K · FY2024 · period ended Sep 28, 2024\n\nItem 7. Management's Discussion and Analysis\n\nOpen the filing on SEC.gov\n(0000320193-24-000123)\n\nThe following table shows net sales by category for 2024, 2023 and 2022 (dollars in millions):\n\n\t2024\tChange\t2023\tChange\t2022\niPhone\t$201,183\t—%\t$200,583\t(2)%\t$205,489\nMac\t29,984\t2%\t29,357\t(27)%\t40,177\niPad\t26,694\t(6)%\t28,300\t(3)%\t29,292\nWearables, Home and Accessories\t37,005\t(7)%\t39,845\t(3)%\t41,241\nServices (1)\t96,169\t13%\t85,200\t9%\t78,129\nTotal net sales\t$391,035\t2%\t$383,285\t(3)%\t$394,328\n\n(1)Services net sales include amortization of the deferred value of services bundled in the sales price of certain products.\n\niPhone\n\niPhone net sales were relatively flat during 2024 compared to 2023.\n\nMac\n\nMac net sales increased during 2024 compared to 2023 due primarily to higher net sales of laptops.\n\niPad\n\niPad net sales decreased during 2024 compared to 2023 due primarily to lower net sales of iPad Pro and the entry-level iPad models, partially offset by higher net sales of iPad Air.\n\nWearables, Home and Accessories net sales decreased during 2024 compared to 2023 due primarily to lower net sales of Wearables and Accessories.\n\nServices net sales increased during 2024 compared to 2023 due primarily to higher net sales from advertising, the App Store® and cloud services.",
+          "marks": [
+            "iPhone",
+            "Mac",
+            "iPad"
+          ],
+          "links": [
+            "https://www.sec.gov/Archives/edgar/data/320193/000032019324000123/aapl-20240928.htm"
+          ],
+          "xbrl": false,
+          "linkStatus": {
+            "https://www.sec.gov/Archives/edgar/data/320193/000032019324000123/aapl-20240928.htm": 200
+          }
+        },
+        {
+          "label": "Source 4: AAPL FY2024 · Item 7. Management's Discussion and Analysis",
+          "sentence": "Regions: Americas net sales increased during 2024 compared to 2023 due primarily to higher net sales of Services.4 Greater China net sales decreased during 2024 compared to 2023 due primarily to lower net sales of iPhone and iPad.5",
+          "loadMs": 22,
+          "text": "Evidence\nSource 4 of 5\n\nApple Inc.\n\nForm 10-K · FY2024 · period ended Sep 28, 2024\n\nItem 7. Management's Discussion and Analysis\n\nOpen the filing on SEC.gov\n(0000320193-24-000123)\n\nThe following table shows net sales by reportable segment for 2024, 2023 and 2022 (dollars in millions):\n\n\t2024\tChange\t2023\tChange\t2022\nAmericas\t$167,045\t3%\t$162,560\t(4)%\t$169,658\nEurope\t101,328\t7%\t94,294\t(1)%\t95,118\nGreater China\t66,952\t(8)%\t72,559\t(2)%\t74,200\nJapan\t25,052\t3%\t24,257\t(7)%\t25,977\nRest of Asia Pacific\t30,658\t4%\t29,615\t1%\t29,375\nTotal net sales\t$391,035\t2%\t$383,285\t(3)%\t$394,328\n“Management's Discussion and Analysis · Americas Americas net sales increased during 2024 compared to 2023 due primarily to higher net sales of Services.”\n\nAmericas net sales increased during 2024 compared to 2023 due primarily to higher net sales of Services.\n\nEurope net sales increased during 2024 compared to 2023 due primarily to higher net sales of Services and iPhone.\n\nGreater China net sales decreased during 2024 compared to 2023 due primarily to lower net sales of iPhone and iPad. The weakness in the renminbi relative to the U.S. dollar had an unfavorable year-over-year impact on Greater China net sales during 2024.",
+          "marks": [],
+          "links": [
+            "https://www.sec.gov/Archives/edgar/data/320193/000032019324000123/aapl-20240928.htm"
+          ],
+          "xbrl": false,
+          "linkStatus": {
+            "https://www.sec.gov/Archives/edgar/data/320193/000032019324000123/aapl-20240928.htm": 200
+          }
+        },
+        {
+          "label": "Source 5: AAPL FY2024 · Item 7. Management's Discussion and Analysis",
+          "sentence": "Regions: Americas net sales increased during 2024 compared to 2023 due primarily to higher net sales of Services.4 Greater China net sales decreased during 2024 compared to 2023 due primarily to lower net sales of iPhone and iPad.5",
+          "loadMs": 15,
+          "text": "Evidence\nSource 5 of 5\n\nApple Inc.\n\nForm 10-K · FY2024 · period ended Sep 28, 2024\n\nItem 7. Management's Discussion and Analysis\n\nOpen the filing on SEC.gov\n(0000320193-24-000123)\n\nAmericas net sales increased during 2024 compared to 2023 due primarily to higher net sales of Services.\n\nEurope net sales increased during 2024 compared to 2023 due primarily to higher net sales of Services and iPhone.\n\n“Management's Discussion and Analysis · Greater China Greater China net sales decreased during 2024 compared to 2023 due primarily to lower net sales of iPhone and iPad.”\n\nGreater China net sales decreased during 2024 compared to 2023 due primarily to lower net sales of iPhone and iPad. The weakness in the renminbi relative to the U.S. dollar had an unfavorable year-over-year impact on Greater China net sales during 2024.\n\nJapan net sales increased during 2024 compared to 2023 due primarily to higher net sales of iPhone. The weakness in the yen relative to the U.S. dollar had an unfavorable year-over-year impact on Japan net sales during 2024.\n\nRest of Asia Pacific net sales increased during 2024 compared to 2023 due primarily to higher net sales of Services. The weakness in foreign currencies relative to the U.S. dollar had a net unfavorable year-over-year impact on Rest of Asia Pacific net sales during 2024.",
+          "marks": [],
+          "links": [
+            "https://www.sec.gov/Archives/edgar/data/320193/000032019324000123/aapl-20240928.htm"
+          ],
+          "xbrl": false,
+          "linkStatus": {
+            "https://www.sec.gov/Archives/edgar/data/320193/000032019324000123/aapl-20240928.htm": 200
+          }
+        },
+        {
+          "label": "Source 1: AAPL · SEC XBRL financial data",
+          "sentence": "Profitability: Gross margin rose to $180,683 million1 in FY2024 from $169,148 million1 in FY2023. Net income fell to $93,736 million1 from $96,995 million1. Diluted EPS was $6.082 in FY2024 and $6.132 in FY2023.",
+          "loadMs": 1,
+          "text": "Evidence\nSource 1 of 5\nSEC XBRL financial data\n\nThis source is the structured financial data the company filed with the SEC alongside its 10-K (XBRL “Company Facts”): exact reported values for each fiscal year, not text.\n\nVALUES CITED\n\nApple Inc. (AAPL) · SEC XBRL financial data · as reported in 10-K filings | Metric | FY2022 (ended 2022-09-24) | FY2023 (ended 2023-09-30) | FY2024 (ended 2024-09-28) | |---|---|---|---| | Revenue | $394,328 million | $383,285 million | $391,035 million | | Cost of revenue | $223,546 million | $214,137 million | $210,352 million | | Gross profit | $170,782 million | $169,148 million | $180,683 million | | Research and development | $26,251 million | $29,915 million | $31,370 million | | Selling, general and administrative | $25,094 million | $24,932 million | $26,097 million | | Operating income | $119,437 million | $114,301 million | $123,216 million | | Net income | $99,803 million | $96,995 million | $93,736 million | | Diluted EPS | $6.11 | $6.13 | $6.08 | | Operating cash flow | $122,151 million | $110,543 million | $118,254 million | | Capital expenditures | $10,708 million | $10,959 million | $9,447 million | | Total assets | $352,755 million | $352,583 million | $364,980 million | | Total liabilities | $302,083 million | $290,437 million | $308,030 million | | Stockholders' equity | $50,672 million | $62,146 million | $56,950 million | | Cash and cash equivalents | $23,646 million | $29,965 million | $29,943 million | | Long-term debt |",
+          "marks": [],
+          "links": [
+            "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=AAPL&type=10-K"
+          ],
+          "xbrl": true,
+          "linkStatus": {
+            "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=AAPL&type=10-K": 200
+          }
+        },
+        {
+          "label": "Source 1: AAPL · SEC XBRL financial data",
+          "sentence": "Profitability: Gross margin rose to $180,683 million1 in FY2024 from $169,148 million1 in FY2023. Net income fell to $93,736 million1 from $96,995 million1. Diluted EPS was $6.082 in FY2024 and $6.132 in FY2023.",
+          "loadMs": 1,
+          "text": "Evidence\nSource 1 of 5\nSEC XBRL financial data\n\nThis source is the structured financial data the company filed with the SEC alongside its 10-K (XBRL “Company Facts”): exact reported values for each fiscal year, not text.\n\nVALUES CITED\n\nApple Inc. (AAPL) · SEC XBRL financial data · as reported in 10-K filings | Metric | FY2022 (ended 2022-09-24) | FY2023 (ended 2023-09-30) | FY2024 (ended 2024-09-28) | |---|---|---|---| | Revenue | $394,328 million | $383,285 million | $391,035 million | | Cost of revenue | $223,546 million | $214,137 million | $210,352 million | | Gross profit | $170,782 million | $169,148 million | $180,683 million | | Research and development | $26,251 million | $29,915 million | $31,370 million | | Selling, general and administrative | $25,094 million | $24,932 million | $26,097 million | | Operating income | $119,437 million | $114,301 million | $123,216 million | | Net income | $99,803 million | $96,995 million | $93,736 million | | Diluted EPS | $6.11 | $6.13 | $6.08 | | Operating cash flow | $122,151 million | $110,543 million | $118,254 million | | Capital expenditures | $10,708 million | $10,959 million | $9,447 million | | Total assets | $352,755 million | $352,583 million | $364,980 million | | Total liabilities | $302,083 million | $290,437 million | $308,030 million | | Stockholders' equity | $50,672 million | $62,146 million | $56,950 million | | Cash and cash equivalents | $23,646 million | $29,965 million | $29,943 million | | Long-term debt |",
+          "marks": [],
+          "links": [
+            "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=AAPL&type=10-K"
+          ],
+          "xbrl": true,
+          "linkStatus": {
+            "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=AAPL&type=10-K": 200
+          }
+        },
+        {
+          "label": "Source 1: AAPL · SEC XBRL financial data",
+          "sentence": "Profitability: Gross margin rose to $180,683 million1 in FY2024 from $169,148 million1 in FY2023. Net income fell to $93,736 million1 from $96,995 million1. Diluted EPS was $6.082 in FY2024 and $6.132 in FY2023.",
+          "loadMs": 0,
+          "text": "Evidence\nSource 1 of 5\nSEC XBRL financial data\n\nThis source is the structured financial data the company filed with the SEC alongside its 10-K (XBRL “Company Facts”): exact reported values for each fiscal year, not text.\n\nVALUES CITED\n\nApple Inc. (AAPL) · SEC XBRL financial data · as reported in 10-K filings | Metric | FY2022 (ended 2022-09-24) | FY2023 (ended 2023-09-30) | FY2024 (ended 2024-09-28) | |---|---|---|---| | Revenue | $394,328 million | $383,285 million | $391,035 million | | Cost of revenue | $223,546 million | $214,137 million | $210,352 million | | Gross profit | $170,782 million | $169,148 million | $180,683 million | | Research and development | $26,251 million | $29,915 million | $31,370 million | | Selling, general and administrative | $25,094 million | $24,932 million | $26,097 million | | Operating income | $119,437 million | $114,301 million | $123,216 million | | Net income | $99,803 million | $96,995 million | $93,736 million | | Diluted EPS | $6.11 | $6.13 | $6.08 | | Operating cash flow | $122,151 million | $110,543 million | $118,254 million | | Capital expenditures | $10,708 million | $10,959 million | $9,447 million | | Total assets | $352,755 million | $352,583 million | $364,980 million | | Total liabilities | $302,083 million | $290,437 million | $308,030 million | | Stockholders' equity | $50,672 million | $62,146 million | $56,950 million | | Cash and cash equivalents | $23,646 million | $29,965 million | $29,943 million | | Long-term debt |",
+          "marks": [],
+          "links": [
+            "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=AAPL&type=10-K"
+          ],
+          "xbrl": true,
+          "linkStatus": {
+            "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=AAPL&type=10-K": 200
+          }
+        },
+        {
+          "label": "Source 1: AAPL · SEC XBRL financial data",
+          "sentence": "Profitability: Gross margin rose to $180,683 million1 in FY2024 from $169,148 million1 in FY2023. Net income fell to $93,736 million1 from $96,995 million1. Diluted EPS was $6.082 in FY2024 and $6.132 in FY2023.",
+          "loadMs": 1,
+          "text": "Evidence\nSource 1 of 5\nSEC XBRL financial data\n\nThis source is the structured financial data the company filed with the SEC alongside its 10-K (XBRL “Company Facts”): exact reported values for each fiscal year, not text.\n\nVALUES CITED\n\nApple Inc. (AAPL) · SEC XBRL financial data · as reported in 10-K filings | Metric | FY2022 (ended 2022-09-24) | FY2023 (ended 2023-09-30) | FY2024 (ended 2024-09-28) | |---|---|---|---| | Revenue | $394,328 million | $383,285 million | $391,035 million | | Cost of revenue | $223,546 million | $214,137 million | $210,352 million | | Gross profit | $170,782 million | $169,148 million | $180,683 million | | Research and development | $26,251 million | $29,915 million | $31,370 million | | Selling, general and administrative | $25,094 million | $24,932 million | $26,097 million | | Operating income | $119,437 million | $114,301 million | $123,216 million | | Net income | $99,803 million | $96,995 million | $93,736 million | | Diluted EPS | $6.11 | $6.13 | $6.08 | | Operating cash flow | $122,151 million | $110,543 million | $118,254 million | | Capital expenditures | $10,708 million | $10,959 million | $9,447 million | | Total assets | $352,755 million | $352,583 million | $364,980 million | | Total liabilities | $302,083 million | $290,437 million | $308,030 million | | Stockholders' equity | $50,672 million | $62,146 million | $56,950 million | | Cash and cash equivalents | $23,646 million | $29,965 million | $29,943 million | | Long-term debt |",
+          "marks": [],
+          "links": [
+            "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=AAPL&type=10-K"
+          ],
+          "xbrl": true,
+          "linkStatus": {
+            "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=AAPL&type=10-K": 200
+          }
+        },
+        {
+          "label": "Source 2: AAPL FY2024 · CONSOLIDATED STATEMENTS OF OPERATIONS",
+          "sentence": "Profitability: Gross margin rose to $180,683 million1 in FY2024 from $169,148 million1 in FY2023. Net income fell to $93,736 million1 from $96,995 million1. Diluted EPS was $6.082 in FY2024 and $6.132 in FY2023.",
+          "loadMs": 1,
+          "text": "Evidence\nSource 2 of 5\n\nApple Inc.\n\nForm 10-K · FY2024 · period ended Sep 28, 2024\n\nItem 8. Financial Statements and Supplementary Data › CONSOLIDATED STATEMENTS OF OPERATIONS\n\nOpen the filing on SEC.gov\n(0000320193-24-000123)\n\nAll financial statement schedules have been omitted, since the required information is not applicable or is not present in amounts sufficient to require submission of the schedule, or because the information required is included in the consolidated financial statements and accompanying notes.\n\n(In millions, except number of shares, which are reflected in thousands, and per-share amounts)\n\n“Financial Statements and Supplementary Data · CONSOLIDATED STATEMENTS OF OPERATIONS · in millions | | | | Years ended | |---|---|---|---| | | September 28, 2024 | September 30, 2023 | September 24, 2022 | | Net sales: | | | | | Products | $294,866 | $298,085 | $316,199 | | Services | 96,169 | 85,200 | 78,129 | | Total net sales | 391,035 | 383,285 | 394,328 | | Cost of sales: | | | | | Products | 185,233 | 189,282 | 201,471 | | Services | 25,119 | 24,855 | 22,075 | | Total cost of sales | 210,352 | 214,137 | 223,546 | | Gross margin | 180,683 | 169,148 | 170,782 | | Operating expenses: | | | | | Research and development | 31,370 | 29,915 | 26,251 | | Selling, general and administrative | 26,097 | 24,932 | 25,094 | | Total operating expenses | 57,467 | 54,847 | 51,345 | | Operating income | 123,216 | 114,301 | 119,437 | | Other income/(expense), net | 269 | (565) | (3",
+          "marks": [],
+          "links": [
+            "https://www.sec.gov/Archives/edgar/data/320193/000032019324000123/aapl-20240928.htm"
+          ],
+          "xbrl": false,
+          "linkStatus": {
+            "https://www.sec.gov/Archives/edgar/data/320193/000032019324000123/aapl-20240928.htm": 200
+          }
+        },
+        {
+          "label": "Source 2: AAPL FY2024 · CONSOLIDATED STATEMENTS OF OPERATIONS",
+          "sentence": "Profitability: Gross margin rose to $180,683 million1 in FY2024 from $169,148 million1 in FY2023. Net income fell to $93,736 million1 from $96,995 million1. Diluted EPS was $6.082 in FY2024 and $6.132 in FY2023.",
+          "loadMs": 1,
+          "text": "Evidence\nSource 2 of 5\n\nApple Inc.\n\nForm 10-K · FY2024 · period ended Sep 28, 2024\n\nItem 8. Financial Statements and Supplementary Data › CONSOLIDATED STATEMENTS OF OPERATIONS\n\nOpen the filing on SEC.gov\n(0000320193-24-000123)\n\nAll financial statement schedules have been omitted, since the required information is not applicable or is not present in amounts sufficient to require submission of the schedule, or because the information required is included in the consolidated financial statements and accompanying notes.\n\n(In millions, except number of shares, which are reflected in thousands, and per-share amounts)\n\n“Financial Statements and Supplementary Data · CONSOLIDATED STATEMENTS OF OPERATIONS · in millions | | | | Years ended | |---|---|---|---| | | September 28, 2024 | September 30, 2023 | September 24, 2022 | | Net sales: | | | | | Products | $294,866 | $298,085 | $316,199 | | Services | 96,169 | 85,200 | 78,129 | | Total net sales | 391,035 | 383,285 | 394,328 | | Cost of sales: | | | | | Products | 185,233 | 189,282 | 201,471 | | Services | 25,119 | 24,855 | 22,075 | | Total cost of sales | 210,352 | 214,137 | 223,546 | | Gross margin | 180,683 | 169,148 | 170,782 | | Operating expenses: | | | | | Research and development | 31,370 | 29,915 | 26,251 | | Selling, general and administrative | 26,097 | 24,932 | 25,094 | | Total operating expenses | 57,467 | 54,847 | 51,345 | | Operating income | 123,216 | 114,301 | 119,437 | | Other income/(expense), net | 269 | (565) | (3",
+          "marks": [],
+          "links": [
+            "https://www.sec.gov/Archives/edgar/data/320193/000032019324000123/aapl-20240928.htm"
+          ],
+          "xbrl": false,
+          "linkStatus": {
+            "https://www.sec.gov/Archives/edgar/data/320193/000032019324000123/aapl-20240928.htm": 200
+          }
+        }
+      ],
+      "panelClosedByEscape": true,
+      "badge": "16/16 figures verified",
+      "figures": [
+        [
+          "2%",
+          "In source",
+          ""
+        ],
+        [
+          "$391,035 million",
+          "In source",
+          "Source [1]"
+        ],
+        [
+          "$383,285 million",
+          "In source",
+          "Source [1]"
+        ],
+        [
+          "2.02%",
+          "Calculated",
+          "Calculation 1"
+        ],
+        [
+          "12.9%",
+          "Calculated",
+          "Calculation 2"
+        ],
+        [
+          "$96,169 million",
+          "In source",
+          "Source [2]"
+        ],
+        [
+          "$85,200 million",
+          "In source",
+          "Source [2]"
+        ],
+        [
+          "1.1%",
+          "Calculated",
+          "Calculation 3"
+        ],
+        [
+          "$294,866 million",
+          "In source",
+          "Source [2]"
+        ],
+        [
+          "$298,085 million",
+          "In source",
+          "Source [2]"
+        ],
+        [
+          "$180,683 million",
+          "In source",
+          "Source [1]"
+        ],
+        [
+          "$169,148 million",
+          "In source",
+          "Source [1]"
+        ],
+        [
+          "$93,736 million",
+          "In source",
+          "Source [1]"
+        ],
+        [
+          "$96,995 million",
+          "In source",
+          "Source [1]"
+        ],
+        [
+          "$6.08",
+          "In source",
+          "Source [1]"
+        ],
+        [
+          "$6.13",
+          "In source",
+          "Source [1]"
+        ]
+      ],
+      "computations": [
+        "percent_change = 2.02%\n\nApple total net sales FY2023 ($M, ended Sept 30, 2023) · Apple total net sales FY2024 ($M, ended Sept 28, 2024)",
+        "percent_change = 12.87%\n\nApple Services net sales FY2023 ($M) · Apple Services net sales FY2024 ($M)",
+        "percent_change = -1.08%\n\nApple Products net sales FY2023 ($M) · Apple Products net sales FY2024 ($M)"
+      ],
+      "verifShot": "docs/qa/phase-e/shots/e2e-q3-verification.png",
+      "q": "Why did Apple's revenue double in fiscal 2024?",
+      "ms": 12960,
+      "sessionId": "2e1f4122-51d6-4ee2-8e3f-3c0b4da64298",
+      "turn": {
+        "turn_id": 158,
+        "turn_number": 1,
+        "raw_question": "Why did Apple's revenue double in fiscal 2024?",
+        "resolved_question": "Why did Apple's revenue double in fiscal 2024?",
+        "route": "calculate",
+        "companies": [
+          "AAPL"
+        ],
+        "final_answer": "Apple's revenue did not double in fiscal 2024. It grew about 2%, and the growth came from Services, not from products.\n\n**Total revenue:** FY2024 (ended 2024-09-28) revenue was $391,035 million[1], compared with $383,285 million[1] in FY2023 (ended 2023-09-30). That is an increase of about 2.02%.\n\n**What drove it:**\n- **Services grew about 12.9%.** Services net sales were $96,169 million in 2024 versus $85,200 million in 2023.[2]\n- **Products fell about 1.1%.** Products net sales were $294,866 million in 2024 versus $298,085 million in 2023.[2]\n- **Product lines:** iPhone net sales were relatively flat during 2024 compared to 2023.[3] Mac net sales increased during 2024 compared to 2023 due primarily to higher net sales of laptops.[3] iPad net sales decreased during 2024 compared to 2023 due primarily to lower net sales of iPad Pro and the entry-level iPad models, partially offset by higher net sales of iPad Air.[3]\n- **Regions:** Americas net sales increased during 2024 compared to 2023 due primarily to higher net sales of Services.[4] Greater China net sales decreased during 2024 compared to 2023 due primarily to lower net sales of iPhone and iPad.[5]\n\n**Profitability:** Gross margin rose to $180,683 million[1] in FY2024 from $169,148 million[1] in FY2023. Net income fell to $93,736 million[1] from $96,995 million[1]. Diluted EPS was $6.08[2] in FY2024 and $6.13[2] in FY2023.\n\nApple's fiscal years end on different dates each year (late September), so the periods are compared as reported in each 10-K. The documents do not explain the revenue figure in terms of a doubling, so there is no source for that premise.",
+        "error_message": null,
+        "details": {
+          "answer_source": "generated",
+          "citations": [
+            {
+              "n": 1,
+              "chunk_id": "xbrl-AAPL-2022-2024",
+              "company": "Apple Inc.",
+              "ticker": "AAPL",
+              "fiscal_year": 2024,
+              "section_name": "SEC XBRL financial data",
+              "table_name": "Financial data (XBRL)",
+              "chunk_type": "xbrl",
+              "source_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=AAPL&type=10-K",
+              "period_end": "2024-09-28",
+              "quotes": [
+                "Apple Inc. (AAPL) · SEC XBRL financial data · as reported in 10-K filings\n| Metric | FY2022 (ended 2022-09-24) | FY2023 (ended 2023-09-30) | FY2024 (ended 2024-09-28) |\n|---|---|---|---|\n| Revenue | $394,328 million | $383,285 million | $391,035 million |\n| Cost of revenue | $223,546 million | $214,137 million | $210,352 million |\n| Gross profit | $170,782 million | $169,148 million | $180,683 million |\n| Research and development | $26,251 million | $29,915 million | $31,370 million |\n| Selling, general and administrative | $25,094 million | $24,932 million | $26,097 million |\n| Operating income | $119,437 million | $114,301 million | $123,216 million |\n| Net income | $99,803 million | $96,995 million | $93,736 million |\n| Diluted EPS | $6.11 | $6.13 | $6.08 |\n| Operating cash flow | $122,151 million | $110,543 million | $118,254 million |\n| Capital expenditures | $10,708 million | $10,959 million | $9,447 million |\n| Total assets | $352,755 million | $352,583 million | $364,980 million |\n| Total liabilities | $302,083 million | $290,437 million | $308,030 million |\n| Stockholders' equity | $50,672 million | $62,146 million | $56,950 million |\n| Cash and cash equivalents | $23,646 million | $29,965 million | $29,943 million |\n| Long-term debt | $98,959 million | $95,281 million | $85,750 million |\n| Diluted weighted-average shares | 16,326 million shares | 15,813 million shares | 15,408 million shares |\n| Free cash flow (operating cash flow − capex) | $111,443 million | $99,584 million | $108,807 million |"
+              ]
+            },
+            {
+              "n": 2,
+              "chunk_id": "0000320193-24-000123-0158",
+              "company": "Apple Inc.",
+              "ticker": "AAPL",
+              "fiscal_year": 2024,
+              "section_name": "Item 8. Financial Statements and Supplementary Data",
+              "table_name": "CONSOLIDATED STATEMENTS OF OPERATIONS",
+              "chunk_type": "table",
+              "source_url": "https://www.sec.gov/Archives/edgar/data/320193/000032019324000123/aapl-20240928.htm",
+              "period_end": "2024-09-28",
+              "quotes": [
+                "Financial Statements and Supplementary Data · CONSOLIDATED STATEMENTS OF OPERATIONS · in millions\n|  |  |  | Years ended |\n|---|---|---|---|\n|  | September 28, 2024 | September 30, 2023 | September 24, 2022 |\n| Net sales: |  |  |  |\n| Products | $294,866 | $298,085 | $316,199 |\n| Services | 96,169 | 85,200 | 78,129 |\n| Total net sales | 391,035 | 383,285 | 394,328 |\n| Cost of sales: |  |  |  |\n| Products | 185,233 | 189,282 | 201,471 |\n| Services | 25,119 | 24,855 | 22,075 |\n| Total cost of sales | 210,352 | 214,137 | 223,546 |\n| Gross margin | 180,683 | 169,148 | 170,782 |\n| Operating expenses: |  |  |  |\n| Research and development | 31,370 | 29,915 | 26,251 |\n| Selling, general and administrative | 26,097 | 24,932 | 25,094 |\n| Total operating expenses | 57,467 | 54,847 | 51,345 |\n| Operating income | 123,216 | 114,301 | 119,437 |\n| Other income/(expense), net | 269 | (565) | (334) |\n| Income before provision for income taxes | 123,485 | 113,736 | 119,103 |\n| Provision for income taxes | 29,749 | 16,741 | 19,300 |\n| Net income | $93,736 | $96,995 | $99,803 |\n| Earnings per share: |  |  |  |\n| Basic | $6.11 | $6.16 | $6.15 |\n| Diluted | $6.08 | $6.13 | $6.11 |\n| Shares used in computing earnings per share: |  |  |  |\n| Basic | 15,343,783 | 15,744,231 | 16,215,963 |\n| Diluted | 15,408,095 | 15,812,547 | 16,325,819 |"
+              ]
+            },
+            {
+              "n": 3,
+              "chunk_id": "0000320193-24-000123-0123",
+              "company": "Apple Inc.",
+              "ticker": "AAPL",
+              "fiscal_year": 2024,
+              "section_name": "Item 7. Management's Discussion and Analysis",
+              "table_name": "",
+              "chunk_type": "prose",
+              "source_url": "https://www.sec.gov/Archives/edgar/data/320193/000032019324000123/aapl-20240928.htm",
+              "period_end": "2024-09-28",
+              "quotes": [
+                "iPhone\n\niPhone net sales were relatively flat during 2024 compared to 2023.",
+                "Mac\n\nMac net sales increased during 2024 compared to 2023 due primarily to higher net sales of laptops.",
+                "iPad\n\niPad net sales decreased during 2024 compared to 2023 due primarily to lower net sales of iPad Pro and the entry-level iPad models, partially offset by higher net sales of iPad Air."
+              ]
+            },
+            {
+              "n": 4,
+              "chunk_id": "0000320193-24-000123-0116",
+              "company": "Apple Inc.",
+              "ticker": "AAPL",
+              "fiscal_year": 2024,
+              "section_name": "Item 7. Management's Discussion and Analysis",
+              "table_name": "",
+              "chunk_type": "prose",
+              "source_url": "https://www.sec.gov/Archives/edgar/data/320193/000032019324000123/aapl-20240928.htm",
+              "period_end": "2024-09-28",
+              "quotes": [
+                "Management's Discussion and Analysis · Americas\nAmericas net sales increased during 2024 compared to 2023 due primarily to higher net sales of Services."
+              ]
+            },
+            {
+              "n": 5,
+              "chunk_id": "0000320193-24-000123-0118",
+              "company": "Apple Inc.",
+              "ticker": "AAPL",
+              "fiscal_year": 2024,
+              "section_name": "Item 7. Management's Discussion and Analysis",
+              "table_name": "",
+              "chunk_type": "prose",
+              "source_url": "https://www.sec.gov/Archives/edgar/data/320193/000032019324000123/aapl-20240928.htm",
+              "period_end": "2024-09-28",
+              "quotes": [
+                "Management's Discussion and Analysis · Greater China\nGreater China net sales decreased during 2024 compared to 2023 due primarily to lower net sales of iPhone and iPad."
+              ]
+            }
+          ],
+          "computations": [
+            {
+              "operation": "percent_change",
+              "inputs": [
+                {
+                  "label": "Apple total net sales FY2023 ($M, ended Sept 30, 2023)",
+                  "value": 383285,
+                  "source": "xbrl-AAPL-2022-2024"
+                },
+                {
+                  "label": "Apple total net sales FY2024 ($M, ended Sept 28, 2024)",
+                  "value": 391035,
+                  "source": "xbrl-AAPL-2022-2024"
+                }
+              ],
+              "result": 2.02,
+              "result_label": null,
+              "display": "percent_change = 2.02%",
+              "inputs_verified": true
+            },
+            {
+              "operation": "percent_change",
+              "inputs": [
+                {
+                  "label": "Apple Services net sales FY2023 ($M)",
+                  "value": 85200,
+                  "source": "0000320193-24-000123-0158"
+                },
+                {
+                  "label": "Apple Services net sales FY2024 ($M)",
+                  "value": 96169,
+                  "source": "0000320193-24-000123-0158"
+                }
+              ],
+              "result": 12.87,
+              "result_label": null,
+              "display": "percent_change = 12.87%",
+              "inputs_verified": true
+            },
+            {
+              "operation": "percent_change",
+              "inputs": [
+                {
+                  "label": "Apple Products net sales FY2023 ($M)",
+                  "value": 298085,
+                  "source": "0000320193-24-000123-0158"
+                },
+                {
+                  "label": "Apple Products net sales FY2024 ($M)",
+                  "value": 294866,
+                  "source": "0000320193-24-000123-0158"
+                }
+              ],
+              "result": -1.08,
+              "result_label": null,
+              "display": "percent_change = -1.08%",
+              "inputs_verified": true
+            }
+          ],
+          "verification": {
+            "status": "verified",
+            "total": 16,
+            "verified": 13,
+            "computed": 3,
+            "unverified": 0,
+            "figures": [
+              {
+                "text": "2%",
+                "kind": "percent",
+                "value": 2,
+                "status": "verified",
+                "source": "0000320193-24-000123-0183"
+              },
+              {
+                "text": "$391,035 million",
+                "kind": "amount",
+                "value": 391035000000,
+                "status": "verified",
+                "source": "xbrl-AAPL-2022-2024"
+              },
+              {
+                "text": "$383,285 million",
+                "kind": "amount",
+                "value": 383285000000,
+                "status": "verified",
+                "source": "xbrl-AAPL-2022-2024"
+              },
+              {
+                "text": "2.02%",
+                "kind": "percent",
+                "value": 2.02,
+                "status": "computed",
+                "source": "compute:0"
+              },
+              {
+                "text": "12.9%",
+                "kind": "percent",
+                "value": 12.9,
+                "status": "computed",
+                "source": "compute:1"
+              },
+              {
+                "text": "$96,169 million",
+                "kind": "amount",
+                "value": 96169000000,
+                "status": "verified",
+                "source": "0000320193-24-000123-0158"
+              },
+              {
+                "text": "$85,200 million",
+                "kind": "amount",
+                "value": 85200000000,
+                "status": "verified",
+                "source": "0000320193-24-000123-0158"
+              },
+              {
+                "text": "1.1%",
+                "kind": "percent",
+                "value": 1.1,
+                "status": "computed",
+                "source": "compute:2"
+              },
+              {
+                "text": "$294,866 million",
+                "kind": "amount",
+                "value": 294866000000,
+                "status": "verified",
+                "source": "0000320193-24-000123-0158"
+              },
+              {
+                "text": "$298,085 million",
+                "kind": "amount",
+                "value": 298085000000,
+                "status": "verified",
+                "source": "0000320193-24-000123-0158"
+              },
+              {
+                "text": "$180,683 million",
+                "kind": "amount",
+                "value": 180683000000,
+                "status": "verified",
+                "source": "xbrl-AAPL-2022-2024"
+              },
+              {
+                "text": "$169,148 million",
+                "kind": "amount",
+                "value": 169148000000,
+                "status": "verified",
+                "source": "xbrl-AAPL-2022-2024"
+              },
+              {
+                "text": "$93,736 million",
+                "kind": "amount",
+                "value": 93736000000,
+                "status": "verified",
+                "source": "xbrl-AAPL-2022-2024"
+              },
+              {
+                "text": "$96,995 million",
+                "kind": "amount",
+                "value": 96995000000,
+                "status": "verified",
+                "source": "xbrl-AAPL-2022-2024"
+              },
+              {
+                "text": "$6.08",
+                "kind": "amount",
+                "value": 6.08,
+                "status": "verified",
+                "source": "xbrl-AAPL-2022-2024"
+              },
+              {
+                "text": "$6.13",
+                "kind": "amount",
+                "value": 6.13,
+                "status": "verified",
+                "source": "xbrl-AAPL-2022-2024"
+              }
+            ]
+          },
+          "confidence": "high",
+          "chunk_sources": [
+            {
+              "chunk_id": "xbrl-AAPL-2022-2024",
+              "company": "Apple Inc.",
+              "ticker": "AAPL",
+              "fiscal_year": 2024,
+              "section_name": "SEC XBRL financial data",
+              "item_number": "",
+              "chunk_type": "xbrl",
+              "table_name": "Financial data (XBRL)",
+              "rerank_score": null,
+              "source_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=AAPL&type=10-K",
+              "period_end": "2024-09-28",
+              "document_id": null
+            },
+            {
+              "chunk_id": "0000320193-24-000123-0123",
+              "company": "Apple Inc.",
+              "ticker": "AAPL",
+              "fiscal_year": 2024,
+              "section_name": "Item 7. Management's Discussion and Analysis",
+              "item_number": "7",
+              "chunk_type": "prose",
+              "table_name": "",
+              "rerank_score": -0.6267352104187012,
+              "source_url": "https://www.sec.gov/Archives/edgar/data/320193/000032019324000123/aapl-20240928.htm",
+              "period_end": "2024-09-28",
+              "document_id": 3
+            },
+            {
+              "chunk_id": "0000320193-24-000123-0118",
+              "company": "Apple Inc.",
+              "ticker": "AAPL",
+              "fiscal_year": 2024,
+              "section_name": "Item 7. Management's Discussion and Analysis",
+              "item_number": "7",
+              "chunk_type": "prose",
+              "table_name": "",
+              "rerank_score": 0.6352949142456055,
+              "source_url": "https://www.sec.gov/Archives/edgar/data/320193/000032019324000123/aapl-20240928.htm",
+              "period_end": "2024-09-28",
+              "document_id": 3
+            },
+            {
+              "chunk_id": "0000320193-24-000123-0158",
+              "company": "Apple Inc.",
+              "ticker": "AAPL",
+              "fiscal_year": 2024,
+              "section_name": "Item 8. Financial Statements and Supplementary Data",
+              "item_number": "8",
+              "chunk_type": "table",
+              "table_name": "CONSOLIDATED STATEMENTS OF OPERATIONS",
+              "rerank_score": -2.9153099060058594,
+              "source_url": "https://www.sec.gov/Archives/edgar/data/320193/000032019324000123/aapl-20240928.htm",
+              "period_end": "2024-09-28",
+              "document_id": 3
+            },
+            {
+              "chunk_id": "0000320193-24-000123-0116",
+              "company": "Apple Inc.",
+              "ticker": "AAPL",
+              "fiscal_year": 2024,
+              "section_name": "Item 7. Management's Discussion and Analysis",
+              "item_number": "7",
+              "chunk_type": "prose",
+              "table_name": "",
+              "rerank_score": 0.5459064245223999,
+              "source_url": "https://www.sec.gov/Archives/edgar/data/320193/000032019324000123/aapl-20240928.htm",
+              "period_end": "2024-09-28",
+              "document_id": 3
+            },
+            {
+              "chunk_id": "0000320193-24-000123-0183",
+              "company": "Apple Inc.",
+              "ticker": "AAPL",
+              "fiscal_year": 2024,
+              "section_name": "Item 8. Financial Statements and Supplementary Data",
+              "item_number": "8",
+              "chunk_type": "prose",
+              "table_name": "",
+              "rerank_score": 2.5861921310424805,
+              "source_url": "https://www.sec.gov/Archives/edgar/data/320193/000032019324000123/aapl-20240928.htm",
+              "period_end": "2024-09-28",
+              "document_id": 3
+            },
+            {
+              "chunk_id": "0000320193-24-000123-0181",
+              "company": "Apple Inc.",
+              "ticker": "AAPL",
+              "fiscal_year": 2024,
+              "section_name": "Item 8. Financial Statements and Supplementary Data",
+              "item_number": "8",
+              "chunk_type": "prose",
+              "table_name": "",
+              "rerank_score": -1.4408950805664062,
+              "source_url": "https://www.sec.gov/Archives/edgar/data/320193/000032019324000123/aapl-20240928.htm",
+              "period_end": "2024-09-28",
+              "document_id": 3
+            },
+            {
+              "chunk_id": "0000320193-24-000123-0120",
+              "company": "Apple Inc.",
+              "ticker": "AAPL",
+              "fiscal_year": 2024,
+              "section_name": "Item 7. Management's Discussion and Analysis",
+              "item_number": "7",
+              "chunk_type": "prose",
+              "table_name": "",
+              "rerank_score": 1.421583652496338,
+              "source_url": "https://www.sec.gov/Archives/edgar/data/320193/000032019324000123/aapl-20240928.htm",
+              "period_end": "2024-09-28",
+              "document_id": 3
+            },
+            {
+              "chunk_id": "0000320193-24-000123-0132",
+              "company": "Apple Inc.",
+              "ticker": "AAPL",
+              "fiscal_year": 2024,
+              "section_name": "Item 7. Management's Discussion and Analysis",
+              "item_number": "7",
+              "chunk_type": "table",
+              "table_name": "Operating Expenses",
+              "rerank_score": -2.654871940612793,
+              "source_url": "https://www.sec.gov/Archives/edgar/data/320193/000032019324000123/aapl-20240928.htm",
+              "period_end": "2024-09-28",
+              "document_id": 3
+            }
+          ],
+          "cache_hit": false,
+          "replayed": false,
+          "chart": {
+            "title": "Revenue",
+            "metric": "revenue",
+            "unit": "USD",
+            "series": [
+              {
+                "name": "AAPL",
+                "points": [
+                  {
+                    "x": "FY2022",
+                    "y": 394328000000
+                  },
+                  {
+                    "x": "FY2023",
+                    "y": 383285000000
+                  },
+                  {
+                    "x": "FY2024",
+                    "y": 391035000000
+                  }
+                ]
+              }
+            ]
+          },
+          "suggested_tickers": [],
+          "usage": {
+            "llm_calls": 3,
+            "input_tokens": 15421,
+            "output_tokens": 1851,
+            "cost_usd": 0.002468,
+            "llm_latency_ms": 10388,
+            "latency_ms": 11771,
+            "by_node": [
+              {
+                "node": "plan",
+                "effort": "low",
+                "latency_ms": 2730,
+                "input_tokens": 2010,
+                "output_tokens": 380
+              },
+              {
+                "node": "answer",
+                "effort": "medium",
+                "latency_ms": 3667,
+                "input_tokens": 6363,
+                "output_tokens": 577
+              },
+              {
+                "node": "answer",
+                "effort": "medium",
+                "latency_ms": 3991,
+                "input_tokens": 7048,
+                "output_tokens": 894
+              }
+            ]
+          }
+        },
+        "created_at": "2026-12-05T01:37:56.895639+05:30"
+      }
+    }
+  ],
+  "consoleLog": []
+}

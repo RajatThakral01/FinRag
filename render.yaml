@@ -1,0 +1,56 @@
+# Render Blueprint: one web service (API + web app + ingestion worker) and Postgres (pgvector).
+# New → Blueprint → pick this repo. Then set ANTHROPIC_API_KEY, SEC_USER_AGENT and
+# ADMIN_EMAILS in the dashboard (marked sync: false below) and register with an admin email.
+databases:
+  - name: finrag-db
+    databaseName: finrag
+    user: finrag
+    plan: basic-256mb
+    postgresMajorVersion: "17"
+
+envVarGroups:
+  - name: finrag-shared
+    envVars:
+      - key: ENVIRONMENT
+        value: production
+      - key: SECRET_KEY
+        generateValue: true
+      - key: ANTHROPIC_API_KEY
+        sync: false
+      - key: SEC_USER_AGENT
+        sync: false
+      - key: ADMIN_EMAILS
+        sync: false
+      - key: ALERT_WEBHOOK_URL
+        sync: false
+      - key: DAILY_BUDGET_USD
+        value: "5"
+      - key: CORS_ORIGINS
+        value: "[]"
+      - key: FORWARDED_ALLOW_IPS # the service is reachable only through Render's proxy
+        value: "*"
+
+services:
+  - type: web
+    name: finrag
+    runtime: docker
+    plan: standard # 2 GB RAM: the embedding model and reranker need ~1.2 GB
+    dockerfilePath: ./Dockerfile
+    dockerCommand: /entrypoint.sh api
+    healthCheckPath: /ready
+    disk:
+      name: finrag-data
+      mountPath: /data
+      sizeGB: 5
+    envVars:
+      - fromGroup: finrag-shared
+      - key: DATABASE_URL
+        fromDatabase:
+          name: finrag-db
+          property: connectionString
+      # The ingestion worker runs inside the web service (one instance, lowest cost). For heavy
+      # ingestion, add a `type: worker` service with dockerCommand `/entrypoint.sh worker`, the
+      # same env vars, and set this to "false" — uploads are stored in Postgres, so no shared
+      # disk is needed.
+      - key: WORKER_IN_PROCESS
+        value: "true"

@@ -1,0 +1,2263 @@
+{
+  "meta": {
+    "timestamp": "2026-12-05 00:42 UTC",
+    "model": "claude-haiku-5-5",
+    "rerank": true,
+    "golden": "/Users/rajatthakral/Desktop/RAG_Project/backend/evals/golden.jsonl",
+    "repeat": 3,
+    "filters": {
+      "ids": [
+        "metric-nvda-operating_income",
+        "metric-aapl-net_income"
+      ],
+      "types": null,
+      "limit": null
+    }
+  },
+  "summary": {
+    "passed": 6,
+    "total": 6,
+    "by_type": {
+      "metric": {
+        "passed": 6,
+        "total": 6
+      }
+    },
+    "grounded_answers": 6,
+    "fully_verified": 6,
+    "with_citations": 6,
+    "false_refusals": 0,
+    "errors": 0,
+    "latency_p50_ms": 5437.0,
+    "latency_p95_ms": 7033,
+    "cost_total_usd": 0.0085,
+    "cost_per_query_usd": 0.00141,
+    "llm_calls": 13
+  },
+  "cases": [
+    {
+      "id": "metric-aapl-net_income",
+      "type": "metric",
+      "question": "What was Apple's net income in fiscal 2024?",
+      "resolved_question": "What was Apple's net income in fiscal 2024?",
+      "answer": "Apple's net income for fiscal 2024 (year ended September 28, 2024) was $93,736 million[1], which is about $93.7 billion. The consolidated statement of operations reports the same figure, $93,736[2] million, for the year ended September 28, 2024.\n\nFor context, the prior year (fiscal 2023, ended September 30, 2023) was $96,995 million. The MD&A attributes the higher 2024 effective tax rate primarily to a one-time income tax charge of $10.2 billion, net, related to the State Aid Decision[3].",
+      "answer_source": "generated",
+      "route": "retrieve",
+      "tickers": [
+        "AAPL"
+      ],
+      "verification_status": "verified",
+      "unverified_figures": [],
+      "citations": 3,
+      "computations": 0,
+      "cache_hit": true,
+      "warning": null,
+      "usage": {
+        "llm_calls": 2,
+        "input_tokens": 9524,
+        "output_tokens": 538,
+        "cost_usd": 0.001221
+      },
+      "latency_ms": 7033,
+      "refused": false,
+      "figures": [
+        {
+          "value": 93736000000,
+          "unit": "usd",
+          "found": true,
+          "via": "expected"
+        }
+      ],
+      "passed": true,
+      "turns_full": [
+        {
+          "raw_question": "What was Apple's net income in fiscal 2024?",
+          "response": {
+            "raw_question": "What was Apple's net income in fiscal 2024?",
+            "resolved_question": "What was Apple's net income in fiscal 2024?",
+            "question_was_resolved": false,
+            "final_answer": "Apple's net income for fiscal 2024 (year ended September 28, 2024) was $93,736 million[1], which is about $93.7 billion. The consolidated statement of operations reports the same figure, $93,736[2] million, for the year ended September 28, 2024.\n\nFor context, the prior year (fiscal 2023, ended September 30, 2023) was $96,995 million. The MD&A attributes the higher 2024 effective tax rate primarily to a one-time income tax charge of $10.2 billion, net, related to the State Aid Decision[3].",
+            "answer_source": "generated",
+            "error_message": null,
+            "cache_hit": true,
+            "route": "retrieve",
+            "tickers": [
+              "AAPL"
+            ],
+            "plan": {
+              "route": "retrieve",
+              "tickers": [
+                "AAPL"
+              ],
+              "unindexed_companies": [],
+              "fiscal_years": [
+                2024
+              ],
+              "metric_category": "net_income",
+              "search_queries": [
+                "consolidated statements of operations net income",
+                "Apple net income fiscal 2024"
+              ],
+              "out_of_scope_reason": ""
+            },
+            "confidence": "high",
+            "citations": [
+              {
+                "n": 1,
+                "chunk_id": "xbrl-AAPL-2023-2024",
+                "company": "Apple Inc.",
+                "ticker": "AAPL",
+                "fiscal_year": 2024,
+                "section_name": "SEC XBRL financial data",
+                "table_name": "Financial data (XBRL)",
+                "chunk_type": "xbrl",
+                "source_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=AAPL&type=10-K",
+                "period_end": "2024-09-28",
+                "quotes": [
+                  "Apple Inc. (AAPL) \u00b7 SEC XBRL financial data \u00b7 as reported in 10-K filings\n| Metric | FY2023 (ended 2023-09-30) | FY2024 (ended 2024-09-28) |\n|---|---|---|\n| Revenue | $383,285 million | $391,035 million |\n| Cost of revenue | $214,137 million | $210,352 million |\n| Gross profit | $169,148 million | $180,683 million |\n| Research and development | $29,915 million | $31,370 million |\n| Selling, general and administrative | $24,932 million | $26,097 million |\n| Operating income | $114,301 million | $123,216 million |\n| Net income | $96,995 million | $93,736 million |\n| Diluted EPS (split-adjusted) | $6.13 | $6.08 |\n| Operating cash flow | $110,543 million | $118,254 million |\n| Capital expenditures | $10,959 million | $9,447 million |\n| Total assets | $352,583 million | $364,980 million |\n| Total liabilities | $290,437 million | $308,030 million |\n| Stockholders' equity | $62,146 million | $56,950 million |\n| Cash and cash equivalents | $29,965 million | $29,943 million |\n| Long-term debt | $95,281 million | $85,750 million |\n| Diluted weighted-average shares (split-adjusted) | 15,813 million shares | 15,408 million shares |\n| Free cash flow (operating cash flow \u2212 capex) | $99,584 million | $108,807 million |"
+                ]
+              },
+              {
+                "n": 2,
+                "chunk_id": "0000320193-24-000123-0158",
+                "company": "Apple Inc.",
+                "ticker": "AAPL",
+                "fiscal_year": 2024,
+                "section_name": "Item 8. Financial Statements and Supplementary Data",
+                "table_name": "CONSOLIDATED STATEMENTS OF OPERATIONS",
+                "chunk_type": "table",
+                "source_url": "https://www.sec.gov/Archives/edgar/data/320193/000032019324000123/aapl-20240928.htm",
+                "period_end": "2024-09-28",
+                "quotes": [
+                  "Financial Statements and Supplementary Data \u00b7 CONSOLIDATED STATEMENTS OF OPERATIONS \u00b7 in millions\n|  |  |  | Years ended |\n|---|---|---|---|\n|  | September 28, 2024 | September 30, 2023 | September 24, 2022 |\n| Net sales: |  |  |  |\n| Products | $294,866 | $298,085 | $316,199 |\n| Services | 96,169 | 85,200 | 78,129 |\n| Total net sales | 391,035 | 383,285 | 394,328 |\n| Cost of sales: |  |  |  |\n| Products | 185,233 | 189,282 | 201,471 |\n| Services | 25,119 | 24,855 | 22,075 |\n| Total cost of sales | 210,352 | 214,137 | 223,546 |\n| Gross margin | 180,683 | 169,148 | 170,782 |\n| Operating expenses: |  |  |  |\n| Research and development | 31,370 | 29,915 | 26,251 |\n| Selling, general and administrative | 26,097 | 24,932 | 25,094 |\n| Total operating expenses | 57,467 | 54,847 | 51,345 |\n| Operating income | 123,216 | 114,301 | 119,437 |\n| Other income/(expense), net | 269 | (565) | (334) |\n| Income before provision for income taxes | 123,485 | 113,736 | 119,103 |\n| Provision for income taxes | 29,749 | 16,741 | 19,300 |\n| Net income | $93,736 | $96,995 | $99,803 |\n| Earnings per share: |  |  |  |\n| Basic | $6.11 | $6.16 | $6.15 |\n| Diluted | $6.08 | $6.13 | $6.11 |\n| Shares used in computing earnings per share: |  |  |  |\n| Basic | 15,343,783 | 15,744,231 | 16,215,963 |\n| Diluted | 15,408,095 | 15,812,547 | 16,325,819 |"
+                ]
+              },
+              {
+                "n": 3,
+                "chunk_id": "0000320193-24-000123-0137",
+                "company": "Apple Inc.",
+                "ticker": "AAPL",
+                "fiscal_year": 2024,
+                "section_name": "Item 7. Management's Discussion and Analysis",
+                "table_name": "",
+                "chunk_type": "prose",
+                "source_url": "https://www.sec.gov/Archives/edgar/data/320193/000032019324000123/aapl-20240928.htm",
+                "period_end": "2024-09-28",
+                "quotes": [
+                  "Management's Discussion and Analysis \u00b7 Provision for Income Taxes\nThe Company's effective tax rate for 2024 was higher than the statutory federal income tax rate due primarily to a one-time income tax charge of $10.2 billion, net, related to the State Aid Decision (refer to Note 7, \u201cIncome Taxes\u201d in the Notes to Consolidated Financial Statements in Part II, Item 8 of this Form 10-K) and state income taxes, partially offset by a lower effective tax rate on foreign earnings, the impact of the U.S. federal R&D credit, and tax benefits from share-based compensation."
+                ]
+              }
+            ],
+            "computations": [],
+            "verification": {
+              "status": "verified",
+              "total": 5,
+              "verified": 5,
+              "computed": 0,
+              "unverified": 0,
+              "figures": [
+                {
+                  "text": "$93,736 million",
+                  "kind": "amount",
+                  "value": 93736000000.0,
+                  "tolerance": 505000.0,
+                  "status": "verified",
+                  "source": "xbrl-AAPL-2023-2024"
+                },
+                {
+                  "text": "$93.7 billion",
+                  "kind": "amount",
+                  "value": 93700000000.0,
+                  "tolerance": 50500000.0,
+                  "status": "verified",
+                  "source": "xbrl-AAPL-2023-2024"
+                },
+                {
+                  "text": "$93,736 million",
+                  "kind": "amount",
+                  "value": 93736000000.0,
+                  "tolerance": 505000.0,
+                  "status": "verified",
+                  "source": "xbrl-AAPL-2023-2024"
+                },
+                {
+                  "text": "$96,995 million",
+                  "kind": "amount",
+                  "value": 96995000000.0,
+                  "tolerance": 505000.0,
+                  "status": "verified",
+                  "source": "xbrl-AAPL-2023-2024"
+                },
+                {
+                  "text": "$10.2 billion",
+                  "kind": "amount",
+                  "value": 10200000000.0,
+                  "tolerance": 50500000.0,
+                  "status": "verified",
+                  "source": "0000320193-24-000123-0137"
+                }
+              ]
+            },
+            "chart": null,
+            "suggested_tickers": [],
+            "usage": {
+              "llm_calls": 2,
+              "input_tokens": 9524,
+              "output_tokens": 538,
+              "cost_usd": 0.001221,
+              "llm_latency_ms": 4268,
+              "by_node": [
+                {
+                  "node": "plan",
+                  "effort": "low",
+                  "latency_ms": 1301,
+                  "input_tokens": 2007,
+                  "output_tokens": 102
+                },
+                {
+                  "node": "answer",
+                  "effort": "medium",
+                  "latency_ms": 2967,
+                  "input_tokens": 7517,
+                  "output_tokens": 436
+                }
+              ],
+              "latency_ms": 7032
+            }
+          },
+          "draft_answer": "Apple's net income for fiscal 2024 (year ended September 28, 2024) was $93,736 million[1], which is about $93.7 billion. The consolidated statement of operations reports the same figure, $93,736[2] million, for the year ended September 28, 2024.\n\nFor context, the prior year (fiscal 2023, ended September 30, 2023) was $96,995 million. The MD&A attributes the higher 2024 effective tax rate primarily to a one-time income tax charge of $10.2 billion, net, related to the State Aid Decision[3].",
+          "plan": {
+            "route": "retrieve",
+            "tickers": [
+              "AAPL"
+            ],
+            "unindexed_companies": [],
+            "fiscal_years": [
+              2024
+            ],
+            "metric_category": "net_income",
+            "search_queries": [
+              "consolidated statements of operations net income",
+              "Apple net income fiscal 2024"
+            ],
+            "out_of_scope_reason": ""
+          },
+          "repair_attempts": 0,
+          "chunks": [
+            {
+              "chunk_id": "xbrl-AAPL-2023-2024",
+              "company": "Apple Inc.",
+              "ticker": "AAPL",
+              "fiscal_year": 2024,
+              "section_name": "SEC XBRL financial data",
+              "item_number": "",
+              "chunk_type": "xbrl",
+              "table_name": "Financial data (XBRL)",
+              "source_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=AAPL&type=10-K",
+              "period_end": "2024-09-28",
+              "accession": "",
+              "text": "Apple Inc. (AAPL) \u00b7 SEC XBRL financial data \u00b7 as reported in 10-K filings\n| Metric | FY2023 (ended 2023-09-30) | FY2024 (ended 2024-09-28) |\n|---|---|---|\n| Revenue | $383,285 million | $391,035 million |\n| Cost of revenue | $214,137 million | $210,352 million |\n| Gross profit | $169,148 million | $180,683 million |\n| Research and development | $29,915 million | $31,370 million |\n| Selling, general and administrative | $24,932 million | $26,097 million |\n| Operating income | $114,301 million | $123,216 million |\n| Net income | $96,995 million | $93,736 million |\n| Diluted EPS (split-adjusted) | $6.13 | $6.08 |\n| Operating cash flow | $110,543 million | $118,254 million |\n| Capital expenditures | $10,959 million | $9,447 million |\n| Total assets | $352,583 million | $364,980 million |\n| Total liabilities | $290,437 million | $308,030 million |\n| Stockholders' equity | $62,146 million | $56,950 million |\n| Cash and cash equivalents | $29,965 million | $29,943 million |\n| Long-term debt | $95,281 million | $85,750 million |\n| Diluted weighted-average shares (split-adjusted) | 15,813 million shares | 15,408 million shares |\n| Free cash flow (operating cash flow \u2212 capex) | $99,584 million | $108,807 million |"
+            },
+            {
+              "chunk_id": "0000320193-24-000123-0160",
+              "company": "Apple Inc.",
+              "ticker": "AAPL",
+              "fiscal_year": 2024,
+              "section_name": "Item 8. Financial Statements and Supplementary Data",
+              "item_number": "8",
+              "chunk_type": "table",
+              "table_name": "CONSOLIDATED STATEMENTS OF COMPREHENSIVE INCOME",
+              "source_url": "https://www.sec.gov/Archives/edgar/data/320193/000032019324000123/aapl-20240928.htm",
+              "period_end": "2024-09-28",
+              "accession": "0000320193-24-000123",
+              "text": "Apple Inc. \u00b7 10-K FY2024 \u00b7 Item 8. Financial Statements and Supplementary Data \u00b7 CONSOLIDATED STATEMENTS OF COMPREHENSIVE INCOME \u00b7 in millions\n|  |  |  | Years ended |\n|---|---|---|---|\n|  | September 28, 2024 | September 30, 2023 | September 24, 2022 |\n| Net income | $93,736 | $96,995 | $99,803 |\n| Other comprehensive income/(loss): |  |  |  |\n| Change in foreign currency translation, net of tax | 395 | (765) | (1,511) |\n| Change in unrealized gains/losses on derivative instruments, net of tax: |  |  |  |\n| Change in fair value of derivative instruments | (832) | 323 | 3,212 |\n| Adjustment for net (gains)/losses realized and included in net income | (1,337) | (1,717) | (1,074) |\n| Total change in unrealized gains/losses on derivative instruments | (2,169) | (1,394) | 2,138 |\n| Change in unrealized gains/losses on marketable debt securities, net of tax: |  |  |  |\n| Change in fair value of marketable debt securities | 5,850 | 1,563 | (12,104) |\n| Adjustment for net (gains)/losses realized and included in net income | 204 | 253 | 205 |\n| Total change in unrealized gains/losses on marketable debt securities | 6,054 | 1,816 | (11,899) |\n| Total other comprehensive income/(loss) | 4,280 | (343) | (11,272) |\n| Total comprehensive income | $98,016 | $96,652 | $88,531 |"
+            },
+            {
+              "chunk_id": "0000320193-24-000123-0249",
+              "company": "Apple Inc.",
+              "ticker": "AAPL",
+              "fiscal_year": 2024,
+              "section_name": "Item 8. Financial Statements and Supplementary Data",
+              "item_number": "8",
+              "chunk_type": "table",
+              "table_name": "Note 13 \u2013 Segment Information and Geographic Data",
+              "source_url": "https://www.sec.gov/Archives/edgar/data/320193/000032019324000123/aapl-20240928.htm",
+              "period_end": "2024-09-28",
+              "accession": "0000320193-24-000123",
+              "text": "Apple Inc. \u00b7 10-K FY2024 \u00b7 Item 8. Financial Statements and Supplementary Data \u00b7 Note 13 \u2013 Segment Information and Geographic Data \u00b7 in millions\n|  | 2024 | 2023 | 2022 |\n|---|---|---|---|\n| Segment operating income | $162,044 | $150,888 | $152,895 |\n| Research and development expense | (31,370) | (29,915) | (26,251) |\n| Other corporate expenses, net (1) | (7,458) | (6,672) | (7,207) |\n| Total operating income | $123,216 | $114,301 | $119,437 |"
+            },
+            {
+              "chunk_id": "0000320193-24-000123-0211",
+              "company": "Apple Inc.",
+              "ticker": "AAPL",
+              "fiscal_year": 2024,
+              "section_name": "Item 8. Financial Statements and Supplementary Data",
+              "item_number": "8",
+              "chunk_type": "prose",
+              "table_name": "",
+              "source_url": "https://www.sec.gov/Archives/edgar/data/320193/000032019324000123/aapl-20240928.htm",
+              "period_end": "2024-09-28",
+              "accession": "0000320193-24-000123",
+              "text": "Apple Inc. \u00b7 10-K FY2024 \u00b7 Item 8. Financial Statements and Supplementary Data \u00b7 Provision for Income Taxes and Effective Tax Rate\nForeign pretax earnings were $77.3 billion, $72.9 billion and $71.3 billion in 2024, 2023 and 2022, respectively.\n\nA reconciliation of the provision for income taxes to the amount computed by applying the statutory federal income tax rate (21% in 2024, 2023 and 2022) to income before provision for income taxes for 2024, 2023 and 2022, is as follows (dollars in millions):"
+            },
+            {
+              "chunk_id": "0000320193-24-000123-0183",
+              "company": "Apple Inc.",
+              "ticker": "AAPL",
+              "fiscal_year": 2024,
+              "section_name": "Item 8. Financial Statements and Supplementary Data",
+              "item_number": "8",
+              "chunk_type": "prose",
+              "table_name": "",
+              "source_url": "https://www.sec.gov/Archives/edgar/data/320193/000032019324000123/aapl-20240928.htm",
+              "period_end": "2024-09-28",
+              "accession": "0000320193-24-000123",
+              "text": "Apple Inc. \u00b7 10-K FY2024 \u00b7 Item 8. Financial Statements and Supplementary Data \u00b7 Note 2 \u2013 Revenue\n(1)Services net sales include amortization of the deferred value of services bundled in the sales price of certain products.\n\nTotal net sales include $7.7 billion of revenue recognized in 2024 that was included in deferred revenue as of September 30, 2023, $8.2 billion of revenue recognized in 2023 that was included in deferred revenue as of September 24, 2022, and $7.5 billion of revenue recognized in 2022 that was included in deferred revenue as of September 25, 2021.\n\nThe Company's proportion of net sales by disaggregated revenue source was generally consistent for each reportable segment in Note 13, \u201cSegment Information and Geographic Data\u201d for 2024, 2023 and 2022, except in Greater China, where iPhone revenue represented a moderately higher proportion of net sales.\n\nAs of September 28, 2024 and September 30, 2023, the Company had total deferred revenue of $12.8 billion and $12.1 billion, respectively. As of September 28, 2024, the Company expects 64% of total deferred revenue to be realized in less than a year, 25% within one-to-two years, 9% within two-to-three years and 2% in greater than three years."
+            },
+            {
+              "chunk_id": "0000320193-24-000123-0158",
+              "company": "Apple Inc.",
+              "ticker": "AAPL",
+              "fiscal_year": 2024,
+              "section_name": "Item 8. Financial Statements and Supplementary Data",
+              "item_number": "8",
+              "chunk_type": "table",
+              "table_name": "CONSOLIDATED STATEMENTS OF OPERATIONS",
+              "source_url": "https://www.sec.gov/Archives/edgar/data/320193/000032019324000123/aapl-20240928.htm",
+              "period_end": "2024-09-28",
+              "accession": "0000320193-24-000123",
+              "text": "Apple Inc. \u00b7 10-K FY2024 \u00b7 Item 8. Financial Statements and Supplementary Data \u00b7 CONSOLIDATED STATEMENTS OF OPERATIONS \u00b7 in millions\n|  |  |  | Years ended |\n|---|---|---|---|\n|  | September 28, 2024 | September 30, 2023 | September 24, 2022 |\n| Net sales: |  |  |  |\n| Products | $294,866 | $298,085 | $316,199 |\n| Services | 96,169 | 85,200 | 78,129 |\n| Total net sales | 391,035 | 383,285 | 394,328 |\n| Cost of sales: |  |  |  |\n| Products | 185,233 | 189,282 | 201,471 |\n| Services | 25,119 | 24,855 | 22,075 |\n| Total cost of sales | 210,352 | 214,137 | 223,546 |\n| Gross margin | 180,683 | 169,148 | 170,782 |\n| Operating expenses: |  |  |  |\n| Research and development | 31,370 | 29,915 | 26,251 |\n| Selling, general and administrative | 26,097 | 24,932 | 25,094 |\n| Total operating expenses | 57,467 | 54,847 | 51,345 |\n| Operating income | 123,216 | 114,301 | 119,437 |\n| Other income/(expense), net | 269 | (565) | (334) |\n| Income before provision for income taxes | 123,485 | 113,736 | 119,103 |\n| Provision for income taxes | 29,749 | 16,741 | 19,300 |\n| Net income | $93,736 | $96,995 | $99,803 |\n| Earnings per share: |  |  |  |\n| Basic | $6.11 | $6.16 | $6.15 |\n| Diluted | $6.08 | $6.13 | $6.11 |\n| Shares used in computing earnings per share: |  |  |  |\n| Basic | 15,343,783 | 15,744,231 | 16,215,963 |\n| Diluted | 15,408,095 | 15,812,547 | 16,325,819 |"
+            },
+            {
+              "chunk_id": "0000320193-24-000123-0137",
+              "company": "Apple Inc.",
+              "ticker": "AAPL",
+              "fiscal_year": 2024,
+              "section_name": "Item 7. Management's Discussion and Analysis",
+              "item_number": "7",
+              "chunk_type": "prose",
+              "table_name": "",
+              "source_url": "https://www.sec.gov/Archives/edgar/data/320193/000032019324000123/aapl-20240928.htm",
+              "period_end": "2024-09-28",
+              "accession": "0000320193-24-000123",
+              "text": "Apple Inc. \u00b7 10-K FY2024 \u00b7 Item 7. Management's Discussion and Analysis \u00b7 Provision for Income Taxes\nThe Company's effective tax rate for 2024 was higher than the statutory federal income tax rate due primarily to a one-time income tax charge of $10.2 billion, net, related to the State Aid Decision (refer to Note 7, \u201cIncome Taxes\u201d in the Notes to Consolidated Financial Statements in Part II, Item 8 of this Form 10-K) and state income taxes, partially offset by a lower effective tax rate on foreign earnings, the impact of the U.S. federal R&D credit, and tax benefits from share-based compensation.\n\nThe Company's effective tax rate for 2024 was higher compared to 2023 due primarily to a one-time income tax charge of $10.2 billion, net, related to the State Aid Decision, a higher effective tax rate on foreign earnings and lower tax benefits from share-based compensation."
+            },
+            {
+              "chunk_id": "0000320193-24-000123-0166",
+              "company": "Apple Inc.",
+              "ticker": "AAPL",
+              "fiscal_year": 2024,
+              "section_name": "Item 8. Financial Statements and Supplementary Data",
+              "item_number": "8",
+              "chunk_type": "table",
+              "table_name": "CONSOLIDATED STATEMENTS OF CASH FLOWS",
+              "source_url": "https://www.sec.gov/Archives/edgar/data/320193/000032019324000123/aapl-20240928.htm",
+              "period_end": "2024-09-28",
+              "accession": "0000320193-24-000123",
+              "text": "Apple Inc. \u00b7 10-K FY2024 \u00b7 Item 8. Financial Statements and Supplementary Data \u00b7 CONSOLIDATED STATEMENTS OF CASH FLOWS \u00b7 in millions\n|  |  |  | Years ended |\n|---|---|---|---|\n|  | September 28, 2024 | September 30, 2023 | September 24, 2022 |\n| Cash, cash equivalents, and restricted cash and cash equivalents, beginning balances | $30,737 | $24,977 | $35,929 |\n| Operating activities: |  |  |  |\n| Net income | 93,736 | 96,995 | 99,803 |\n| Adjustments to reconcile net income to cash generated by operating activities: |  |  |  |\n| Depreciation and amortization | 11,445 | 11,519 | 11,104 |\n| Share-based compensation expense | 11,688 | 10,833 | 9,038 |\n| Other | (2,266) | (2,227) | 1,006 |\n| Changes in operating assets and liabilities: |  |  |  |\n| Accounts receivable, net | (3,788) | (1,688) | (1,823) |\n| Vendor non-trade receivables | (1,356) | 1,271 | (7,520) |\n| Inventories | (1,046) | (1,618) | 1,484 |\n| Other current and non-current assets | (11,731) | (5,684) | (6,499) |\n| Accounts payable | 6,020 | (1,889) | 9,448 |\n| Other current and non-current liabilities | 15,552 | 3,031 | 6,110 |\n| Cash generated by operating activities | 118,254 | 110,543 | 122,151 |\n| Investing activities: |  |  |  |\n| Purchases of marketable securities | (48,656) | (29,513) | (76,923) |\n| Proceeds from maturities of marketable securities | 51,211 | 39,686 | 29,917 |\n| Proceeds from sales of marketable securities | 11,135 | 5,828 | 37,446 |\n| Payments for acquisition of property, plant and equipment | (9,447) | (10,959) | (10,708) |\n| Other | (1,308) | (1,337) | (2,086) |\n| Cash generated by/(used in) investing activities | 2,935 | 3,705 | (22,354) |\n| Financing activities: |  |  |  |\n| Payments for taxes related to net share settlement of equity awards | (5,441) | (5,431) | (6,223) |\n| Payments for dividends and dividend equivalents | (15,234) | (15,025) | (14,841) |\n| Repurchases of common stock | (94,949) | (77,550) | (89,402) |\n| Proceeds from issuance of term debt, net | \u2014 | 5,228 | 5,465 |\n| Repayments of term debt | (9,958) | (11,151) | (9,543) |"
+            },
+            {
+              "chunk_id": "0000320193-24-000123-0167",
+              "company": "Apple Inc.",
+              "ticker": "AAPL",
+              "fiscal_year": 2024,
+              "section_name": "Item 8. Financial Statements and Supplementary Data",
+              "item_number": "8",
+              "chunk_type": "table",
+              "table_name": "CONSOLIDATED STATEMENTS OF CASH FLOWS",
+              "source_url": "https://www.sec.gov/Archives/edgar/data/320193/000032019324000123/aapl-20240928.htm",
+              "period_end": "2024-09-28",
+              "accession": "0000320193-24-000123",
+              "text": "Apple Inc. \u00b7 10-K FY2024 \u00b7 Item 8. Financial Statements and Supplementary Data \u00b7 CONSOLIDATED STATEMENTS OF CASH FLOWS \u00b7 in millions\n|  |  |  | Years ended |\n|---|---|---|---|\n|  | September 28, 2024 | September 30, 2023 | September 24, 2022 |\n| Proceeds from/(Repayments of) commercial paper, net | 3,960 | (3,978) | 3,955 |\n| Other | (361) | (581) | (160) |\n| Cash used in financing activities | (121,983) | (108,488) | (110,749) |\n| Increase/(Decrease) in cash, cash equivalents, and restricted cash and cash equivalents | (794) | 5,760 | (10,952) |\n| Cash, cash equivalents, and restricted cash and cash equivalents, ending balances | $29,943 | $30,737 | $24,977 |\n| Supplemental cash flow disclosure: |  |  |  |\n| Cash paid for income taxes, net | $26,102 | $18,679 | $19,573 |"
+            }
+          ]
+        }
+      ],
+      "case": {
+        "id": "metric-aapl-net_income",
+        "type": "metric",
+        "question": "What was Apple's net income in fiscal 2024?",
+        "tickers": [
+          "AAPL"
+        ],
+        "expected": [
+          {
+            "value": 93736000000,
+            "unit": "usd"
+          }
+        ],
+        "alternatives": [],
+        "evidence": {
+          "AAPL": [
+            "93,736"
+          ]
+        }
+      },
+      "run": 1
+    },
+    {
+      "id": "metric-nvda-operating_income",
+      "type": "metric",
+      "question": "What was NVIDIA's operating income in fiscal year 2024?",
+      "resolved_question": "What was NVIDIA's operating income in fiscal year 2024?",
+      "answer": "NVIDIA's operating income for fiscal year 2024 (ended January 28, 2024) was **$32,972 million (about $33.0 billion)**. Operating income rose from $4,224 million in fiscal 2023 (ended January 29, 2023), an increase of 681%.[1]\n\nOperating income was 54.1% of revenue in fiscal 2024, compared with 15.6% in fiscal 2023, according to the Results of Operations table in the FY2024 10-K MD&A[2].",
+      "answer_source": "generated",
+      "route": "retrieve",
+      "tickers": [
+        "NVDA"
+      ],
+      "verification_status": "verified",
+      "unverified_figures": [],
+      "citations": 2,
+      "computations": 0,
+      "cache_hit": true,
+      "warning": null,
+      "usage": {
+        "llm_calls": 2,
+        "input_tokens": 9786,
+        "output_tokens": 527,
+        "cost_usd": 0.001242
+      },
+      "latency_ms": 6849,
+      "refused": false,
+      "figures": [
+        {
+          "value": 32972000000,
+          "unit": "usd",
+          "found": true,
+          "via": "expected"
+        }
+      ],
+      "passed": true,
+      "turns_full": [
+        {
+          "raw_question": "What was NVIDIA's operating income in fiscal year 2024?",
+          "response": {
+            "raw_question": "What was NVIDIA's operating income in fiscal year 2024?",
+            "resolved_question": "What was NVIDIA's operating income in fiscal year 2024?",
+            "question_was_resolved": false,
+            "final_answer": "NVIDIA's operating income for fiscal year 2024 (ended January 28, 2024) was **$32,972 million (about $33.0 billion)**. Operating income rose from $4,224 million in fiscal 2023 (ended January 29, 2023), an increase of 681%.[1]\n\nOperating income was 54.1% of revenue in fiscal 2024, compared with 15.6% in fiscal 2023, according to the Results of Operations table in the FY2024 10-K MD&A[2].",
+            "answer_source": "generated",
+            "error_message": null,
+            "cache_hit": true,
+            "route": "retrieve",
+            "tickers": [
+              "NVDA"
+            ],
+            "plan": {
+              "route": "retrieve",
+              "tickers": [
+                "NVDA"
+              ],
+              "unindexed_companies": [],
+              "fiscal_years": [
+                2024
+              ],
+              "metric_category": "operating_income",
+              "search_queries": [
+                "consolidated statements of income income from operations",
+                "operating income total operating expenses"
+              ],
+              "out_of_scope_reason": ""
+            },
+            "confidence": "high",
+            "citations": [
+              {
+                "n": 1,
+                "chunk_id": "0001045810-24-000029-0176",
+                "company": "NVIDIA Corporation",
+                "ticker": "NVDA",
+                "fiscal_year": 2024,
+                "section_name": "Item 7. Management's Discussion and Analysis",
+                "table_name": "Fiscal Year 2024 Summary",
+                "chunk_type": "table",
+                "source_url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581024000029/nvda-20240128.htm",
+                "period_end": "2024-01-28",
+                "quotes": [
+                  "Management's Discussion and Analysis \u00b7 Fiscal Year 2024 Summary \u00b7 in millions\n|  |  |  | Year Ended |\n|---|---|---|---|\n|  | Jan 28, 2024 | Jan 29, 2023 | Change |\n|  |  |  | ($ in millions, except per share data) |\n| Revenue | $60,922 | $26,974 | Up 126% |\n| Gross margin | 72.7% | 56.9% | Up 15.8 pts |\n| Operating expenses | $11,329 | $11,132 | Up 2% |\n| Operating income | $32,972 | $4,224 | Up 681% |\n| Net income | $29,760 | $4,368 | Up 581% |\n| Net income per diluted share | $11.93 | $1.74 | Up 586% |"
+                ]
+              },
+              {
+                "n": 2,
+                "chunk_id": "0001045810-24-000029-0192",
+                "company": "NVIDIA Corporation",
+                "ticker": "NVDA",
+                "fiscal_year": 2024,
+                "section_name": "Item 7. Management's Discussion and Analysis",
+                "table_name": "Results of Operations",
+                "chunk_type": "table",
+                "source_url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581024000029/nvda-20240128.htm",
+                "period_end": "2024-01-28",
+                "quotes": [
+                  "Management's Discussion and Analysis \u00b7 Results of Operations\n|  |  | Year Ended |\n|---|---|---|\n|  | Jan 28, 2024 | Jan 29, 2023 |\n| Revenue | 100.0% | 100.0% |\n| Cost of revenue | 27.3 | 43.1 |\n| Gross profit | 72.7 | 56.9 |\n| Operating expenses |  |  |\n| Research and development | 14.2 | 27.2 |\n| Sales, general and administrative | 4.4 | 9.1 |\n| Acquisition termination cost | \u2014 | 5.0 |\n| Total operating expenses | 18.6 | 41.3 |\n| Operating income | 54.1 | 15.6 |\n| Interest income | 1.4 | 1.0 |\n| Interest expense | (0.4) | (1.0) |\n| Other, net | 0.4 | (0.1) |\n| Other income (expense), net | 1.4 | (0.1) |\n| Income before income tax | 55.5 | 15.5 |\n| Income tax expense (benefit) | 6.6 | (0.7) |\n| Net income | 48.9% | 16.2% |"
+                ]
+              }
+            ],
+            "computations": [],
+            "verification": {
+              "status": "verified",
+              "total": 6,
+              "verified": 6,
+              "computed": 0,
+              "unverified": 0,
+              "figures": [
+                {
+                  "text": "$32,972 million",
+                  "kind": "amount",
+                  "value": 32972000000.0,
+                  "tolerance": 505000.0,
+                  "status": "verified",
+                  "source": "xbrl-NVDA-2023-2024"
+                },
+                {
+                  "text": "$33.0 billion",
+                  "kind": "amount",
+                  "value": 33000000000.0,
+                  "tolerance": 50500000.0,
+                  "status": "verified",
+                  "source": "xbrl-NVDA-2023-2024"
+                },
+                {
+                  "text": "$4,224 million",
+                  "kind": "amount",
+                  "value": 4224000000.0,
+                  "tolerance": 505000.0,
+                  "status": "verified",
+                  "source": "xbrl-NVDA-2023-2024"
+                },
+                {
+                  "text": "681%",
+                  "kind": "percent",
+                  "value": 681.0,
+                  "tolerance": 0.505,
+                  "status": "verified",
+                  "source": "0001045810-24-000029-0176"
+                },
+                {
+                  "text": "54.1%",
+                  "kind": "percent",
+                  "value": 54.1,
+                  "tolerance": 0.0505,
+                  "status": "verified",
+                  "source": "0001045810-24-000029-0192"
+                },
+                {
+                  "text": "15.6%",
+                  "kind": "percent",
+                  "value": 15.6,
+                  "tolerance": 0.0505,
+                  "status": "verified",
+                  "source": "0001045810-24-000029-0192"
+                }
+              ]
+            },
+            "chart": null,
+            "suggested_tickers": [],
+            "usage": {
+              "llm_calls": 2,
+              "input_tokens": 9786,
+              "output_tokens": 527,
+              "cost_usd": 0.001242,
+              "llm_latency_ms": 4091,
+              "by_node": [
+                {
+                  "node": "plan",
+                  "effort": "low",
+                  "latency_ms": 1297,
+                  "input_tokens": 2012,
+                  "output_tokens": 101
+                },
+                {
+                  "node": "answer",
+                  "effort": "medium",
+                  "latency_ms": 2794,
+                  "input_tokens": 7774,
+                  "output_tokens": 426
+                }
+              ],
+              "latency_ms": 6848
+            }
+          },
+          "draft_answer": "NVIDIA's operating income for fiscal year 2024 (ended January 28, 2024) was **$32,972 million (about $33.0 billion)**. Operating income rose from $4,224 million in fiscal 2023 (ended January 29, 2023), an increase of 681%.[1]\n\nOperating income was 54.1% of revenue in fiscal 2024, compared with 15.6% in fiscal 2023, according to the Results of Operations table in the FY2024 10-K MD&A[2].",
+          "plan": {
+            "route": "retrieve",
+            "tickers": [
+              "NVDA"
+            ],
+            "unindexed_companies": [],
+            "fiscal_years": [
+              2024
+            ],
+            "metric_category": "operating_income",
+            "search_queries": [
+              "consolidated statements of income income from operations",
+              "operating income total operating expenses"
+            ],
+            "out_of_scope_reason": ""
+          },
+          "repair_attempts": 0,
+          "chunks": [
+            {
+              "chunk_id": "xbrl-NVDA-2023-2024",
+              "company": "NVIDIA Corporation",
+              "ticker": "NVDA",
+              "fiscal_year": 2024,
+              "section_name": "SEC XBRL financial data",
+              "item_number": "",
+              "chunk_type": "xbrl",
+              "table_name": "Financial data (XBRL)",
+              "source_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=NVDA&type=10-K",
+              "period_end": "2024-01-28",
+              "accession": "",
+              "text": "NVIDIA Corporation (NVDA) \u00b7 SEC XBRL financial data \u00b7 as reported in 10-K filings\n| Metric | FY2023 (ended 2023-01-29) | FY2024 (ended 2024-01-28) |\n|---|---|---|\n| Revenue | $26,974 million | $60,922 million |\n| Cost of revenue | $11,618 million | $16,621 million |\n| Gross profit | $15,356 million | $44,301 million |\n| Research and development | $7,339 million | $8,675 million |\n| Selling, general and administrative | $2,440 million | $2,654 million |\n| Operating income | $4,224 million | $32,972 million |\n| Net income | $4,368 million | $29,760 million |\n| Diluted EPS (split-adjusted) | $0.174 | $1.193 |\n| Operating cash flow | $5,641 million | $28,090 million |\n| Capital expenditures | $1,833 million | $1,069 million |\n| Total assets | $41,182 million | $65,728 million |\n| Total liabilities | $19,081 million | $22,750 million |\n| Stockholders' equity | $22,101 million | $42,978 million |\n| Cash and cash equivalents | $3,389 million | $7,280 million |\n| Long-term debt | $9,703 million | $8,459 million |\n| Diluted weighted-average shares (split-adjusted) | 25,070 million shares | 24,940 million shares |\n| Free cash flow (operating cash flow \u2212 capex) | $3,808 million | $27,021 million |"
+            },
+            {
+              "chunk_id": "0001045810-24-000029-0192",
+              "company": "NVIDIA Corporation",
+              "ticker": "NVDA",
+              "fiscal_year": 2024,
+              "section_name": "Item 7. Management's Discussion and Analysis",
+              "item_number": "7",
+              "chunk_type": "table",
+              "table_name": "Results of Operations",
+              "source_url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581024000029/nvda-20240128.htm",
+              "period_end": "2024-01-28",
+              "accession": "0001045810-24-000029",
+              "text": "NVIDIA Corporation \u00b7 10-K FY2024 \u00b7 Item 7. Management's Discussion and Analysis \u00b7 Results of Operations\n|  |  | Year Ended |\n|---|---|---|\n|  | Jan 28, 2024 | Jan 29, 2023 |\n| Revenue | 100.0% | 100.0% |\n| Cost of revenue | 27.3 | 43.1 |\n| Gross profit | 72.7 | 56.9 |\n| Operating expenses |  |  |\n| Research and development | 14.2 | 27.2 |\n| Sales, general and administrative | 4.4 | 9.1 |\n| Acquisition termination cost | \u2014 | 5.0 |\n| Total operating expenses | 18.6 | 41.3 |\n| Operating income | 54.1 | 15.6 |\n| Interest income | 1.4 | 1.0 |\n| Interest expense | (0.4) | (1.0) |\n| Other, net | 0.4 | (0.1) |\n| Other income (expense), net | 1.4 | (0.1) |\n| Income before income tax | 55.5 | 15.5 |\n| Income tax expense (benefit) | 6.6 | (0.7) |\n| Net income | 48.9% | 16.2% |"
+            },
+            {
+              "chunk_id": "0001045810-24-000029-0382",
+              "company": "NVIDIA Corporation",
+              "ticker": "NVDA",
+              "fiscal_year": 2024,
+              "section_name": "Item 8. Financial Statements and Supplementary Data",
+              "item_number": "8",
+              "chunk_type": "table",
+              "table_name": "Note 17 - Segment Information",
+              "source_url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581024000029/nvda-20240128.htm",
+              "period_end": "2024-01-28",
+              "accession": "0001045810-24-000029",
+              "text": "NVIDIA Corporation \u00b7 10-K FY2024 \u00b7 Item 8. Financial Statements and Supplementary Data \u00b7 Note 17 - Segment Information \u00b7 in millions\n|  | Compute & Networking | Graphics | All Other | Consolidated |\n|---|---|---|---|---|\n|  |  |  |  | (In millions) |\n| Year Ended Jan 28, 2024: |  |  |  |  |\n| Revenue | $47,405 | $13,517 | $\u2014 | $60,922 |\n| Operating income (loss) | $32,016 | $5,846 | $(4,890) | $32,972 |\n| Year Ended Jan 29, 2023: |  |  |  |  |\n| Revenue | $15,068 | $11,906 | $\u2014 | $26,974 |\n| Operating income (loss) | $5,083 | $4,552 | $(5,411) | $4,224 |\n| Year Ended Jan 30, 2022: |  |  |  |  |\n| Revenue | $11,046 | $15,868 | $\u2014 | $26,914 |\n| Operating income (loss) | $4,598 | $8,492 | $(3,049) | $10,041 |"
+            },
+            {
+              "chunk_id": "0001045810-24-000029-0195",
+              "company": "NVIDIA Corporation",
+              "ticker": "NVDA",
+              "fiscal_year": 2024,
+              "section_name": "Item 7. Management's Discussion and Analysis",
+              "item_number": "7",
+              "chunk_type": "prose",
+              "table_name": "",
+              "source_url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581024000029/nvda-20240128.htm",
+              "period_end": "2024-01-28",
+              "accession": "0001045810-24-000029",
+              "text": "NVIDIA Corporation \u00b7 10-K FY2024 \u00b7 Item 7. Management's Discussion and Analysis \u00b7 Operating Income by Reportable Segments\nCompute & Networking revenue \u2013 The year-on-year increase was due to higher Data Center revenue. Compute grew 266% due to higher shipments of the NVIDIA Hopper GPU computing platform for the training and inference of LLMs, recommendation engines and generative AI applications. Networking was up 133% due to higher shipments of InfiniBand.\n\nGraphics revenue \u2013 The year-on-year increase was led by growth in Gaming of 15% driven by higher sell-in to partners following the normalization of channel inventory levels.\n\nReportable segment operating income \u2013 The year-on-year increase in Compute & Networking and Graphics operating income was driven by higher revenue.\n\nAll Other operating loss - The year-on-year decrease was due to the $1.4 billion Arm acquisition termination cost in fiscal year 2023, partially offset by a $839 million increase in stock-based compensation expense in fiscal year 2024."
+            },
+            {
+              "chunk_id": "0001045810-24-000029-0249",
+              "company": "NVIDIA Corporation",
+              "ticker": "NVDA",
+              "fiscal_year": 2024,
+              "section_name": "Item 8. Financial Statements and Supplementary Data",
+              "item_number": "8",
+              "chunk_type": "table",
+              "table_name": "Consolidated Statements of Income",
+              "source_url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581024000029/nvda-20240128.htm",
+              "period_end": "2024-01-28",
+              "accession": "0001045810-24-000029",
+              "text": "NVIDIA Corporation \u00b7 10-K FY2024 \u00b7 Item 8. Financial Statements and Supplementary Data \u00b7 Consolidated Statements of Income \u00b7 in millions\n|  |  |  | Year Ended |\n|---|---|---|---|\n|  | Jan 28, 2024 | Jan 29, 2023 | Jan 30, 2022 |\n| Revenue | $60,922 | $26,974 | $26,914 |\n| Cost of revenue | 16,621 | 11,618 | 9,439 |\n| Gross profit | 44,301 | 15,356 | 17,475 |\n| Operating expenses |  |  |  |\n| Research and development | 8,675 | 7,339 | 5,268 |\n| Sales, general and administrative | 2,654 | 2,440 | 2,166 |\n| Acquisition termination cost | \u2014 | 1,353 | \u2014 |\n| Total operating expenses | 11,329 | 11,132 | 7,434 |\n| Operating income | 32,972 | 4,224 | 10,041 |\n| Interest income | 866 | 267 | 29 |\n| Interest expense | (257) | (262) | (236) |\n| Other, net | 237 | (48) | 107 |\n| Other income (expense), net | 846 | (43) | (100) |\n| Income before income tax | 33,818 | 4,181 | 9,941 |\n| Income tax expense (benefit) | 4,058 | (187) | 189 |\n| Net income | $29,760 | $4,368 | $9,752 |\n| Net income per share: |  |  |  |\n| Basic | $12.05 | $1.76 | $3.91 |\n| Diluted | $11.93 | $1.74 | $3.85 |\n| Weighted average shares used in per share computation: |  |  |  |\n| Basic | 2,469 | 2,487 | 2,496 |\n| Diluted | 2,494 | 2,507 | 2,535 |"
+            },
+            {
+              "chunk_id": "0001045810-24-000029-0257",
+              "company": "NVIDIA Corporation",
+              "ticker": "NVDA",
+              "fiscal_year": 2024,
+              "section_name": "Item 8. Financial Statements and Supplementary Data",
+              "item_number": "8",
+              "chunk_type": "table",
+              "table_name": "Consolidated Statements of Cash Flows",
+              "source_url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581024000029/nvda-20240128.htm",
+              "period_end": "2024-01-28",
+              "accession": "0001045810-24-000029",
+              "text": "NVIDIA Corporation \u00b7 10-K FY2024 \u00b7 Item 8. Financial Statements and Supplementary Data \u00b7 Consolidated Statements of Cash Flows \u00b7 in millions\n|  |  |  | Year Ended |\n|---|---|---|---|\n|  | Jan 28, 2024 | Jan 29, 2023 | Jan 30, 2022 |\n| Cash flows from operating activities: |  |  |  |\n| Net income | $29,760 | $4,368 | $9,752 |\n| Adjustments to reconcile net income to net cash provided by operating activities: |  |  |  |\n| Stock-based compensation expense | 3,549 | 2,709 | 2,004 |\n| Depreciation and amortization | 1,508 | 1,544 | 1,174 |\n| Deferred income taxes | (2,489) | (2,164) | (406) |\n| (Gains) losses on investments in non-affiliated entities, net | (238) | 45 | (100) |\n| Acquisition termination cost | \u2014 | 1,353 | \u2014 |\n| Other | (278) | (7) | 47 |\n| Changes in operating assets and liabilities, net of acquisitions: |  |  |  |\n| Accounts receivable | (6,172) | 822 | (2,215) |\n| Inventories | (98) | (2,554) | (774) |\n| Prepaid expenses and other assets | (1,522) | (1,517) | (1,715) |\n| Accounts payable | 1,531 | (551) | 568 |\n| Accrued and other current liabilities | 2,025 | 1,341 | 581 |\n| Other long-term liabilities | 514 | 252 | 192 |\n| Net cash provided by operating activities | 28,090 | 5,641 | 9,108 |\n| Cash flows from investing activities: |  |  |  |\n| Proceeds from maturities of marketable securities | 9,732 | 19,425 | 15,197 |\n| Proceeds from sales of marketable securities | 50 | 1,806 | 1,023 |\n| Purchases of marketable securities | (18,211) | (11,897) | (24,787) |\n| Purchases related to property and equipment and intangible assets | (1,069) | (1,833) | (976) |\n| Acquisitions, net of cash acquired | (83) | (49) | (263) |\n| Investments in non-affiliated entities and other, net | (985) | (77) | (24) |\n| Net cash provided by (used in) investing activities | (10,566) | 7,375 | (9,830) |\n| Cash flows from financing activities: |  |  |  |\n| Proceeds related to employee stock plans | 403 | 355 | 281 |\n| Payments related to repurchases of common stock | (9,533) | (10,039) | \u2014 |\n| Payments related to tax on restricted stock units | (2,783) | (1,475) | (1,904) |\n| Repayment of debt | (1,250) | \u2014 | (1,000) |\n| Dividends paid | (395) | (398) | (399) |"
+            },
+            {
+              "chunk_id": "0001045810-24-000029-0203",
+              "company": "NVIDIA Corporation",
+              "ticker": "NVDA",
+              "fiscal_year": 2024,
+              "section_name": "Item 7. Management's Discussion and Analysis",
+              "item_number": "7",
+              "chunk_type": "prose",
+              "table_name": "",
+              "source_url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581024000029/nvda-20240128.htm",
+              "period_end": "2024-01-28",
+              "accession": "0001045810-24-000029",
+              "text": "NVIDIA Corporation \u00b7 10-K FY2024 \u00b7 Item 7. Management's Discussion and Analysis \u00b7 Income Taxes\nWe recognized income tax expense of $4.1 billion for fiscal year 2024 and income tax benefit of $187 million for fiscal year 2023. Income tax as a percentage of income before income tax was an expense of 12.0% for fiscal year 2024 and a benefit of 4.5% for fiscal year 2023.\n\nDuring the third quarter of fiscal year 2024, the Internal Revenue Service, or IRS, audit of our federal income tax returns for fiscal years 2018 and 2019 was resolved. We recognized a non-cash net benefit of $145 million, related to this IRS audit resolution, for effectively settled positions. This benefit consists of a reduction in unrecognized tax benefits of $236 million and related accrued interest of $17 million, net of federal benefit, partially offset by additional cash tax payments and reductions in tax attribute carryforwards of $108 million.\n\nThe effective tax rate increased due to a decreased impact of tax benefits from the FDII deduction, stock-based compensation, and the U.S. federal research tax credit, relative to the increase in income before income tax. The increase in the effective tax rate was partially offset by a benefit due to the IRS audit resolution."
+            },
+            {
+              "chunk_id": "0001045810-24-000029-0176",
+              "company": "NVIDIA Corporation",
+              "ticker": "NVDA",
+              "fiscal_year": 2024,
+              "section_name": "Item 7. Management's Discussion and Analysis",
+              "item_number": "7",
+              "chunk_type": "table",
+              "table_name": "Fiscal Year 2024 Summary",
+              "source_url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581024000029/nvda-20240128.htm",
+              "period_end": "2024-01-28",
+              "accession": "0001045810-24-000029",
+              "text": "NVIDIA Corporation \u00b7 10-K FY2024 \u00b7 Item 7. Management's Discussion and Analysis \u00b7 Fiscal Year 2024 Summary \u00b7 in millions\n|  |  |  | Year Ended |\n|---|---|---|---|\n|  | Jan 28, 2024 | Jan 29, 2023 | Change |\n|  |  |  | ($ in millions, except per share data) |\n| Revenue | $60,922 | $26,974 | Up 126% |\n| Gross margin | 72.7% | 56.9% | Up 15.8 pts |\n| Operating expenses | $11,329 | $11,132 | Up 2% |\n| Operating income | $32,972 | $4,224 | Up 681% |\n| Net income | $29,760 | $4,368 | Up 581% |\n| Net income per diluted share | $11.93 | $1.74 | Up 586% |"
+            },
+            {
+              "chunk_id": "0001045810-24-000029-0251",
+              "company": "NVIDIA Corporation",
+              "ticker": "NVDA",
+              "fiscal_year": 2024,
+              "section_name": "Item 8. Financial Statements and Supplementary Data",
+              "item_number": "8",
+              "chunk_type": "table",
+              "table_name": "Consolidated Statements of Comprehensive Income",
+              "source_url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581024000029/nvda-20240128.htm",
+              "period_end": "2024-01-28",
+              "accession": "0001045810-24-000029",
+              "text": "NVIDIA Corporation \u00b7 10-K FY2024 \u00b7 Item 8. Financial Statements and Supplementary Data \u00b7 Consolidated Statements of Comprehensive Income \u00b7 in millions\n|  |  |  | Year Ended |\n|---|---|---|---|\n|  | Jan 28, 2024 | Jan 29, 2023 | Jan 30, 2022 |\n| Net income | $29,760 | $4,368 | $9,752 |\n| Other comprehensive income (loss), net of tax |  |  |  |\n| Available-for-sale securities: |  |  |  |\n| Net change in unrealized gain (loss) | 80 | (31) | (16) |\n| Reclassification adjustments for net realized gain included in net income | \u2014 | 1 | \u2014 |\n| Net change in unrealized gain (loss) | 80 | (30) | (16) |\n| Cash flow hedges: |  |  |  |\n| Net change in unrealized gain (loss) | 38 | 47 | (43) |\n| Reclassification adjustments for net realized gain (loss) included in net income | (48) | (49) | 29 |\n| Net change in unrealized loss | (10) | (2) | (14) |\n| Other comprehensive income (loss), net of tax | 70 | (32) | (30) |\n| Total comprehensive income | $29,830 | $4,336 | $9,722 |"
+            }
+          ]
+        }
+      ],
+      "case": {
+        "id": "metric-nvda-operating_income",
+        "type": "metric",
+        "question": "What was NVIDIA's operating income in fiscal year 2024?",
+        "tickers": [
+          "NVDA"
+        ],
+        "expected": [
+          {
+            "value": 32972000000,
+            "unit": "usd"
+          }
+        ],
+        "alternatives": [],
+        "evidence": {
+          "NVDA": [
+            "32,972"
+          ]
+        }
+      },
+      "run": 1
+    },
+    {
+      "id": "metric-aapl-net_income",
+      "type": "metric",
+      "question": "What was Apple's net income in fiscal 2024?",
+      "resolved_question": "What was Apple's net income in fiscal 2024?",
+      "answer": "Apple's net income for fiscal 2024 (year ended September 28, 2024) was $93,736 million[1] ($93.7 billion). The consolidated statement of operations reports the same figure: Net income $93,736[2].\n\nThe effective tax rate for 2024 was affected by a one-time charge. The Company's effective tax rate for 2024 was higher than the statutory federal income tax rate due primarily to a one-time income tax charge of $10.2 billion, net, related to the State Aid Decision[3].",
+      "answer_source": "generated",
+      "route": "retrieve",
+      "tickers": [
+        "AAPL"
+      ],
+      "verification_status": "verified",
+      "unverified_figures": [],
+      "citations": 3,
+      "computations": 0,
+      "cache_hit": true,
+      "warning": null,
+      "usage": {
+        "llm_calls": 2,
+        "input_tokens": 9524,
+        "output_tokens": 613,
+        "cost_usd": 0.001259
+      },
+      "latency_ms": 4420,
+      "refused": false,
+      "figures": [
+        {
+          "value": 93736000000,
+          "unit": "usd",
+          "found": true,
+          "via": "expected"
+        }
+      ],
+      "passed": true,
+      "turns_full": [
+        {
+          "raw_question": "What was Apple's net income in fiscal 2024?",
+          "response": {
+            "raw_question": "What was Apple's net income in fiscal 2024?",
+            "resolved_question": "What was Apple's net income in fiscal 2024?",
+            "question_was_resolved": false,
+            "final_answer": "Apple's net income for fiscal 2024 (year ended September 28, 2024) was $93,736 million[1] ($93.7 billion). The consolidated statement of operations reports the same figure: Net income $93,736[2].\n\nThe effective tax rate for 2024 was affected by a one-time charge. The Company's effective tax rate for 2024 was higher than the statutory federal income tax rate due primarily to a one-time income tax charge of $10.2 billion, net, related to the State Aid Decision[3].",
+            "answer_source": "generated",
+            "error_message": null,
+            "cache_hit": true,
+            "route": "retrieve",
+            "tickers": [
+              "AAPL"
+            ],
+            "plan": {
+              "route": "retrieve",
+              "tickers": [
+                "AAPL"
+              ],
+              "unindexed_companies": [],
+              "fiscal_years": [
+                2024
+              ],
+              "metric_category": "net_income",
+              "search_queries": [
+                "consolidated statements of operations net income",
+                "net income fiscal 2024 Apple"
+              ],
+              "out_of_scope_reason": ""
+            },
+            "confidence": "high",
+            "citations": [
+              {
+                "n": 1,
+                "chunk_id": "xbrl-AAPL-2023-2024",
+                "company": "Apple Inc.",
+                "ticker": "AAPL",
+                "fiscal_year": 2024,
+                "section_name": "SEC XBRL financial data",
+                "table_name": "Financial data (XBRL)",
+                "chunk_type": "xbrl",
+                "source_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=AAPL&type=10-K",
+                "period_end": "2024-09-28",
+                "quotes": [
+                  "Apple Inc. (AAPL) \u00b7 SEC XBRL financial data \u00b7 as reported in 10-K filings\n| Metric | FY2023 (ended 2023-09-30) | FY2024 (ended 2024-09-28) |\n|---|---|---|\n| Revenue | $383,285 million | $391,035 million |\n| Cost of revenue | $214,137 million | $210,352 million |\n| Gross profit | $169,148 million | $180,683 million |\n| Research and development | $29,915 million | $31,370 million |\n| Selling, general and administrative | $24,932 million | $26,097 million |\n| Operating income | $114,301 million | $123,216 million |\n| Net income | $96,995 million | $93,736 million |\n| Diluted EPS (split-adjusted) | $6.13 | $6.08 |\n| Operating cash flow | $110,543 million | $118,254 million |\n| Capital expenditures | $10,959 million | $9,447 million |\n| Total assets | $352,583 million | $364,980 million |\n| Total liabilities | $290,437 million | $308,030 million |\n| Stockholders' equity | $62,146 million | $56,950 million |\n| Cash and cash equivalents | $29,965 million | $29,943 million |\n| Long-term debt | $95,281 million | $85,750 million |\n| Diluted weighted-average shares (split-adjusted) | 15,813 million shares | 15,408 million shares |\n| Free cash flow (operating cash flow \u2212 capex) | $99,584 million | $108,807 million |"
+                ]
+              },
+              {
+                "n": 2,
+                "chunk_id": "0000320193-24-000123-0158",
+                "company": "Apple Inc.",
+                "ticker": "AAPL",
+                "fiscal_year": 2024,
+                "section_name": "Item 8. Financial Statements and Supplementary Data",
+                "table_name": "CONSOLIDATED STATEMENTS OF OPERATIONS",
+                "chunk_type": "table",
+                "source_url": "https://www.sec.gov/Archives/edgar/data/320193/000032019324000123/aapl-20240928.htm",
+                "period_end": "2024-09-28",
+                "quotes": [
+                  "Financial Statements and Supplementary Data \u00b7 CONSOLIDATED STATEMENTS OF OPERATIONS \u00b7 in millions\n|  |  |  | Years ended |\n|---|---|---|---|\n|  | September 28, 2024 | September 30, 2023 | September 24, 2022 |\n| Net sales: |  |  |  |\n| Products | $294,866 | $298,085 | $316,199 |\n| Services | 96,169 | 85,200 | 78,129 |\n| Total net sales | 391,035 | 383,285 | 394,328 |\n| Cost of sales: |  |  |  |\n| Products | 185,233 | 189,282 | 201,471 |\n| Services | 25,119 | 24,855 | 22,075 |\n| Total cost of sales | 210,352 | 214,137 | 223,546 |\n| Gross margin | 180,683 | 169,148 | 170,782 |\n| Operating expenses: |  |  |  |\n| Research and development | 31,370 | 29,915 | 26,251 |\n| Selling, general and administrative | 26,097 | 24,932 | 25,094 |\n| Total operating expenses | 57,467 | 54,847 | 51,345 |\n| Operating income | 123,216 | 114,301 | 119,437 |\n| Other income/(expense), net | 269 | (565) | (334) |\n| Income before provision for income taxes | 123,485 | 113,736 | 119,103 |\n| Provision for income taxes | 29,749 | 16,741 | 19,300 |\n| Net income | $93,736 | $96,995 | $99,803 |\n| Earnings per share: |  |  |  |\n| Basic | $6.11 | $6.16 | $6.15 |\n| Diluted | $6.08 | $6.13 | $6.11 |\n| Shares used in computing earnings per share: |  |  |  |\n| Basic | 15,343,783 | 15,744,231 | 16,215,963 |\n| Diluted | 15,408,095 | 15,812,547 | 16,325,819 |"
+                ]
+              },
+              {
+                "n": 3,
+                "chunk_id": "0000320193-24-000123-0137",
+                "company": "Apple Inc.",
+                "ticker": "AAPL",
+                "fiscal_year": 2024,
+                "section_name": "Item 7. Management's Discussion and Analysis",
+                "table_name": "",
+                "chunk_type": "prose",
+                "source_url": "https://www.sec.gov/Archives/edgar/data/320193/000032019324000123/aapl-20240928.htm",
+                "period_end": "2024-09-28",
+                "quotes": [
+                  "Management's Discussion and Analysis \u00b7 Provision for Income Taxes\nThe Company's effective tax rate for 2024 was higher than the statutory federal income tax rate due primarily to a one-time income tax charge of $10.2 billion, net, related to the State Aid Decision (refer to Note 7, \u201cIncome Taxes\u201d in the Notes to Consolidated Financial Statements in Part II, Item 8 of this Form 10-K) and state income taxes, partially offset by a lower effective tax rate on foreign earnings, the impact of the U.S. federal R&D credit, and tax benefits from share-based compensation."
+                ]
+              }
+            ],
+            "computations": [],
+            "verification": {
+              "status": "verified",
+              "total": 4,
+              "verified": 4,
+              "computed": 0,
+              "unverified": 0,
+              "figures": [
+                {
+                  "text": "$93,736 million",
+                  "kind": "amount",
+                  "value": 93736000000.0,
+                  "tolerance": 505000.0,
+                  "status": "verified",
+                  "source": "xbrl-AAPL-2023-2024"
+                },
+                {
+                  "text": "$93.7 billion",
+                  "kind": "amount",
+                  "value": 93700000000.0,
+                  "tolerance": 50500000.0,
+                  "status": "verified",
+                  "source": "xbrl-AAPL-2023-2024"
+                },
+                {
+                  "text": "$93,736",
+                  "kind": "amount",
+                  "value": 93736.0,
+                  "tolerance": 0.505,
+                  "status": "verified",
+                  "source": "xbrl-AAPL-2023-2024"
+                },
+                {
+                  "text": "$10.2 billion",
+                  "kind": "amount",
+                  "value": 10200000000.0,
+                  "tolerance": 50500000.0,
+                  "status": "verified",
+                  "source": "0000320193-24-000123-0137"
+                }
+              ]
+            },
+            "chart": null,
+            "suggested_tickers": [],
+            "usage": {
+              "llm_calls": 2,
+              "input_tokens": 9524,
+              "output_tokens": 613,
+              "cost_usd": 0.001259,
+              "llm_latency_ms": 4338,
+              "by_node": [
+                {
+                  "node": "plan",
+                  "effort": "low",
+                  "latency_ms": 1258,
+                  "input_tokens": 2007,
+                  "output_tokens": 103
+                },
+                {
+                  "node": "answer",
+                  "effort": "medium",
+                  "latency_ms": 3080,
+                  "input_tokens": 7517,
+                  "output_tokens": 510
+                }
+              ],
+              "latency_ms": 4420
+            }
+          },
+          "draft_answer": "Apple's net income for fiscal 2024 (year ended September 28, 2024) was $93,736 million[1] ($93.7 billion). The consolidated statement of operations reports the same figure: Net income $93,736[2].\n\nThe effective tax rate for 2024 was affected by a one-time charge. The Company's effective tax rate for 2024 was higher than the statutory federal income tax rate due primarily to a one-time income tax charge of $10.2 billion, net, related to the State Aid Decision[3].",
+          "plan": {
+            "route": "retrieve",
+            "tickers": [
+              "AAPL"
+            ],
+            "unindexed_companies": [],
+            "fiscal_years": [
+              2024
+            ],
+            "metric_category": "net_income",
+            "search_queries": [
+              "consolidated statements of operations net income",
+              "net income fiscal 2024 Apple"
+            ],
+            "out_of_scope_reason": ""
+          },
+          "repair_attempts": 0,
+          "chunks": [
+            {
+              "chunk_id": "xbrl-AAPL-2023-2024",
+              "company": "Apple Inc.",
+              "ticker": "AAPL",
+              "fiscal_year": 2024,
+              "section_name": "SEC XBRL financial data",
+              "item_number": "",
+              "chunk_type": "xbrl",
+              "table_name": "Financial data (XBRL)",
+              "source_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=AAPL&type=10-K",
+              "period_end": "2024-09-28",
+              "accession": "",
+              "text": "Apple Inc. (AAPL) \u00b7 SEC XBRL financial data \u00b7 as reported in 10-K filings\n| Metric | FY2023 (ended 2023-09-30) | FY2024 (ended 2024-09-28) |\n|---|---|---|\n| Revenue | $383,285 million | $391,035 million |\n| Cost of revenue | $214,137 million | $210,352 million |\n| Gross profit | $169,148 million | $180,683 million |\n| Research and development | $29,915 million | $31,370 million |\n| Selling, general and administrative | $24,932 million | $26,097 million |\n| Operating income | $114,301 million | $123,216 million |\n| Net income | $96,995 million | $93,736 million |\n| Diluted EPS (split-adjusted) | $6.13 | $6.08 |\n| Operating cash flow | $110,543 million | $118,254 million |\n| Capital expenditures | $10,959 million | $9,447 million |\n| Total assets | $352,583 million | $364,980 million |\n| Total liabilities | $290,437 million | $308,030 million |\n| Stockholders' equity | $62,146 million | $56,950 million |\n| Cash and cash equivalents | $29,965 million | $29,943 million |\n| Long-term debt | $95,281 million | $85,750 million |\n| Diluted weighted-average shares (split-adjusted) | 15,813 million shares | 15,408 million shares |\n| Free cash flow (operating cash flow \u2212 capex) | $99,584 million | $108,807 million |"
+            },
+            {
+              "chunk_id": "0000320193-24-000123-0160",
+              "company": "Apple Inc.",
+              "ticker": "AAPL",
+              "fiscal_year": 2024,
+              "section_name": "Item 8. Financial Statements and Supplementary Data",
+              "item_number": "8",
+              "chunk_type": "table",
+              "table_name": "CONSOLIDATED STATEMENTS OF COMPREHENSIVE INCOME",
+              "source_url": "https://www.sec.gov/Archives/edgar/data/320193/000032019324000123/aapl-20240928.htm",
+              "period_end": "2024-09-28",
+              "accession": "0000320193-24-000123",
+              "text": "Apple Inc. \u00b7 10-K FY2024 \u00b7 Item 8. Financial Statements and Supplementary Data \u00b7 CONSOLIDATED STATEMENTS OF COMPREHENSIVE INCOME \u00b7 in millions\n|  |  |  | Years ended |\n|---|---|---|---|\n|  | September 28, 2024 | September 30, 2023 | September 24, 2022 |\n| Net income | $93,736 | $96,995 | $99,803 |\n| Other comprehensive income/(loss): |  |  |  |\n| Change in foreign currency translation, net of tax | 395 | (765) | (1,511) |\n| Change in unrealized gains/losses on derivative instruments, net of tax: |  |  |  |\n| Change in fair value of derivative instruments | (832) | 323 | 3,212 |\n| Adjustment for net (gains)/losses realized and included in net income | (1,337) | (1,717) | (1,074) |\n| Total change in unrealized gains/losses on derivative instruments | (2,169) | (1,394) | 2,138 |\n| Change in unrealized gains/losses on marketable debt securities, net of tax: |  |  |  |\n| Change in fair value of marketable debt securities | 5,850 | 1,563 | (12,104) |\n| Adjustment for net (gains)/losses realized and included in net income | 204 | 253 | 205 |\n| Total change in unrealized gains/losses on marketable debt securities | 6,054 | 1,816 | (11,899) |\n| Total other comprehensive income/(loss) | 4,280 | (343) | (11,272) |\n| Total comprehensive income | $98,016 | $96,652 | $88,531 |"
+            },
+            {
+              "chunk_id": "0000320193-24-000123-0249",
+              "company": "Apple Inc.",
+              "ticker": "AAPL",
+              "fiscal_year": 2024,
+              "section_name": "Item 8. Financial Statements and Supplementary Data",
+              "item_number": "8",
+              "chunk_type": "table",
+              "table_name": "Note 13 \u2013 Segment Information and Geographic Data",
+              "source_url": "https://www.sec.gov/Archives/edgar/data/320193/000032019324000123/aapl-20240928.htm",
+              "period_end": "2024-09-28",
+              "accession": "0000320193-24-000123",
+              "text": "Apple Inc. \u00b7 10-K FY2024 \u00b7 Item 8. Financial Statements and Supplementary Data \u00b7 Note 13 \u2013 Segment Information and Geographic Data \u00b7 in millions\n|  | 2024 | 2023 | 2022 |\n|---|---|---|---|\n| Segment operating income | $162,044 | $150,888 | $152,895 |\n| Research and development expense | (31,370) | (29,915) | (26,251) |\n| Other corporate expenses, net (1) | (7,458) | (6,672) | (7,207) |\n| Total operating income | $123,216 | $114,301 | $119,437 |"
+            },
+            {
+              "chunk_id": "0000320193-24-000123-0211",
+              "company": "Apple Inc.",
+              "ticker": "AAPL",
+              "fiscal_year": 2024,
+              "section_name": "Item 8. Financial Statements and Supplementary Data",
+              "item_number": "8",
+              "chunk_type": "prose",
+              "table_name": "",
+              "source_url": "https://www.sec.gov/Archives/edgar/data/320193/000032019324000123/aapl-20240928.htm",
+              "period_end": "2024-09-28",
+              "accession": "0000320193-24-000123",
+              "text": "Apple Inc. \u00b7 10-K FY2024 \u00b7 Item 8. Financial Statements and Supplementary Data \u00b7 Provision for Income Taxes and Effective Tax Rate\nForeign pretax earnings were $77.3 billion, $72.9 billion and $71.3 billion in 2024, 2023 and 2022, respectively.\n\nA reconciliation of the provision for income taxes to the amount computed by applying the statutory federal income tax rate (21% in 2024, 2023 and 2022) to income before provision for income taxes for 2024, 2023 and 2022, is as follows (dollars in millions):"
+            },
+            {
+              "chunk_id": "0000320193-24-000123-0183",
+              "company": "Apple Inc.",
+              "ticker": "AAPL",
+              "fiscal_year": 2024,
+              "section_name": "Item 8. Financial Statements and Supplementary Data",
+              "item_number": "8",
+              "chunk_type": "prose",
+              "table_name": "",
+              "source_url": "https://www.sec.gov/Archives/edgar/data/320193/000032019324000123/aapl-20240928.htm",
+              "period_end": "2024-09-28",
+              "accession": "0000320193-24-000123",
+              "text": "Apple Inc. \u00b7 10-K FY2024 \u00b7 Item 8. Financial Statements and Supplementary Data \u00b7 Note 2 \u2013 Revenue\n(1)Services net sales include amortization of the deferred value of services bundled in the sales price of certain products.\n\nTotal net sales include $7.7 billion of revenue recognized in 2024 that was included in deferred revenue as of September 30, 2023, $8.2 billion of revenue recognized in 2023 that was included in deferred revenue as of September 24, 2022, and $7.5 billion of revenue recognized in 2022 that was included in deferred revenue as of September 25, 2021.\n\nThe Company's proportion of net sales by disaggregated revenue source was generally consistent for each reportable segment in Note 13, \u201cSegment Information and Geographic Data\u201d for 2024, 2023 and 2022, except in Greater China, where iPhone revenue represented a moderately higher proportion of net sales.\n\nAs of September 28, 2024 and September 30, 2023, the Company had total deferred revenue of $12.8 billion and $12.1 billion, respectively. As of September 28, 2024, the Company expects 64% of total deferred revenue to be realized in less than a year, 25% within one-to-two years, 9% within two-to-three years and 2% in greater than three years."
+            },
+            {
+              "chunk_id": "0000320193-24-000123-0158",
+              "company": "Apple Inc.",
+              "ticker": "AAPL",
+              "fiscal_year": 2024,
+              "section_name": "Item 8. Financial Statements and Supplementary Data",
+              "item_number": "8",
+              "chunk_type": "table",
+              "table_name": "CONSOLIDATED STATEMENTS OF OPERATIONS",
+              "source_url": "https://www.sec.gov/Archives/edgar/data/320193/000032019324000123/aapl-20240928.htm",
+              "period_end": "2024-09-28",
+              "accession": "0000320193-24-000123",
+              "text": "Apple Inc. \u00b7 10-K FY2024 \u00b7 Item 8. Financial Statements and Supplementary Data \u00b7 CONSOLIDATED STATEMENTS OF OPERATIONS \u00b7 in millions\n|  |  |  | Years ended |\n|---|---|---|---|\n|  | September 28, 2024 | September 30, 2023 | September 24, 2022 |\n| Net sales: |  |  |  |\n| Products | $294,866 | $298,085 | $316,199 |\n| Services | 96,169 | 85,200 | 78,129 |\n| Total net sales | 391,035 | 383,285 | 394,328 |\n| Cost of sales: |  |  |  |\n| Products | 185,233 | 189,282 | 201,471 |\n| Services | 25,119 | 24,855 | 22,075 |\n| Total cost of sales | 210,352 | 214,137 | 223,546 |\n| Gross margin | 180,683 | 169,148 | 170,782 |\n| Operating expenses: |  |  |  |\n| Research and development | 31,370 | 29,915 | 26,251 |\n| Selling, general and administrative | 26,097 | 24,932 | 25,094 |\n| Total operating expenses | 57,467 | 54,847 | 51,345 |\n| Operating income | 123,216 | 114,301 | 119,437 |\n| Other income/(expense), net | 269 | (565) | (334) |\n| Income before provision for income taxes | 123,485 | 113,736 | 119,103 |\n| Provision for income taxes | 29,749 | 16,741 | 19,300 |\n| Net income | $93,736 | $96,995 | $99,803 |\n| Earnings per share: |  |  |  |\n| Basic | $6.11 | $6.16 | $6.15 |\n| Diluted | $6.08 | $6.13 | $6.11 |\n| Shares used in computing earnings per share: |  |  |  |\n| Basic | 15,343,783 | 15,744,231 | 16,215,963 |\n| Diluted | 15,408,095 | 15,812,547 | 16,325,819 |"
+            },
+            {
+              "chunk_id": "0000320193-24-000123-0137",
+              "company": "Apple Inc.",
+              "ticker": "AAPL",
+              "fiscal_year": 2024,
+              "section_name": "Item 7. Management's Discussion and Analysis",
+              "item_number": "7",
+              "chunk_type": "prose",
+              "table_name": "",
+              "source_url": "https://www.sec.gov/Archives/edgar/data/320193/000032019324000123/aapl-20240928.htm",
+              "period_end": "2024-09-28",
+              "accession": "0000320193-24-000123",
+              "text": "Apple Inc. \u00b7 10-K FY2024 \u00b7 Item 7. Management's Discussion and Analysis \u00b7 Provision for Income Taxes\nThe Company's effective tax rate for 2024 was higher than the statutory federal income tax rate due primarily to a one-time income tax charge of $10.2 billion, net, related to the State Aid Decision (refer to Note 7, \u201cIncome Taxes\u201d in the Notes to Consolidated Financial Statements in Part II, Item 8 of this Form 10-K) and state income taxes, partially offset by a lower effective tax rate on foreign earnings, the impact of the U.S. federal R&D credit, and tax benefits from share-based compensation.\n\nThe Company's effective tax rate for 2024 was higher compared to 2023 due primarily to a one-time income tax charge of $10.2 billion, net, related to the State Aid Decision, a higher effective tax rate on foreign earnings and lower tax benefits from share-based compensation."
+            },
+            {
+              "chunk_id": "0000320193-24-000123-0166",
+              "company": "Apple Inc.",
+              "ticker": "AAPL",
+              "fiscal_year": 2024,
+              "section_name": "Item 8. Financial Statements and Supplementary Data",
+              "item_number": "8",
+              "chunk_type": "table",
+              "table_name": "CONSOLIDATED STATEMENTS OF CASH FLOWS",
+              "source_url": "https://www.sec.gov/Archives/edgar/data/320193/000032019324000123/aapl-20240928.htm",
+              "period_end": "2024-09-28",
+              "accession": "0000320193-24-000123",
+              "text": "Apple Inc. \u00b7 10-K FY2024 \u00b7 Item 8. Financial Statements and Supplementary Data \u00b7 CONSOLIDATED STATEMENTS OF CASH FLOWS \u00b7 in millions\n|  |  |  | Years ended |\n|---|---|---|---|\n|  | September 28, 2024 | September 30, 2023 | September 24, 2022 |\n| Cash, cash equivalents, and restricted cash and cash equivalents, beginning balances | $30,737 | $24,977 | $35,929 |\n| Operating activities: |  |  |  |\n| Net income | 93,736 | 96,995 | 99,803 |\n| Adjustments to reconcile net income to cash generated by operating activities: |  |  |  |\n| Depreciation and amortization | 11,445 | 11,519 | 11,104 |\n| Share-based compensation expense | 11,688 | 10,833 | 9,038 |\n| Other | (2,266) | (2,227) | 1,006 |\n| Changes in operating assets and liabilities: |  |  |  |\n| Accounts receivable, net | (3,788) | (1,688) | (1,823) |\n| Vendor non-trade receivables | (1,356) | 1,271 | (7,520) |\n| Inventories | (1,046) | (1,618) | 1,484 |\n| Other current and non-current assets | (11,731) | (5,684) | (6,499) |\n| Accounts payable | 6,020 | (1,889) | 9,448 |\n| Other current and non-current liabilities | 15,552 | 3,031 | 6,110 |\n| Cash generated by operating activities | 118,254 | 110,543 | 122,151 |\n| Investing activities: |  |  |  |\n| Purchases of marketable securities | (48,656) | (29,513) | (76,923) |\n| Proceeds from maturities of marketable securities | 51,211 | 39,686 | 29,917 |\n| Proceeds from sales of marketable securities | 11,135 | 5,828 | 37,446 |\n| Payments for acquisition of property, plant and equipment | (9,447) | (10,959) | (10,708) |\n| Other | (1,308) | (1,337) | (2,086) |\n| Cash generated by/(used in) investing activities | 2,935 | 3,705 | (22,354) |\n| Financing activities: |  |  |  |\n| Payments for taxes related to net share settlement of equity awards | (5,441) | (5,431) | (6,223) |\n| Payments for dividends and dividend equivalents | (15,234) | (15,025) | (14,841) |\n| Repurchases of common stock | (94,949) | (77,550) | (89,402) |\n| Proceeds from issuance of term debt, net | \u2014 | 5,228 | 5,465 |\n| Repayments of term debt | (9,958) | (11,151) | (9,543) |"
+            },
+            {
+              "chunk_id": "0000320193-24-000123-0167",
+              "company": "Apple Inc.",
+              "ticker": "AAPL",
+              "fiscal_year": 2024,
+              "section_name": "Item 8. Financial Statements and Supplementary Data",
+              "item_number": "8",
+              "chunk_type": "table",
+              "table_name": "CONSOLIDATED STATEMENTS OF CASH FLOWS",
+              "source_url": "https://www.sec.gov/Archives/edgar/data/320193/000032019324000123/aapl-20240928.htm",
+              "period_end": "2024-09-28",
+              "accession": "0000320193-24-000123",
+              "text": "Apple Inc. \u00b7 10-K FY2024 \u00b7 Item 8. Financial Statements and Supplementary Data \u00b7 CONSOLIDATED STATEMENTS OF CASH FLOWS \u00b7 in millions\n|  |  |  | Years ended |\n|---|---|---|---|\n|  | September 28, 2024 | September 30, 2023 | September 24, 2022 |\n| Proceeds from/(Repayments of) commercial paper, net | 3,960 | (3,978) | 3,955 |\n| Other | (361) | (581) | (160) |\n| Cash used in financing activities | (121,983) | (108,488) | (110,749) |\n| Increase/(Decrease) in cash, cash equivalents, and restricted cash and cash equivalents | (794) | 5,760 | (10,952) |\n| Cash, cash equivalents, and restricted cash and cash equivalents, ending balances | $29,943 | $30,737 | $24,977 |\n| Supplemental cash flow disclosure: |  |  |  |\n| Cash paid for income taxes, net | $26,102 | $18,679 | $19,573 |"
+            }
+          ]
+        }
+      ],
+      "case": {
+        "id": "metric-aapl-net_income",
+        "type": "metric",
+        "question": "What was Apple's net income in fiscal 2024?",
+        "tickers": [
+          "AAPL"
+        ],
+        "expected": [
+          {
+            "value": 93736000000,
+            "unit": "usd"
+          }
+        ],
+        "alternatives": [],
+        "evidence": {
+          "AAPL": [
+            "93,736"
+          ]
+        }
+      },
+      "run": 2
+    },
+    {
+      "id": "metric-nvda-operating_income",
+      "type": "metric",
+      "question": "What was NVIDIA's operating income in fiscal year 2024?",
+      "resolved_question": "What was NVIDIA's operating income in fiscal year 2024?",
+      "answer": "NVIDIA's operating income for fiscal year 2024, which ended January 28, 2024, was $32,972 million[1] (about $33.0 billion). This matches the consolidated income statement, which reports Operating income 32,972[2] for the year ended Jan 28, 2024.\n\nBy segment, Compute & Networking[3] contributed operating income of $32,016 million, Graphics contributed $5,846 million, and All Other had an operating loss of $4,890 million.\n\nThe FY2024 result was up sharply from the prior year. Operating income[4] was $4,224 million for fiscal year 2023 (ended Jan 29, 2023), an increase of 681%.",
+      "answer_source": "generated",
+      "route": "retrieve",
+      "tickers": [
+        "NVDA"
+      ],
+      "verification_status": "verified",
+      "unverified_figures": [],
+      "citations": 4,
+      "computations": 0,
+      "cache_hit": true,
+      "warning": null,
+      "usage": {
+        "llm_calls": 2,
+        "input_tokens": 9786,
+        "output_tokens": 743,
+        "cost_usd": 0.00135
+      },
+      "latency_ms": 4631,
+      "refused": false,
+      "figures": [
+        {
+          "value": 32972000000,
+          "unit": "usd",
+          "found": true,
+          "via": "expected"
+        }
+      ],
+      "passed": true,
+      "turns_full": [
+        {
+          "raw_question": "What was NVIDIA's operating income in fiscal year 2024?",
+          "response": {
+            "raw_question": "What was NVIDIA's operating income in fiscal year 2024?",
+            "resolved_question": "What was NVIDIA's operating income in fiscal year 2024?",
+            "question_was_resolved": false,
+            "final_answer": "NVIDIA's operating income for fiscal year 2024, which ended January 28, 2024, was $32,972 million[1] (about $33.0 billion). This matches the consolidated income statement, which reports Operating income 32,972[2] for the year ended Jan 28, 2024.\n\nBy segment, Compute & Networking[3] contributed operating income of $32,016 million, Graphics contributed $5,846 million, and All Other had an operating loss of $4,890 million.\n\nThe FY2024 result was up sharply from the prior year. Operating income[4] was $4,224 million for fiscal year 2023 (ended Jan 29, 2023), an increase of 681%.",
+            "answer_source": "generated",
+            "error_message": null,
+            "cache_hit": true,
+            "route": "retrieve",
+            "tickers": [
+              "NVDA"
+            ],
+            "plan": {
+              "route": "retrieve",
+              "tickers": [
+                "NVDA"
+              ],
+              "unindexed_companies": [],
+              "fiscal_years": [
+                2024
+              ],
+              "metric_category": "operating_income",
+              "search_queries": [
+                "consolidated statements of income income from operations",
+                "operating income total operating expenses"
+              ],
+              "out_of_scope_reason": ""
+            },
+            "confidence": "high",
+            "citations": [
+              {
+                "n": 1,
+                "chunk_id": "xbrl-NVDA-2023-2024",
+                "company": "NVIDIA Corporation",
+                "ticker": "NVDA",
+                "fiscal_year": 2024,
+                "section_name": "SEC XBRL financial data",
+                "table_name": "Financial data (XBRL)",
+                "chunk_type": "xbrl",
+                "source_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=NVDA&type=10-K",
+                "period_end": "2024-01-28",
+                "quotes": [
+                  "NVIDIA Corporation (NVDA) \u00b7 SEC XBRL financial data \u00b7 as reported in 10-K filings\n| Metric | FY2023 (ended 2023-01-29) | FY2024 (ended 2024-01-28) |\n|---|---|---|\n| Revenue | $26,974 million | $60,922 million |\n| Cost of revenue | $11,618 million | $16,621 million |\n| Gross profit | $15,356 million | $44,301 million |\n| Research and development | $7,339 million | $8,675 million |\n| Selling, general and administrative | $2,440 million | $2,654 million |\n| Operating income | $4,224 million | $32,972 million |\n| Net income | $4,368 million | $29,760 million |\n| Diluted EPS (split-adjusted) | $0.174 | $1.193 |\n| Operating cash flow | $5,641 million | $28,090 million |\n| Capital expenditures | $1,833 million | $1,069 million |\n| Total assets | $41,182 million | $65,728 million |\n| Total liabilities | $19,081 million | $22,750 million |\n| Stockholders' equity | $22,101 million | $42,978 million |\n| Cash and cash equivalents | $3,389 million | $7,280 million |\n| Long-term debt | $9,703 million | $8,459 million |\n| Diluted weighted-average shares (split-adjusted) | 25,070 million shares | 24,940 million shares |\n| Free cash flow (operating cash flow \u2212 capex) | $3,808 million | $27,021 million |"
+                ]
+              },
+              {
+                "n": 2,
+                "chunk_id": "0001045810-24-000029-0249",
+                "company": "NVIDIA Corporation",
+                "ticker": "NVDA",
+                "fiscal_year": 2024,
+                "section_name": "Item 8. Financial Statements and Supplementary Data",
+                "table_name": "Consolidated Statements of Income",
+                "chunk_type": "table",
+                "source_url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581024000029/nvda-20240128.htm",
+                "period_end": "2024-01-28",
+                "quotes": [
+                  "Financial Statements and Supplementary Data \u00b7 Consolidated Statements of Income \u00b7 in millions\n|  |  |  | Year Ended |\n|---|---|---|---|\n|  | Jan 28, 2024 | Jan 29, 2023 | Jan 30, 2022 |\n| Revenue | $60,922 | $26,974 | $26,914 |\n| Cost of revenue | 16,621 | 11,618 | 9,439 |\n| Gross profit | 44,301 | 15,356 | 17,475 |\n| Operating expenses |  |  |  |\n| Research and development | 8,675 | 7,339 | 5,268 |\n| Sales, general and administrative | 2,654 | 2,440 | 2,166 |\n| Acquisition termination cost | \u2014 | 1,353 | \u2014 |\n| Total operating expenses | 11,329 | 11,132 | 7,434 |\n| Operating income | 32,972 | 4,224 | 10,041 |\n| Interest income | 866 | 267 | 29 |\n| Interest expense | (257) | (262) | (236) |\n| Other, net | 237 | (48) | 107 |\n| Other income (expense), net | 846 | (43) | (100) |\n| Income before income tax | 33,818 | 4,181 | 9,941 |\n| Income tax expense (benefit) | 4,058 | (187) | 189 |\n| Net income | $29,760 | $4,368 | $9,752 |\n| Net income per share: |  |  |  |\n| Basic | $12.05 | $1.76 | $3.91 |\n| Diluted | $11.93 | $1.74 | $3.85 |\n| Weighted average shares used in per share computation: |  |  |  |\n| Basic | 2,469 | 2,487 | 2,496 |\n| Diluted | 2,494 | 2,507 | 2,535 |"
+                ]
+              },
+              {
+                "n": 3,
+                "chunk_id": "0001045810-24-000029-0382",
+                "company": "NVIDIA Corporation",
+                "ticker": "NVDA",
+                "fiscal_year": 2024,
+                "section_name": "Item 8. Financial Statements and Supplementary Data",
+                "table_name": "Note 17 - Segment Information",
+                "chunk_type": "table",
+                "source_url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581024000029/nvda-20240128.htm",
+                "period_end": "2024-01-28",
+                "quotes": [
+                  "Financial Statements and Supplementary Data \u00b7 Note 17 - Segment Information \u00b7 in millions\n|  | Compute & Networking | Graphics | All Other | Consolidated |\n|---|---|---|---|---|\n|  |  |  |  | (In millions) |\n| Year Ended Jan 28, 2024: |  |  |  |  |\n| Revenue | $47,405 | $13,517 | $\u2014 | $60,922 |\n| Operating income (loss) | $32,016 | $5,846 | $(4,890) | $32,972 |\n| Year Ended Jan 29, 2023: |  |  |  |  |\n| Revenue | $15,068 | $11,906 | $\u2014 | $26,974 |\n| Operating income (loss) | $5,083 | $4,552 | $(5,411) | $4,224 |\n| Year Ended Jan 30, 2022: |  |  |  |  |\n| Revenue | $11,046 | $15,868 | $\u2014 | $26,914 |\n| Operating income (loss) | $4,598 | $8,492 | $(3,049) | $10,041 |"
+                ]
+              },
+              {
+                "n": 4,
+                "chunk_id": "0001045810-24-000029-0176",
+                "company": "NVIDIA Corporation",
+                "ticker": "NVDA",
+                "fiscal_year": 2024,
+                "section_name": "Item 7. Management's Discussion and Analysis",
+                "table_name": "Fiscal Year 2024 Summary",
+                "chunk_type": "table",
+                "source_url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581024000029/nvda-20240128.htm",
+                "period_end": "2024-01-28",
+                "quotes": [
+                  "Management's Discussion and Analysis \u00b7 Fiscal Year 2024 Summary \u00b7 in millions\n|  |  |  | Year Ended |\n|---|---|---|---|\n|  | Jan 28, 2024 | Jan 29, 2023 | Change |\n|  |  |  | ($ in millions, except per share data) |\n| Revenue | $60,922 | $26,974 | Up 126% |\n| Gross margin | 72.7% | 56.9% | Up 15.8 pts |\n| Operating expenses | $11,329 | $11,132 | Up 2% |\n| Operating income | $32,972 | $4,224 | Up 681% |\n| Net income | $29,760 | $4,368 | Up 581% |\n| Net income per diluted share | $11.93 | $1.74 | Up 586% |"
+                ]
+              }
+            ],
+            "computations": [],
+            "verification": {
+              "status": "verified",
+              "total": 8,
+              "verified": 8,
+              "computed": 0,
+              "unverified": 0,
+              "figures": [
+                {
+                  "text": "$32,972 million",
+                  "kind": "amount",
+                  "value": 32972000000.0,
+                  "tolerance": 505000.0,
+                  "status": "verified",
+                  "source": "xbrl-NVDA-2023-2024"
+                },
+                {
+                  "text": "$33.0 billion",
+                  "kind": "amount",
+                  "value": 33000000000.0,
+                  "tolerance": 50500000.0,
+                  "status": "verified",
+                  "source": "xbrl-NVDA-2023-2024"
+                },
+                {
+                  "text": "32,972",
+                  "kind": "amount",
+                  "value": 32972.0,
+                  "tolerance": 0.505,
+                  "status": "verified",
+                  "source": "xbrl-NVDA-2023-2024"
+                },
+                {
+                  "text": "$32,016 million",
+                  "kind": "amount",
+                  "value": 32016000000.0,
+                  "tolerance": 505000.0,
+                  "status": "verified",
+                  "source": "0001045810-24-000029-0382"
+                },
+                {
+                  "text": "$5,846 million",
+                  "kind": "amount",
+                  "value": 5846000000.0,
+                  "tolerance": 505000.0,
+                  "status": "verified",
+                  "source": "0001045810-24-000029-0382"
+                },
+                {
+                  "text": "$4,890 million",
+                  "kind": "amount",
+                  "value": 4890000000.0,
+                  "tolerance": 505000.0,
+                  "status": "verified",
+                  "source": "0001045810-24-000029-0382"
+                },
+                {
+                  "text": "$4,224 million",
+                  "kind": "amount",
+                  "value": 4224000000.0,
+                  "tolerance": 505000.0,
+                  "status": "verified",
+                  "source": "xbrl-NVDA-2023-2024"
+                },
+                {
+                  "text": "681%",
+                  "kind": "percent",
+                  "value": 681.0,
+                  "tolerance": 0.505,
+                  "status": "verified",
+                  "source": "0001045810-24-000029-0176"
+                }
+              ]
+            },
+            "chart": null,
+            "suggested_tickers": [],
+            "usage": {
+              "llm_calls": 2,
+              "input_tokens": 9786,
+              "output_tokens": 743,
+              "cost_usd": 0.00135,
+              "llm_latency_ms": 4523,
+              "by_node": [
+                {
+                  "node": "plan",
+                  "effort": "low",
+                  "latency_ms": 1030,
+                  "input_tokens": 2012,
+                  "output_tokens": 101
+                },
+                {
+                  "node": "answer",
+                  "effort": "medium",
+                  "latency_ms": 3493,
+                  "input_tokens": 7774,
+                  "output_tokens": 642
+                }
+              ],
+              "latency_ms": 4630
+            }
+          },
+          "draft_answer": "NVIDIA's operating income for fiscal year 2024, which ended January 28, 2024, was $32,972 million[1] (about $33.0 billion). This matches the consolidated income statement, which reports Operating income 32,972[2] for the year ended Jan 28, 2024.\n\nBy segment, Compute & Networking[3] contributed operating income of $32,016 million, Graphics contributed $5,846 million, and All Other had an operating loss of $4,890 million.\n\nThe FY2024 result was up sharply from the prior year. Operating income[4] was $4,224 million for fiscal year 2023 (ended Jan 29, 2023), an increase of 681%.",
+          "plan": {
+            "route": "retrieve",
+            "tickers": [
+              "NVDA"
+            ],
+            "unindexed_companies": [],
+            "fiscal_years": [
+              2024
+            ],
+            "metric_category": "operating_income",
+            "search_queries": [
+              "consolidated statements of income income from operations",
+              "operating income total operating expenses"
+            ],
+            "out_of_scope_reason": ""
+          },
+          "repair_attempts": 0,
+          "chunks": [
+            {
+              "chunk_id": "xbrl-NVDA-2023-2024",
+              "company": "NVIDIA Corporation",
+              "ticker": "NVDA",
+              "fiscal_year": 2024,
+              "section_name": "SEC XBRL financial data",
+              "item_number": "",
+              "chunk_type": "xbrl",
+              "table_name": "Financial data (XBRL)",
+              "source_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=NVDA&type=10-K",
+              "period_end": "2024-01-28",
+              "accession": "",
+              "text": "NVIDIA Corporation (NVDA) \u00b7 SEC XBRL financial data \u00b7 as reported in 10-K filings\n| Metric | FY2023 (ended 2023-01-29) | FY2024 (ended 2024-01-28) |\n|---|---|---|\n| Revenue | $26,974 million | $60,922 million |\n| Cost of revenue | $11,618 million | $16,621 million |\n| Gross profit | $15,356 million | $44,301 million |\n| Research and development | $7,339 million | $8,675 million |\n| Selling, general and administrative | $2,440 million | $2,654 million |\n| Operating income | $4,224 million | $32,972 million |\n| Net income | $4,368 million | $29,760 million |\n| Diluted EPS (split-adjusted) | $0.174 | $1.193 |\n| Operating cash flow | $5,641 million | $28,090 million |\n| Capital expenditures | $1,833 million | $1,069 million |\n| Total assets | $41,182 million | $65,728 million |\n| Total liabilities | $19,081 million | $22,750 million |\n| Stockholders' equity | $22,101 million | $42,978 million |\n| Cash and cash equivalents | $3,389 million | $7,280 million |\n| Long-term debt | $9,703 million | $8,459 million |\n| Diluted weighted-average shares (split-adjusted) | 25,070 million shares | 24,940 million shares |\n| Free cash flow (operating cash flow \u2212 capex) | $3,808 million | $27,021 million |"
+            },
+            {
+              "chunk_id": "0001045810-24-000029-0192",
+              "company": "NVIDIA Corporation",
+              "ticker": "NVDA",
+              "fiscal_year": 2024,
+              "section_name": "Item 7. Management's Discussion and Analysis",
+              "item_number": "7",
+              "chunk_type": "table",
+              "table_name": "Results of Operations",
+              "source_url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581024000029/nvda-20240128.htm",
+              "period_end": "2024-01-28",
+              "accession": "0001045810-24-000029",
+              "text": "NVIDIA Corporation \u00b7 10-K FY2024 \u00b7 Item 7. Management's Discussion and Analysis \u00b7 Results of Operations\n|  |  | Year Ended |\n|---|---|---|\n|  | Jan 28, 2024 | Jan 29, 2023 |\n| Revenue | 100.0% | 100.0% |\n| Cost of revenue | 27.3 | 43.1 |\n| Gross profit | 72.7 | 56.9 |\n| Operating expenses |  |  |\n| Research and development | 14.2 | 27.2 |\n| Sales, general and administrative | 4.4 | 9.1 |\n| Acquisition termination cost | \u2014 | 5.0 |\n| Total operating expenses | 18.6 | 41.3 |\n| Operating income | 54.1 | 15.6 |\n| Interest income | 1.4 | 1.0 |\n| Interest expense | (0.4) | (1.0) |\n| Other, net | 0.4 | (0.1) |\n| Other income (expense), net | 1.4 | (0.1) |\n| Income before income tax | 55.5 | 15.5 |\n| Income tax expense (benefit) | 6.6 | (0.7) |\n| Net income | 48.9% | 16.2% |"
+            },
+            {
+              "chunk_id": "0001045810-24-000029-0382",
+              "company": "NVIDIA Corporation",
+              "ticker": "NVDA",
+              "fiscal_year": 2024,
+              "section_name": "Item 8. Financial Statements and Supplementary Data",
+              "item_number": "8",
+              "chunk_type": "table",
+              "table_name": "Note 17 - Segment Information",
+              "source_url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581024000029/nvda-20240128.htm",
+              "period_end": "2024-01-28",
+              "accession": "0001045810-24-000029",
+              "text": "NVIDIA Corporation \u00b7 10-K FY2024 \u00b7 Item 8. Financial Statements and Supplementary Data \u00b7 Note 17 - Segment Information \u00b7 in millions\n|  | Compute & Networking | Graphics | All Other | Consolidated |\n|---|---|---|---|---|\n|  |  |  |  | (In millions) |\n| Year Ended Jan 28, 2024: |  |  |  |  |\n| Revenue | $47,405 | $13,517 | $\u2014 | $60,922 |\n| Operating income (loss) | $32,016 | $5,846 | $(4,890) | $32,972 |\n| Year Ended Jan 29, 2023: |  |  |  |  |\n| Revenue | $15,068 | $11,906 | $\u2014 | $26,974 |\n| Operating income (loss) | $5,083 | $4,552 | $(5,411) | $4,224 |\n| Year Ended Jan 30, 2022: |  |  |  |  |\n| Revenue | $11,046 | $15,868 | $\u2014 | $26,914 |\n| Operating income (loss) | $4,598 | $8,492 | $(3,049) | $10,041 |"
+            },
+            {
+              "chunk_id": "0001045810-24-000029-0195",
+              "company": "NVIDIA Corporation",
+              "ticker": "NVDA",
+              "fiscal_year": 2024,
+              "section_name": "Item 7. Management's Discussion and Analysis",
+              "item_number": "7",
+              "chunk_type": "prose",
+              "table_name": "",
+              "source_url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581024000029/nvda-20240128.htm",
+              "period_end": "2024-01-28",
+              "accession": "0001045810-24-000029",
+              "text": "NVIDIA Corporation \u00b7 10-K FY2024 \u00b7 Item 7. Management's Discussion and Analysis \u00b7 Operating Income by Reportable Segments\nCompute & Networking revenue \u2013 The year-on-year increase was due to higher Data Center revenue. Compute grew 266% due to higher shipments of the NVIDIA Hopper GPU computing platform for the training and inference of LLMs, recommendation engines and generative AI applications. Networking was up 133% due to higher shipments of InfiniBand.\n\nGraphics revenue \u2013 The year-on-year increase was led by growth in Gaming of 15% driven by higher sell-in to partners following the normalization of channel inventory levels.\n\nReportable segment operating income \u2013 The year-on-year increase in Compute & Networking and Graphics operating income was driven by higher revenue.\n\nAll Other operating loss - The year-on-year decrease was due to the $1.4 billion Arm acquisition termination cost in fiscal year 2023, partially offset by a $839 million increase in stock-based compensation expense in fiscal year 2024."
+            },
+            {
+              "chunk_id": "0001045810-24-000029-0249",
+              "company": "NVIDIA Corporation",
+              "ticker": "NVDA",
+              "fiscal_year": 2024,
+              "section_name": "Item 8. Financial Statements and Supplementary Data",
+              "item_number": "8",
+              "chunk_type": "table",
+              "table_name": "Consolidated Statements of Income",
+              "source_url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581024000029/nvda-20240128.htm",
+              "period_end": "2024-01-28",
+              "accession": "0001045810-24-000029",
+              "text": "NVIDIA Corporation \u00b7 10-K FY2024 \u00b7 Item 8. Financial Statements and Supplementary Data \u00b7 Consolidated Statements of Income \u00b7 in millions\n|  |  |  | Year Ended |\n|---|---|---|---|\n|  | Jan 28, 2024 | Jan 29, 2023 | Jan 30, 2022 |\n| Revenue | $60,922 | $26,974 | $26,914 |\n| Cost of revenue | 16,621 | 11,618 | 9,439 |\n| Gross profit | 44,301 | 15,356 | 17,475 |\n| Operating expenses |  |  |  |\n| Research and development | 8,675 | 7,339 | 5,268 |\n| Sales, general and administrative | 2,654 | 2,440 | 2,166 |\n| Acquisition termination cost | \u2014 | 1,353 | \u2014 |\n| Total operating expenses | 11,329 | 11,132 | 7,434 |\n| Operating income | 32,972 | 4,224 | 10,041 |\n| Interest income | 866 | 267 | 29 |\n| Interest expense | (257) | (262) | (236) |\n| Other, net | 237 | (48) | 107 |\n| Other income (expense), net | 846 | (43) | (100) |\n| Income before income tax | 33,818 | 4,181 | 9,941 |\n| Income tax expense (benefit) | 4,058 | (187) | 189 |\n| Net income | $29,760 | $4,368 | $9,752 |\n| Net income per share: |  |  |  |\n| Basic | $12.05 | $1.76 | $3.91 |\n| Diluted | $11.93 | $1.74 | $3.85 |\n| Weighted average shares used in per share computation: |  |  |  |\n| Basic | 2,469 | 2,487 | 2,496 |\n| Diluted | 2,494 | 2,507 | 2,535 |"
+            },
+            {
+              "chunk_id": "0001045810-24-000029-0257",
+              "company": "NVIDIA Corporation",
+              "ticker": "NVDA",
+              "fiscal_year": 2024,
+              "section_name": "Item 8. Financial Statements and Supplementary Data",
+              "item_number": "8",
+              "chunk_type": "table",
+              "table_name": "Consolidated Statements of Cash Flows",
+              "source_url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581024000029/nvda-20240128.htm",
+              "period_end": "2024-01-28",
+              "accession": "0001045810-24-000029",
+              "text": "NVIDIA Corporation \u00b7 10-K FY2024 \u00b7 Item 8. Financial Statements and Supplementary Data \u00b7 Consolidated Statements of Cash Flows \u00b7 in millions\n|  |  |  | Year Ended |\n|---|---|---|---|\n|  | Jan 28, 2024 | Jan 29, 2023 | Jan 30, 2022 |\n| Cash flows from operating activities: |  |  |  |\n| Net income | $29,760 | $4,368 | $9,752 |\n| Adjustments to reconcile net income to net cash provided by operating activities: |  |  |  |\n| Stock-based compensation expense | 3,549 | 2,709 | 2,004 |\n| Depreciation and amortization | 1,508 | 1,544 | 1,174 |\n| Deferred income taxes | (2,489) | (2,164) | (406) |\n| (Gains) losses on investments in non-affiliated entities, net | (238) | 45 | (100) |\n| Acquisition termination cost | \u2014 | 1,353 | \u2014 |\n| Other | (278) | (7) | 47 |\n| Changes in operating assets and liabilities, net of acquisitions: |  |  |  |\n| Accounts receivable | (6,172) | 822 | (2,215) |\n| Inventories | (98) | (2,554) | (774) |\n| Prepaid expenses and other assets | (1,522) | (1,517) | (1,715) |\n| Accounts payable | 1,531 | (551) | 568 |\n| Accrued and other current liabilities | 2,025 | 1,341 | 581 |\n| Other long-term liabilities | 514 | 252 | 192 |\n| Net cash provided by operating activities | 28,090 | 5,641 | 9,108 |\n| Cash flows from investing activities: |  |  |  |\n| Proceeds from maturities of marketable securities | 9,732 | 19,425 | 15,197 |\n| Proceeds from sales of marketable securities | 50 | 1,806 | 1,023 |\n| Purchases of marketable securities | (18,211) | (11,897) | (24,787) |\n| Purchases related to property and equipment and intangible assets | (1,069) | (1,833) | (976) |\n| Acquisitions, net of cash acquired | (83) | (49) | (263) |\n| Investments in non-affiliated entities and other, net | (985) | (77) | (24) |\n| Net cash provided by (used in) investing activities | (10,566) | 7,375 | (9,830) |\n| Cash flows from financing activities: |  |  |  |\n| Proceeds related to employee stock plans | 403 | 355 | 281 |\n| Payments related to repurchases of common stock | (9,533) | (10,039) | \u2014 |\n| Payments related to tax on restricted stock units | (2,783) | (1,475) | (1,904) |\n| Repayment of debt | (1,250) | \u2014 | (1,000) |\n| Dividends paid | (395) | (398) | (399) |"
+            },
+            {
+              "chunk_id": "0001045810-24-000029-0203",
+              "company": "NVIDIA Corporation",
+              "ticker": "NVDA",
+              "fiscal_year": 2024,
+              "section_name": "Item 7. Management's Discussion and Analysis",
+              "item_number": "7",
+              "chunk_type": "prose",
+              "table_name": "",
+              "source_url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581024000029/nvda-20240128.htm",
+              "period_end": "2024-01-28",
+              "accession": "0001045810-24-000029",
+              "text": "NVIDIA Corporation \u00b7 10-K FY2024 \u00b7 Item 7. Management's Discussion and Analysis \u00b7 Income Taxes\nWe recognized income tax expense of $4.1 billion for fiscal year 2024 and income tax benefit of $187 million for fiscal year 2023. Income tax as a percentage of income before income tax was an expense of 12.0% for fiscal year 2024 and a benefit of 4.5% for fiscal year 2023.\n\nDuring the third quarter of fiscal year 2024, the Internal Revenue Service, or IRS, audit of our federal income tax returns for fiscal years 2018 and 2019 was resolved. We recognized a non-cash net benefit of $145 million, related to this IRS audit resolution, for effectively settled positions. This benefit consists of a reduction in unrecognized tax benefits of $236 million and related accrued interest of $17 million, net of federal benefit, partially offset by additional cash tax payments and reductions in tax attribute carryforwards of $108 million.\n\nThe effective tax rate increased due to a decreased impact of tax benefits from the FDII deduction, stock-based compensation, and the U.S. federal research tax credit, relative to the increase in income before income tax. The increase in the effective tax rate was partially offset by a benefit due to the IRS audit resolution."
+            },
+            {
+              "chunk_id": "0001045810-24-000029-0176",
+              "company": "NVIDIA Corporation",
+              "ticker": "NVDA",
+              "fiscal_year": 2024,
+              "section_name": "Item 7. Management's Discussion and Analysis",
+              "item_number": "7",
+              "chunk_type": "table",
+              "table_name": "Fiscal Year 2024 Summary",
+              "source_url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581024000029/nvda-20240128.htm",
+              "period_end": "2024-01-28",
+              "accession": "0001045810-24-000029",
+              "text": "NVIDIA Corporation \u00b7 10-K FY2024 \u00b7 Item 7. Management's Discussion and Analysis \u00b7 Fiscal Year 2024 Summary \u00b7 in millions\n|  |  |  | Year Ended |\n|---|---|---|---|\n|  | Jan 28, 2024 | Jan 29, 2023 | Change |\n|  |  |  | ($ in millions, except per share data) |\n| Revenue | $60,922 | $26,974 | Up 126% |\n| Gross margin | 72.7% | 56.9% | Up 15.8 pts |\n| Operating expenses | $11,329 | $11,132 | Up 2% |\n| Operating income | $32,972 | $4,224 | Up 681% |\n| Net income | $29,760 | $4,368 | Up 581% |\n| Net income per diluted share | $11.93 | $1.74 | Up 586% |"
+            },
+            {
+              "chunk_id": "0001045810-24-000029-0251",
+              "company": "NVIDIA Corporation",
+              "ticker": "NVDA",
+              "fiscal_year": 2024,
+              "section_name": "Item 8. Financial Statements and Supplementary Data",
+              "item_number": "8",
+              "chunk_type": "table",
+              "table_name": "Consolidated Statements of Comprehensive Income",
+              "source_url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581024000029/nvda-20240128.htm",
+              "period_end": "2024-01-28",
+              "accession": "0001045810-24-000029",
+              "text": "NVIDIA Corporation \u00b7 10-K FY2024 \u00b7 Item 8. Financial Statements and Supplementary Data \u00b7 Consolidated Statements of Comprehensive Income \u00b7 in millions\n|  |  |  | Year Ended |\n|---|---|---|---|\n|  | Jan 28, 2024 | Jan 29, 2023 | Jan 30, 2022 |\n| Net income | $29,760 | $4,368 | $9,752 |\n| Other comprehensive income (loss), net of tax |  |  |  |\n| Available-for-sale securities: |  |  |  |\n| Net change in unrealized gain (loss) | 80 | (31) | (16) |\n| Reclassification adjustments for net realized gain included in net income | \u2014 | 1 | \u2014 |\n| Net change in unrealized gain (loss) | 80 | (30) | (16) |\n| Cash flow hedges: |  |  |  |\n| Net change in unrealized gain (loss) | 38 | 47 | (43) |\n| Reclassification adjustments for net realized gain (loss) included in net income | (48) | (49) | 29 |\n| Net change in unrealized loss | (10) | (2) | (14) |\n| Other comprehensive income (loss), net of tax | 70 | (32) | (30) |\n| Total comprehensive income | $29,830 | $4,336 | $9,722 |"
+            }
+          ]
+        }
+      ],
+      "case": {
+        "id": "metric-nvda-operating_income",
+        "type": "metric",
+        "question": "What was NVIDIA's operating income in fiscal year 2024?",
+        "tickers": [
+          "NVDA"
+        ],
+        "expected": [
+          {
+            "value": 32972000000,
+            "unit": "usd"
+          }
+        ],
+        "alternatives": [],
+        "evidence": {
+          "NVDA": [
+            "32,972"
+          ]
+        }
+      },
+      "run": 2
+    },
+    {
+      "id": "metric-aapl-net_income",
+      "type": "metric",
+      "question": "What was Apple's net income in fiscal 2024?",
+      "resolved_question": "What was Apple's net income in fiscal 2024?",
+      "answer": "Apple's net income for fiscal 2024 (year ended September 28, 2024) was $93,736 million (about $93.7 billion), per the XBRL financial data table[1] and the Consolidated Statements of Operations[2].\n\nThat is a decline of 3.4% from $96,995 million[2] in fiscal 2023 (year ended September 30, 2023).\n\nThe 10-K attributes much of the pressure to taxes: the effective tax rate for 2024 was higher than the statutory federal income tax rate due primarily to a one-time income tax charge of $10.2 billion, net, related to the State Aid Decision[3]. Operating income actually rose, so the drop in net income comes from the tax charge rather than operations.",
+      "answer_source": "generated",
+      "route": "retrieve",
+      "tickers": [
+        "AAPL"
+      ],
+      "verification_status": "verified",
+      "unverified_figures": [],
+      "citations": 3,
+      "computations": 1,
+      "cache_hit": true,
+      "warning": null,
+      "usage": {
+        "llm_calls": 3,
+        "input_tokens": 17461,
+        "output_tokens": 808,
+        "cost_usd": 0.00215
+      },
+      "latency_ms": 6243,
+      "refused": false,
+      "figures": [
+        {
+          "value": 93736000000,
+          "unit": "usd",
+          "found": true,
+          "via": "expected"
+        }
+      ],
+      "passed": true,
+      "turns_full": [
+        {
+          "raw_question": "What was Apple's net income in fiscal 2024?",
+          "response": {
+            "raw_question": "What was Apple's net income in fiscal 2024?",
+            "resolved_question": "What was Apple's net income in fiscal 2024?",
+            "question_was_resolved": false,
+            "final_answer": "Apple's net income for fiscal 2024 (year ended September 28, 2024) was $93,736 million (about $93.7 billion), per the XBRL financial data table[1] and the Consolidated Statements of Operations[2].\n\nThat is a decline of 3.4% from $96,995 million[2] in fiscal 2023 (year ended September 30, 2023).\n\nThe 10-K attributes much of the pressure to taxes: the effective tax rate for 2024 was higher than the statutory federal income tax rate due primarily to a one-time income tax charge of $10.2 billion, net, related to the State Aid Decision[3]. Operating income actually rose, so the drop in net income comes from the tax charge rather than operations.",
+            "answer_source": "generated",
+            "error_message": null,
+            "cache_hit": true,
+            "route": "retrieve",
+            "tickers": [
+              "AAPL"
+            ],
+            "plan": {
+              "route": "retrieve",
+              "tickers": [
+                "AAPL"
+              ],
+              "unindexed_companies": [],
+              "fiscal_years": [
+                2024
+              ],
+              "metric_category": "net_income",
+              "search_queries": [
+                "consolidated statements of operations net income",
+                "net income fiscal 2024 Apple"
+              ],
+              "out_of_scope_reason": ""
+            },
+            "confidence": "high",
+            "citations": [
+              {
+                "n": 1,
+                "chunk_id": "xbrl-AAPL-2023-2024",
+                "company": "Apple Inc.",
+                "ticker": "AAPL",
+                "fiscal_year": 2024,
+                "section_name": "SEC XBRL financial data",
+                "table_name": "Financial data (XBRL)",
+                "chunk_type": "xbrl",
+                "source_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=AAPL&type=10-K",
+                "period_end": "2024-09-28",
+                "quotes": [
+                  "Apple Inc. (AAPL) \u00b7 SEC XBRL financial data \u00b7 as reported in 10-K filings\n| Metric | FY2023 (ended 2023-09-30) | FY2024 (ended 2024-09-28) |\n|---|---|---|\n| Revenue | $383,285 million | $391,035 million |\n| Cost of revenue | $214,137 million | $210,352 million |\n| Gross profit | $169,148 million | $180,683 million |\n| Research and development | $29,915 million | $31,370 million |\n| Selling, general and administrative | $24,932 million | $26,097 million |\n| Operating income | $114,301 million | $123,216 million |\n| Net income | $96,995 million | $93,736 million |\n| Diluted EPS (split-adjusted) | $6.13 | $6.08 |\n| Operating cash flow | $110,543 million | $118,254 million |\n| Capital expenditures | $10,959 million | $9,447 million |\n| Total assets | $352,583 million | $364,980 million |\n| Total liabilities | $290,437 million | $308,030 million |\n| Stockholders' equity | $62,146 million | $56,950 million |\n| Cash and cash equivalents | $29,965 million | $29,943 million |\n| Long-term debt | $95,281 million | $85,750 million |\n| Diluted weighted-average shares (split-adjusted) | 15,813 million shares | 15,408 million shares |\n| Free cash flow (operating cash flow \u2212 capex) | $99,584 million | $108,807 million |"
+                ]
+              },
+              {
+                "n": 2,
+                "chunk_id": "0000320193-24-000123-0158",
+                "company": "Apple Inc.",
+                "ticker": "AAPL",
+                "fiscal_year": 2024,
+                "section_name": "Item 8. Financial Statements and Supplementary Data",
+                "table_name": "CONSOLIDATED STATEMENTS OF OPERATIONS",
+                "chunk_type": "table",
+                "source_url": "https://www.sec.gov/Archives/edgar/data/320193/000032019324000123/aapl-20240928.htm",
+                "period_end": "2024-09-28",
+                "quotes": [
+                  "Financial Statements and Supplementary Data \u00b7 CONSOLIDATED STATEMENTS OF OPERATIONS \u00b7 in millions\n|  |  |  | Years ended |\n|---|---|---|---|\n|  | September 28, 2024 | September 30, 2023 | September 24, 2022 |\n| Net sales: |  |  |  |\n| Products | $294,866 | $298,085 | $316,199 |\n| Services | 96,169 | 85,200 | 78,129 |\n| Total net sales | 391,035 | 383,285 | 394,328 |\n| Cost of sales: |  |  |  |\n| Products | 185,233 | 189,282 | 201,471 |\n| Services | 25,119 | 24,855 | 22,075 |\n| Total cost of sales | 210,352 | 214,137 | 223,546 |\n| Gross margin | 180,683 | 169,148 | 170,782 |\n| Operating expenses: |  |  |  |\n| Research and development | 31,370 | 29,915 | 26,251 |\n| Selling, general and administrative | 26,097 | 24,932 | 25,094 |\n| Total operating expenses | 57,467 | 54,847 | 51,345 |\n| Operating income | 123,216 | 114,301 | 119,437 |\n| Other income/(expense), net | 269 | (565) | (334) |\n| Income before provision for income taxes | 123,485 | 113,736 | 119,103 |\n| Provision for income taxes | 29,749 | 16,741 | 19,300 |\n| Net income | $93,736 | $96,995 | $99,803 |\n| Earnings per share: |  |  |  |\n| Basic | $6.11 | $6.16 | $6.15 |\n| Diluted | $6.08 | $6.13 | $6.11 |\n| Shares used in computing earnings per share: |  |  |  |\n| Basic | 15,343,783 | 15,744,231 | 16,215,963 |\n| Diluted | 15,408,095 | 15,812,547 | 16,325,819 |"
+                ]
+              },
+              {
+                "n": 3,
+                "chunk_id": "0000320193-24-000123-0137",
+                "company": "Apple Inc.",
+                "ticker": "AAPL",
+                "fiscal_year": 2024,
+                "section_name": "Item 7. Management's Discussion and Analysis",
+                "table_name": "",
+                "chunk_type": "prose",
+                "source_url": "https://www.sec.gov/Archives/edgar/data/320193/000032019324000123/aapl-20240928.htm",
+                "period_end": "2024-09-28",
+                "quotes": [
+                  "Management's Discussion and Analysis \u00b7 Provision for Income Taxes\nThe Company's effective tax rate for 2024 was higher than the statutory federal income tax rate due primarily to a one-time income tax charge of $10.2 billion, net, related to the State Aid Decision (refer to Note 7, \u201cIncome Taxes\u201d in the Notes to Consolidated Financial Statements in Part II, Item 8 of this Form 10-K) and state income taxes, partially offset by a lower effective tax rate on foreign earnings, the impact of the U.S. federal R&D credit, and tax benefits from share-based compensation."
+                ]
+              }
+            ],
+            "computations": [
+              {
+                "operation": "percent_change",
+                "inputs": [
+                  {
+                    "label": "Apple net income FY2023 (ended September 30, 2023) ($ millions)",
+                    "value": 96995,
+                    "source": "xbrl-AAPL-2023-2024"
+                  },
+                  {
+                    "label": "Apple net income FY2024 (ended September 28, 2024) ($ millions)",
+                    "value": 93736,
+                    "source": "xbrl-AAPL-2023-2024"
+                  }
+                ],
+                "result": -3.36,
+                "result_label": null,
+                "display": "percent_change = -3.36%",
+                "scale": 1000000.0,
+                "scales": [
+                  1000000.0
+                ],
+                "inputs_kind": "amount",
+                "inputs_verified": true
+              }
+            ],
+            "verification": {
+              "status": "verified",
+              "total": 5,
+              "verified": 4,
+              "computed": 1,
+              "unverified": 0,
+              "figures": [
+                {
+                  "text": "$93,736 million",
+                  "kind": "amount",
+                  "value": 93736000000.0,
+                  "tolerance": 505000.0,
+                  "status": "verified",
+                  "source": "xbrl-AAPL-2023-2024"
+                },
+                {
+                  "text": "$93.7 billion",
+                  "kind": "amount",
+                  "value": 93700000000.0,
+                  "tolerance": 50500000.0,
+                  "status": "verified",
+                  "source": "xbrl-AAPL-2023-2024"
+                },
+                {
+                  "text": "3.4%",
+                  "kind": "percent",
+                  "value": 3.4,
+                  "tolerance": 0.0505,
+                  "status": "computed",
+                  "source": "compute:0"
+                },
+                {
+                  "text": "$96,995 million",
+                  "kind": "amount",
+                  "value": 96995000000.0,
+                  "tolerance": 505000.0,
+                  "status": "verified",
+                  "source": "xbrl-AAPL-2023-2024"
+                },
+                {
+                  "text": "$10.2 billion",
+                  "kind": "amount",
+                  "value": 10200000000.0,
+                  "tolerance": 50500000.0,
+                  "status": "verified",
+                  "source": "0000320193-24-000123-0137"
+                }
+              ]
+            },
+            "chart": null,
+            "suggested_tickers": [],
+            "usage": {
+              "llm_calls": 3,
+              "input_tokens": 17461,
+              "output_tokens": 808,
+              "cost_usd": 0.00215,
+              "llm_latency_ms": 6110,
+              "by_node": [
+                {
+                  "node": "plan",
+                  "effort": "low",
+                  "latency_ms": 1307,
+                  "input_tokens": 2007,
+                  "output_tokens": 103
+                },
+                {
+                  "node": "answer",
+                  "effort": "medium",
+                  "latency_ms": 2758,
+                  "input_tokens": 7517,
+                  "output_tokens": 405
+                },
+                {
+                  "node": "answer",
+                  "effort": "medium",
+                  "latency_ms": 2045,
+                  "input_tokens": 7937,
+                  "output_tokens": 300
+                }
+              ],
+              "latency_ms": 6242
+            }
+          },
+          "draft_answer": "Apple's net income for fiscal 2024 (year ended September 28, 2024) was $93,736 million (about $93.7 billion), per the XBRL financial data table[1] and the Consolidated Statements of Operations[2].\n\nThat is a decline of 3.4% from $96,995 million[2] in fiscal 2023 (year ended September 30, 2023).\n\nThe 10-K attributes much of the pressure to taxes: the effective tax rate for 2024 was higher than the statutory federal income tax rate due primarily to a one-time income tax charge of $10.2 billion, net, related to the State Aid Decision[3]. Operating income actually rose, so the drop in net income comes from the tax charge rather than operations.",
+          "plan": {
+            "route": "retrieve",
+            "tickers": [
+              "AAPL"
+            ],
+            "unindexed_companies": [],
+            "fiscal_years": [
+              2024
+            ],
+            "metric_category": "net_income",
+            "search_queries": [
+              "consolidated statements of operations net income",
+              "net income fiscal 2024 Apple"
+            ],
+            "out_of_scope_reason": ""
+          },
+          "repair_attempts": 0,
+          "chunks": [
+            {
+              "chunk_id": "xbrl-AAPL-2023-2024",
+              "company": "Apple Inc.",
+              "ticker": "AAPL",
+              "fiscal_year": 2024,
+              "section_name": "SEC XBRL financial data",
+              "item_number": "",
+              "chunk_type": "xbrl",
+              "table_name": "Financial data (XBRL)",
+              "source_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=AAPL&type=10-K",
+              "period_end": "2024-09-28",
+              "accession": "",
+              "text": "Apple Inc. (AAPL) \u00b7 SEC XBRL financial data \u00b7 as reported in 10-K filings\n| Metric | FY2023 (ended 2023-09-30) | FY2024 (ended 2024-09-28) |\n|---|---|---|\n| Revenue | $383,285 million | $391,035 million |\n| Cost of revenue | $214,137 million | $210,352 million |\n| Gross profit | $169,148 million | $180,683 million |\n| Research and development | $29,915 million | $31,370 million |\n| Selling, general and administrative | $24,932 million | $26,097 million |\n| Operating income | $114,301 million | $123,216 million |\n| Net income | $96,995 million | $93,736 million |\n| Diluted EPS (split-adjusted) | $6.13 | $6.08 |\n| Operating cash flow | $110,543 million | $118,254 million |\n| Capital expenditures | $10,959 million | $9,447 million |\n| Total assets | $352,583 million | $364,980 million |\n| Total liabilities | $290,437 million | $308,030 million |\n| Stockholders' equity | $62,146 million | $56,950 million |\n| Cash and cash equivalents | $29,965 million | $29,943 million |\n| Long-term debt | $95,281 million | $85,750 million |\n| Diluted weighted-average shares (split-adjusted) | 15,813 million shares | 15,408 million shares |\n| Free cash flow (operating cash flow \u2212 capex) | $99,584 million | $108,807 million |"
+            },
+            {
+              "chunk_id": "0000320193-24-000123-0160",
+              "company": "Apple Inc.",
+              "ticker": "AAPL",
+              "fiscal_year": 2024,
+              "section_name": "Item 8. Financial Statements and Supplementary Data",
+              "item_number": "8",
+              "chunk_type": "table",
+              "table_name": "CONSOLIDATED STATEMENTS OF COMPREHENSIVE INCOME",
+              "source_url": "https://www.sec.gov/Archives/edgar/data/320193/000032019324000123/aapl-20240928.htm",
+              "period_end": "2024-09-28",
+              "accession": "0000320193-24-000123",
+              "text": "Apple Inc. \u00b7 10-K FY2024 \u00b7 Item 8. Financial Statements and Supplementary Data \u00b7 CONSOLIDATED STATEMENTS OF COMPREHENSIVE INCOME \u00b7 in millions\n|  |  |  | Years ended |\n|---|---|---|---|\n|  | September 28, 2024 | September 30, 2023 | September 24, 2022 |\n| Net income | $93,736 | $96,995 | $99,803 |\n| Other comprehensive income/(loss): |  |  |  |\n| Change in foreign currency translation, net of tax | 395 | (765) | (1,511) |\n| Change in unrealized gains/losses on derivative instruments, net of tax: |  |  |  |\n| Change in fair value of derivative instruments | (832) | 323 | 3,212 |\n| Adjustment for net (gains)/losses realized and included in net income | (1,337) | (1,717) | (1,074) |\n| Total change in unrealized gains/losses on derivative instruments | (2,169) | (1,394) | 2,138 |\n| Change in unrealized gains/losses on marketable debt securities, net of tax: |  |  |  |\n| Change in fair value of marketable debt securities | 5,850 | 1,563 | (12,104) |\n| Adjustment for net (gains)/losses realized and included in net income | 204 | 253 | 205 |\n| Total change in unrealized gains/losses on marketable debt securities | 6,054 | 1,816 | (11,899) |\n| Total other comprehensive income/(loss) | 4,280 | (343) | (11,272) |\n| Total comprehensive income | $98,016 | $96,652 | $88,531 |"
+            },
+            {
+              "chunk_id": "0000320193-24-000123-0249",
+              "company": "Apple Inc.",
+              "ticker": "AAPL",
+              "fiscal_year": 2024,
+              "section_name": "Item 8. Financial Statements and Supplementary Data",
+              "item_number": "8",
+              "chunk_type": "table",
+              "table_name": "Note 13 \u2013 Segment Information and Geographic Data",
+              "source_url": "https://www.sec.gov/Archives/edgar/data/320193/000032019324000123/aapl-20240928.htm",
+              "period_end": "2024-09-28",
+              "accession": "0000320193-24-000123",
+              "text": "Apple Inc. \u00b7 10-K FY2024 \u00b7 Item 8. Financial Statements and Supplementary Data \u00b7 Note 13 \u2013 Segment Information and Geographic Data \u00b7 in millions\n|  | 2024 | 2023 | 2022 |\n|---|---|---|---|\n| Segment operating income | $162,044 | $150,888 | $152,895 |\n| Research and development expense | (31,370) | (29,915) | (26,251) |\n| Other corporate expenses, net (1) | (7,458) | (6,672) | (7,207) |\n| Total operating income | $123,216 | $114,301 | $119,437 |"
+            },
+            {
+              "chunk_id": "0000320193-24-000123-0211",
+              "company": "Apple Inc.",
+              "ticker": "AAPL",
+              "fiscal_year": 2024,
+              "section_name": "Item 8. Financial Statements and Supplementary Data",
+              "item_number": "8",
+              "chunk_type": "prose",
+              "table_name": "",
+              "source_url": "https://www.sec.gov/Archives/edgar/data/320193/000032019324000123/aapl-20240928.htm",
+              "period_end": "2024-09-28",
+              "accession": "0000320193-24-000123",
+              "text": "Apple Inc. \u00b7 10-K FY2024 \u00b7 Item 8. Financial Statements and Supplementary Data \u00b7 Provision for Income Taxes and Effective Tax Rate\nForeign pretax earnings were $77.3 billion, $72.9 billion and $71.3 billion in 2024, 2023 and 2022, respectively.\n\nA reconciliation of the provision for income taxes to the amount computed by applying the statutory federal income tax rate (21% in 2024, 2023 and 2022) to income before provision for income taxes for 2024, 2023 and 2022, is as follows (dollars in millions):"
+            },
+            {
+              "chunk_id": "0000320193-24-000123-0183",
+              "company": "Apple Inc.",
+              "ticker": "AAPL",
+              "fiscal_year": 2024,
+              "section_name": "Item 8. Financial Statements and Supplementary Data",
+              "item_number": "8",
+              "chunk_type": "prose",
+              "table_name": "",
+              "source_url": "https://www.sec.gov/Archives/edgar/data/320193/000032019324000123/aapl-20240928.htm",
+              "period_end": "2024-09-28",
+              "accession": "0000320193-24-000123",
+              "text": "Apple Inc. \u00b7 10-K FY2024 \u00b7 Item 8. Financial Statements and Supplementary Data \u00b7 Note 2 \u2013 Revenue\n(1)Services net sales include amortization of the deferred value of services bundled in the sales price of certain products.\n\nTotal net sales include $7.7 billion of revenue recognized in 2024 that was included in deferred revenue as of September 30, 2023, $8.2 billion of revenue recognized in 2023 that was included in deferred revenue as of September 24, 2022, and $7.5 billion of revenue recognized in 2022 that was included in deferred revenue as of September 25, 2021.\n\nThe Company's proportion of net sales by disaggregated revenue source was generally consistent for each reportable segment in Note 13, \u201cSegment Information and Geographic Data\u201d for 2024, 2023 and 2022, except in Greater China, where iPhone revenue represented a moderately higher proportion of net sales.\n\nAs of September 28, 2024 and September 30, 2023, the Company had total deferred revenue of $12.8 billion and $12.1 billion, respectively. As of September 28, 2024, the Company expects 64% of total deferred revenue to be realized in less than a year, 25% within one-to-two years, 9% within two-to-three years and 2% in greater than three years."
+            },
+            {
+              "chunk_id": "0000320193-24-000123-0158",
+              "company": "Apple Inc.",
+              "ticker": "AAPL",
+              "fiscal_year": 2024,
+              "section_name": "Item 8. Financial Statements and Supplementary Data",
+              "item_number": "8",
+              "chunk_type": "table",
+              "table_name": "CONSOLIDATED STATEMENTS OF OPERATIONS",
+              "source_url": "https://www.sec.gov/Archives/edgar/data/320193/000032019324000123/aapl-20240928.htm",
+              "period_end": "2024-09-28",
+              "accession": "0000320193-24-000123",
+              "text": "Apple Inc. \u00b7 10-K FY2024 \u00b7 Item 8. Financial Statements and Supplementary Data \u00b7 CONSOLIDATED STATEMENTS OF OPERATIONS \u00b7 in millions\n|  |  |  | Years ended |\n|---|---|---|---|\n|  | September 28, 2024 | September 30, 2023 | September 24, 2022 |\n| Net sales: |  |  |  |\n| Products | $294,866 | $298,085 | $316,199 |\n| Services | 96,169 | 85,200 | 78,129 |\n| Total net sales | 391,035 | 383,285 | 394,328 |\n| Cost of sales: |  |  |  |\n| Products | 185,233 | 189,282 | 201,471 |\n| Services | 25,119 | 24,855 | 22,075 |\n| Total cost of sales | 210,352 | 214,137 | 223,546 |\n| Gross margin | 180,683 | 169,148 | 170,782 |\n| Operating expenses: |  |  |  |\n| Research and development | 31,370 | 29,915 | 26,251 |\n| Selling, general and administrative | 26,097 | 24,932 | 25,094 |\n| Total operating expenses | 57,467 | 54,847 | 51,345 |\n| Operating income | 123,216 | 114,301 | 119,437 |\n| Other income/(expense), net | 269 | (565) | (334) |\n| Income before provision for income taxes | 123,485 | 113,736 | 119,103 |\n| Provision for income taxes | 29,749 | 16,741 | 19,300 |\n| Net income | $93,736 | $96,995 | $99,803 |\n| Earnings per share: |  |  |  |\n| Basic | $6.11 | $6.16 | $6.15 |\n| Diluted | $6.08 | $6.13 | $6.11 |\n| Shares used in computing earnings per share: |  |  |  |\n| Basic | 15,343,783 | 15,744,231 | 16,215,963 |\n| Diluted | 15,408,095 | 15,812,547 | 16,325,819 |"
+            },
+            {
+              "chunk_id": "0000320193-24-000123-0137",
+              "company": "Apple Inc.",
+              "ticker": "AAPL",
+              "fiscal_year": 2024,
+              "section_name": "Item 7. Management's Discussion and Analysis",
+              "item_number": "7",
+              "chunk_type": "prose",
+              "table_name": "",
+              "source_url": "https://www.sec.gov/Archives/edgar/data/320193/000032019324000123/aapl-20240928.htm",
+              "period_end": "2024-09-28",
+              "accession": "0000320193-24-000123",
+              "text": "Apple Inc. \u00b7 10-K FY2024 \u00b7 Item 7. Management's Discussion and Analysis \u00b7 Provision for Income Taxes\nThe Company's effective tax rate for 2024 was higher than the statutory federal income tax rate due primarily to a one-time income tax charge of $10.2 billion, net, related to the State Aid Decision (refer to Note 7, \u201cIncome Taxes\u201d in the Notes to Consolidated Financial Statements in Part II, Item 8 of this Form 10-K) and state income taxes, partially offset by a lower effective tax rate on foreign earnings, the impact of the U.S. federal R&D credit, and tax benefits from share-based compensation.\n\nThe Company's effective tax rate for 2024 was higher compared to 2023 due primarily to a one-time income tax charge of $10.2 billion, net, related to the State Aid Decision, a higher effective tax rate on foreign earnings and lower tax benefits from share-based compensation."
+            },
+            {
+              "chunk_id": "0000320193-24-000123-0166",
+              "company": "Apple Inc.",
+              "ticker": "AAPL",
+              "fiscal_year": 2024,
+              "section_name": "Item 8. Financial Statements and Supplementary Data",
+              "item_number": "8",
+              "chunk_type": "table",
+              "table_name": "CONSOLIDATED STATEMENTS OF CASH FLOWS",
+              "source_url": "https://www.sec.gov/Archives/edgar/data/320193/000032019324000123/aapl-20240928.htm",
+              "period_end": "2024-09-28",
+              "accession": "0000320193-24-000123",
+              "text": "Apple Inc. \u00b7 10-K FY2024 \u00b7 Item 8. Financial Statements and Supplementary Data \u00b7 CONSOLIDATED STATEMENTS OF CASH FLOWS \u00b7 in millions\n|  |  |  | Years ended |\n|---|---|---|---|\n|  | September 28, 2024 | September 30, 2023 | September 24, 2022 |\n| Cash, cash equivalents, and restricted cash and cash equivalents, beginning balances | $30,737 | $24,977 | $35,929 |\n| Operating activities: |  |  |  |\n| Net income | 93,736 | 96,995 | 99,803 |\n| Adjustments to reconcile net income to cash generated by operating activities: |  |  |  |\n| Depreciation and amortization | 11,445 | 11,519 | 11,104 |\n| Share-based compensation expense | 11,688 | 10,833 | 9,038 |\n| Other | (2,266) | (2,227) | 1,006 |\n| Changes in operating assets and liabilities: |  |  |  |\n| Accounts receivable, net | (3,788) | (1,688) | (1,823) |\n| Vendor non-trade receivables | (1,356) | 1,271 | (7,520) |\n| Inventories | (1,046) | (1,618) | 1,484 |\n| Other current and non-current assets | (11,731) | (5,684) | (6,499) |\n| Accounts payable | 6,020 | (1,889) | 9,448 |\n| Other current and non-current liabilities | 15,552 | 3,031 | 6,110 |\n| Cash generated by operating activities | 118,254 | 110,543 | 122,151 |\n| Investing activities: |  |  |  |\n| Purchases of marketable securities | (48,656) | (29,513) | (76,923) |\n| Proceeds from maturities of marketable securities | 51,211 | 39,686 | 29,917 |\n| Proceeds from sales of marketable securities | 11,135 | 5,828 | 37,446 |\n| Payments for acquisition of property, plant and equipment | (9,447) | (10,959) | (10,708) |\n| Other | (1,308) | (1,337) | (2,086) |\n| Cash generated by/(used in) investing activities | 2,935 | 3,705 | (22,354) |\n| Financing activities: |  |  |  |\n| Payments for taxes related to net share settlement of equity awards | (5,441) | (5,431) | (6,223) |\n| Payments for dividends and dividend equivalents | (15,234) | (15,025) | (14,841) |\n| Repurchases of common stock | (94,949) | (77,550) | (89,402) |\n| Proceeds from issuance of term debt, net | \u2014 | 5,228 | 5,465 |\n| Repayments of term debt | (9,958) | (11,151) | (9,543) |"
+            },
+            {
+              "chunk_id": "0000320193-24-000123-0167",
+              "company": "Apple Inc.",
+              "ticker": "AAPL",
+              "fiscal_year": 2024,
+              "section_name": "Item 8. Financial Statements and Supplementary Data",
+              "item_number": "8",
+              "chunk_type": "table",
+              "table_name": "CONSOLIDATED STATEMENTS OF CASH FLOWS",
+              "source_url": "https://www.sec.gov/Archives/edgar/data/320193/000032019324000123/aapl-20240928.htm",
+              "period_end": "2024-09-28",
+              "accession": "0000320193-24-000123",
+              "text": "Apple Inc. \u00b7 10-K FY2024 \u00b7 Item 8. Financial Statements and Supplementary Data \u00b7 CONSOLIDATED STATEMENTS OF CASH FLOWS \u00b7 in millions\n|  |  |  | Years ended |\n|---|---|---|---|\n|  | September 28, 2024 | September 30, 2023 | September 24, 2022 |\n| Proceeds from/(Repayments of) commercial paper, net | 3,960 | (3,978) | 3,955 |\n| Other | (361) | (581) | (160) |\n| Cash used in financing activities | (121,983) | (108,488) | (110,749) |\n| Increase/(Decrease) in cash, cash equivalents, and restricted cash and cash equivalents | (794) | 5,760 | (10,952) |\n| Cash, cash equivalents, and restricted cash and cash equivalents, ending balances | $29,943 | $30,737 | $24,977 |\n| Supplemental cash flow disclosure: |  |  |  |\n| Cash paid for income taxes, net | $26,102 | $18,679 | $19,573 |"
+            }
+          ]
+        }
+      ],
+      "case": {
+        "id": "metric-aapl-net_income",
+        "type": "metric",
+        "question": "What was Apple's net income in fiscal 2024?",
+        "tickers": [
+          "AAPL"
+        ],
+        "expected": [
+          {
+            "value": 93736000000,
+            "unit": "usd"
+          }
+        ],
+        "alternatives": [],
+        "evidence": {
+          "AAPL": [
+            "93,736"
+          ]
+        }
+      },
+      "run": 3
+    },
+    {
+      "id": "metric-nvda-operating_income",
+      "type": "metric",
+      "question": "What was NVIDIA's operating income in fiscal year 2024?",
+      "resolved_question": "What was NVIDIA's operating income in fiscal year 2024?",
+      "answer": "NVIDIA's operating income for fiscal year 2024, which ended January 28, 2024, was $32,972 million[1] (about $33.0 billion). That was up from $4,224 million[2] in fiscal 2023, which ended January 29, 2023.\n\nBy segment, Compute & Networking[3] contributed $32,016 million, Graphics contributed $5,846 million, and All Other posted an operating loss of $4,890 million.",
+      "answer_source": "generated",
+      "route": "retrieve",
+      "tickers": [
+        "NVDA"
+      ],
+      "verification_status": "verified",
+      "unverified_figures": [],
+      "citations": 3,
+      "computations": 0,
+      "cache_hit": true,
+      "warning": null,
+      "usage": {
+        "llm_calls": 2,
+        "input_tokens": 9786,
+        "output_tokens": 500,
+        "cost_usd": 0.001229
+      },
+      "latency_ms": 4202,
+      "refused": false,
+      "figures": [
+        {
+          "value": 32972000000,
+          "unit": "usd",
+          "found": true,
+          "via": "expected"
+        }
+      ],
+      "passed": true,
+      "turns_full": [
+        {
+          "raw_question": "What was NVIDIA's operating income in fiscal year 2024?",
+          "response": {
+            "raw_question": "What was NVIDIA's operating income in fiscal year 2024?",
+            "resolved_question": "What was NVIDIA's operating income in fiscal year 2024?",
+            "question_was_resolved": false,
+            "final_answer": "NVIDIA's operating income for fiscal year 2024, which ended January 28, 2024, was $32,972 million[1] (about $33.0 billion). That was up from $4,224 million[2] in fiscal 2023, which ended January 29, 2023.\n\nBy segment, Compute & Networking[3] contributed $32,016 million, Graphics contributed $5,846 million, and All Other posted an operating loss of $4,890 million.",
+            "answer_source": "generated",
+            "error_message": null,
+            "cache_hit": true,
+            "route": "retrieve",
+            "tickers": [
+              "NVDA"
+            ],
+            "plan": {
+              "route": "retrieve",
+              "tickers": [
+                "NVDA"
+              ],
+              "unindexed_companies": [],
+              "fiscal_years": [
+                2024
+              ],
+              "metric_category": "operating_income",
+              "search_queries": [
+                "consolidated statements of income income from operations",
+                "operating income total operating expenses"
+              ],
+              "out_of_scope_reason": ""
+            },
+            "confidence": "high",
+            "citations": [
+              {
+                "n": 1,
+                "chunk_id": "0001045810-24-000029-0249",
+                "company": "NVIDIA Corporation",
+                "ticker": "NVDA",
+                "fiscal_year": 2024,
+                "section_name": "Item 8. Financial Statements and Supplementary Data",
+                "table_name": "Consolidated Statements of Income",
+                "chunk_type": "table",
+                "source_url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581024000029/nvda-20240128.htm",
+                "period_end": "2024-01-28",
+                "quotes": [
+                  "Financial Statements and Supplementary Data \u00b7 Consolidated Statements of Income \u00b7 in millions\n|  |  |  | Year Ended |\n|---|---|---|---|\n|  | Jan 28, 2024 | Jan 29, 2023 | Jan 30, 2022 |\n| Revenue | $60,922 | $26,974 | $26,914 |\n| Cost of revenue | 16,621 | 11,618 | 9,439 |\n| Gross profit | 44,301 | 15,356 | 17,475 |\n| Operating expenses |  |  |  |\n| Research and development | 8,675 | 7,339 | 5,268 |\n| Sales, general and administrative | 2,654 | 2,440 | 2,166 |\n| Acquisition termination cost | \u2014 | 1,353 | \u2014 |\n| Total operating expenses | 11,329 | 11,132 | 7,434 |\n| Operating income | 32,972 | 4,224 | 10,041 |\n| Interest income | 866 | 267 | 29 |\n| Interest expense | (257) | (262) | (236) |\n| Other, net | 237 | (48) | 107 |\n| Other income (expense), net | 846 | (43) | (100) |\n| Income before income tax | 33,818 | 4,181 | 9,941 |\n| Income tax expense (benefit) | 4,058 | (187) | 189 |\n| Net income | $29,760 | $4,368 | $9,752 |\n| Net income per share: |  |  |  |\n| Basic | $12.05 | $1.76 | $3.91 |\n| Diluted | $11.93 | $1.74 | $3.85 |\n| Weighted average shares used in per share computation: |  |  |  |\n| Basic | 2,469 | 2,487 | 2,496 |\n| Diluted | 2,494 | 2,507 | 2,535 |"
+                ]
+              },
+              {
+                "n": 2,
+                "chunk_id": "0001045810-24-000029-0176",
+                "company": "NVIDIA Corporation",
+                "ticker": "NVDA",
+                "fiscal_year": 2024,
+                "section_name": "Item 7. Management's Discussion and Analysis",
+                "table_name": "Fiscal Year 2024 Summary",
+                "chunk_type": "table",
+                "source_url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581024000029/nvda-20240128.htm",
+                "period_end": "2024-01-28",
+                "quotes": [
+                  "Management's Discussion and Analysis \u00b7 Fiscal Year 2024 Summary \u00b7 in millions\n|  |  |  | Year Ended |\n|---|---|---|---|\n|  | Jan 28, 2024 | Jan 29, 2023 | Change |\n|  |  |  | ($ in millions, except per share data) |\n| Revenue | $60,922 | $26,974 | Up 126% |\n| Gross margin | 72.7% | 56.9% | Up 15.8 pts |\n| Operating expenses | $11,329 | $11,132 | Up 2% |\n| Operating income | $32,972 | $4,224 | Up 681% |\n| Net income | $29,760 | $4,368 | Up 581% |\n| Net income per diluted share | $11.93 | $1.74 | Up 586% |"
+                ]
+              },
+              {
+                "n": 3,
+                "chunk_id": "0001045810-24-000029-0382",
+                "company": "NVIDIA Corporation",
+                "ticker": "NVDA",
+                "fiscal_year": 2024,
+                "section_name": "Item 8. Financial Statements and Supplementary Data",
+                "table_name": "Note 17 - Segment Information",
+                "chunk_type": "table",
+                "source_url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581024000029/nvda-20240128.htm",
+                "period_end": "2024-01-28",
+                "quotes": [
+                  "Financial Statements and Supplementary Data \u00b7 Note 17 - Segment Information \u00b7 in millions\n|  | Compute & Networking | Graphics | All Other | Consolidated |\n|---|---|---|---|---|\n|  |  |  |  | (In millions) |\n| Year Ended Jan 28, 2024: |  |  |  |  |\n| Revenue | $47,405 | $13,517 | $\u2014 | $60,922 |\n| Operating income (loss) | $32,016 | $5,846 | $(4,890) | $32,972 |\n| Year Ended Jan 29, 2023: |  |  |  |  |\n| Revenue | $15,068 | $11,906 | $\u2014 | $26,974 |\n| Operating income (loss) | $5,083 | $4,552 | $(5,411) | $4,224 |\n| Year Ended Jan 30, 2022: |  |  |  |  |\n| Revenue | $11,046 | $15,868 | $\u2014 | $26,914 |\n| Operating income (loss) | $4,598 | $8,492 | $(3,049) | $10,041 |"
+                ]
+              }
+            ],
+            "computations": [],
+            "verification": {
+              "status": "verified",
+              "total": 6,
+              "verified": 6,
+              "computed": 0,
+              "unverified": 0,
+              "figures": [
+                {
+                  "text": "$32,972 million",
+                  "kind": "amount",
+                  "value": 32972000000.0,
+                  "tolerance": 505000.0,
+                  "status": "verified",
+                  "source": "xbrl-NVDA-2023-2024"
+                },
+                {
+                  "text": "$33.0 billion",
+                  "kind": "amount",
+                  "value": 33000000000.0,
+                  "tolerance": 50500000.0,
+                  "status": "verified",
+                  "source": "xbrl-NVDA-2023-2024"
+                },
+                {
+                  "text": "$4,224 million",
+                  "kind": "amount",
+                  "value": 4224000000.0,
+                  "tolerance": 505000.0,
+                  "status": "verified",
+                  "source": "xbrl-NVDA-2023-2024"
+                },
+                {
+                  "text": "$32,016 million",
+                  "kind": "amount",
+                  "value": 32016000000.0,
+                  "tolerance": 505000.0,
+                  "status": "verified",
+                  "source": "0001045810-24-000029-0382"
+                },
+                {
+                  "text": "$5,846 million",
+                  "kind": "amount",
+                  "value": 5846000000.0,
+                  "tolerance": 505000.0,
+                  "status": "verified",
+                  "source": "0001045810-24-000029-0382"
+                },
+                {
+                  "text": "$4,890 million",
+                  "kind": "amount",
+                  "value": 4890000000.0,
+                  "tolerance": 505000.0,
+                  "status": "verified",
+                  "source": "0001045810-24-000029-0382"
+                }
+              ]
+            },
+            "chart": null,
+            "suggested_tickers": [],
+            "usage": {
+              "llm_calls": 2,
+              "input_tokens": 9786,
+              "output_tokens": 500,
+              "cost_usd": 0.001229,
+              "llm_latency_ms": 4092,
+              "by_node": [
+                {
+                  "node": "plan",
+                  "effort": "low",
+                  "latency_ms": 1299,
+                  "input_tokens": 2012,
+                  "output_tokens": 101
+                },
+                {
+                  "node": "answer",
+                  "effort": "medium",
+                  "latency_ms": 2793,
+                  "input_tokens": 7774,
+                  "output_tokens": 399
+                }
+              ],
+              "latency_ms": 4201
+            }
+          },
+          "draft_answer": "NVIDIA's operating income for fiscal year 2024, which ended January 28, 2024, was $32,972 million[1] (about $33.0 billion). That was up from $4,224 million[2] in fiscal 2023, which ended January 29, 2023.\n\nBy segment, Compute & Networking[3] contributed $32,016 million, Graphics contributed $5,846 million, and All Other posted an operating loss of $4,890 million.",
+          "plan": {
+            "route": "retrieve",
+            "tickers": [
+              "NVDA"
+            ],
+            "unindexed_companies": [],
+            "fiscal_years": [
+              2024
+            ],
+            "metric_category": "operating_income",
+            "search_queries": [
+              "consolidated statements of income income from operations",
+              "operating income total operating expenses"
+            ],
+            "out_of_scope_reason": ""
+          },
+          "repair_attempts": 0,
+          "chunks": [
+            {
+              "chunk_id": "xbrl-NVDA-2023-2024",
+              "company": "NVIDIA Corporation",
+              "ticker": "NVDA",
+              "fiscal_year": 2024,
+              "section_name": "SEC XBRL financial data",
+              "item_number": "",
+              "chunk_type": "xbrl",
+              "table_name": "Financial data (XBRL)",
+              "source_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=NVDA&type=10-K",
+              "period_end": "2024-01-28",
+              "accession": "",
+              "text": "NVIDIA Corporation (NVDA) \u00b7 SEC XBRL financial data \u00b7 as reported in 10-K filings\n| Metric | FY2023 (ended 2023-01-29) | FY2024 (ended 2024-01-28) |\n|---|---|---|\n| Revenue | $26,974 million | $60,922 million |\n| Cost of revenue | $11,618 million | $16,621 million |\n| Gross profit | $15,356 million | $44,301 million |\n| Research and development | $7,339 million | $8,675 million |\n| Selling, general and administrative | $2,440 million | $2,654 million |\n| Operating income | $4,224 million | $32,972 million |\n| Net income | $4,368 million | $29,760 million |\n| Diluted EPS (split-adjusted) | $0.174 | $1.193 |\n| Operating cash flow | $5,641 million | $28,090 million |\n| Capital expenditures | $1,833 million | $1,069 million |\n| Total assets | $41,182 million | $65,728 million |\n| Total liabilities | $19,081 million | $22,750 million |\n| Stockholders' equity | $22,101 million | $42,978 million |\n| Cash and cash equivalents | $3,389 million | $7,280 million |\n| Long-term debt | $9,703 million | $8,459 million |\n| Diluted weighted-average shares (split-adjusted) | 25,070 million shares | 24,940 million shares |\n| Free cash flow (operating cash flow \u2212 capex) | $3,808 million | $27,021 million |"
+            },
+            {
+              "chunk_id": "0001045810-24-000029-0192",
+              "company": "NVIDIA Corporation",
+              "ticker": "NVDA",
+              "fiscal_year": 2024,
+              "section_name": "Item 7. Management's Discussion and Analysis",
+              "item_number": "7",
+              "chunk_type": "table",
+              "table_name": "Results of Operations",
+              "source_url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581024000029/nvda-20240128.htm",
+              "period_end": "2024-01-28",
+              "accession": "0001045810-24-000029",
+              "text": "NVIDIA Corporation \u00b7 10-K FY2024 \u00b7 Item 7. Management's Discussion and Analysis \u00b7 Results of Operations\n|  |  | Year Ended |\n|---|---|---|\n|  | Jan 28, 2024 | Jan 29, 2023 |\n| Revenue | 100.0% | 100.0% |\n| Cost of revenue | 27.3 | 43.1 |\n| Gross profit | 72.7 | 56.9 |\n| Operating expenses |  |  |\n| Research and development | 14.2 | 27.2 |\n| Sales, general and administrative | 4.4 | 9.1 |\n| Acquisition termination cost | \u2014 | 5.0 |\n| Total operating expenses | 18.6 | 41.3 |\n| Operating income | 54.1 | 15.6 |\n| Interest income | 1.4 | 1.0 |\n| Interest expense | (0.4) | (1.0) |\n| Other, net | 0.4 | (0.1) |\n| Other income (expense), net | 1.4 | (0.1) |\n| Income before income tax | 55.5 | 15.5 |\n| Income tax expense (benefit) | 6.6 | (0.7) |\n| Net income | 48.9% | 16.2% |"
+            },
+            {
+              "chunk_id": "0001045810-24-000029-0382",
+              "company": "NVIDIA Corporation",
+              "ticker": "NVDA",
+              "fiscal_year": 2024,
+              "section_name": "Item 8. Financial Statements and Supplementary Data",
+              "item_number": "8",
+              "chunk_type": "table",
+              "table_name": "Note 17 - Segment Information",
+              "source_url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581024000029/nvda-20240128.htm",
+              "period_end": "2024-01-28",
+              "accession": "0001045810-24-000029",
+              "text": "NVIDIA Corporation \u00b7 10-K FY2024 \u00b7 Item 8. Financial Statements and Supplementary Data \u00b7 Note 17 - Segment Information \u00b7 in millions\n|  | Compute & Networking | Graphics | All Other | Consolidated |\n|---|---|---|---|---|\n|  |  |  |  | (In millions) |\n| Year Ended Jan 28, 2024: |  |  |  |  |\n| Revenue | $47,405 | $13,517 | $\u2014 | $60,922 |\n| Operating income (loss) | $32,016 | $5,846 | $(4,890) | $32,972 |\n| Year Ended Jan 29, 2023: |  |  |  |  |\n| Revenue | $15,068 | $11,906 | $\u2014 | $26,974 |\n| Operating income (loss) | $5,083 | $4,552 | $(5,411) | $4,224 |\n| Year Ended Jan 30, 2022: |  |  |  |  |\n| Revenue | $11,046 | $15,868 | $\u2014 | $26,914 |\n| Operating income (loss) | $4,598 | $8,492 | $(3,049) | $10,041 |"
+            },
+            {
+              "chunk_id": "0001045810-24-000029-0195",
+              "company": "NVIDIA Corporation",
+              "ticker": "NVDA",
+              "fiscal_year": 2024,
+              "section_name": "Item 7. Management's Discussion and Analysis",
+              "item_number": "7",
+              "chunk_type": "prose",
+              "table_name": "",
+              "source_url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581024000029/nvda-20240128.htm",
+              "period_end": "2024-01-28",
+              "accession": "0001045810-24-000029",
+              "text": "NVIDIA Corporation \u00b7 10-K FY2024 \u00b7 Item 7. Management's Discussion and Analysis \u00b7 Operating Income by Reportable Segments\nCompute & Networking revenue \u2013 The year-on-year increase was due to higher Data Center revenue. Compute grew 266% due to higher shipments of the NVIDIA Hopper GPU computing platform for the training and inference of LLMs, recommendation engines and generative AI applications. Networking was up 133% due to higher shipments of InfiniBand.\n\nGraphics revenue \u2013 The year-on-year increase was led by growth in Gaming of 15% driven by higher sell-in to partners following the normalization of channel inventory levels.\n\nReportable segment operating income \u2013 The year-on-year increase in Compute & Networking and Graphics operating income was driven by higher revenue.\n\nAll Other operating loss - The year-on-year decrease was due to the $1.4 billion Arm acquisition termination cost in fiscal year 2023, partially offset by a $839 million increase in stock-based compensation expense in fiscal year 2024."
+            },
+            {
+              "chunk_id": "0001045810-24-000029-0249",
+              "company": "NVIDIA Corporation",
+              "ticker": "NVDA",
+              "fiscal_year": 2024,
+              "section_name": "Item 8. Financial Statements and Supplementary Data",
+              "item_number": "8",
+              "chunk_type": "table",
+              "table_name": "Consolidated Statements of Income",
+              "source_url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581024000029/nvda-20240128.htm",
+              "period_end": "2024-01-28",
+              "accession": "0001045810-24-000029",
+              "text": "NVIDIA Corporation \u00b7 10-K FY2024 \u00b7 Item 8. Financial Statements and Supplementary Data \u00b7 Consolidated Statements of Income \u00b7 in millions\n|  |  |  | Year Ended |\n|---|---|---|---|\n|  | Jan 28, 2024 | Jan 29, 2023 | Jan 30, 2022 |\n| Revenue | $60,922 | $26,974 | $26,914 |\n| Cost of revenue | 16,621 | 11,618 | 9,439 |\n| Gross profit | 44,301 | 15,356 | 17,475 |\n| Operating expenses |  |  |  |\n| Research and development | 8,675 | 7,339 | 5,268 |\n| Sales, general and administrative | 2,654 | 2,440 | 2,166 |\n| Acquisition termination cost | \u2014 | 1,353 | \u2014 |\n| Total operating expenses | 11,329 | 11,132 | 7,434 |\n| Operating income | 32,972 | 4,224 | 10,041 |\n| Interest income | 866 | 267 | 29 |\n| Interest expense | (257) | (262) | (236) |\n| Other, net | 237 | (48) | 107 |\n| Other income (expense), net | 846 | (43) | (100) |\n| Income before income tax | 33,818 | 4,181 | 9,941 |\n| Income tax expense (benefit) | 4,058 | (187) | 189 |\n| Net income | $29,760 | $4,368 | $9,752 |\n| Net income per share: |  |  |  |\n| Basic | $12.05 | $1.76 | $3.91 |\n| Diluted | $11.93 | $1.74 | $3.85 |\n| Weighted average shares used in per share computation: |  |  |  |\n| Basic | 2,469 | 2,487 | 2,496 |\n| Diluted | 2,494 | 2,507 | 2,535 |"
+            },
+            {
+              "chunk_id": "0001045810-24-000029-0257",
+              "company": "NVIDIA Corporation",
+              "ticker": "NVDA",
+              "fiscal_year": 2024,
+              "section_name": "Item 8. Financial Statements and Supplementary Data",
+              "item_number": "8",
+              "chunk_type": "table",
+              "table_name": "Consolidated Statements of Cash Flows",
+              "source_url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581024000029/nvda-20240128.htm",
+              "period_end": "2024-01-28",
+              "accession": "0001045810-24-000029",
+              "text": "NVIDIA Corporation \u00b7 10-K FY2024 \u00b7 Item 8. Financial Statements and Supplementary Data \u00b7 Consolidated Statements of Cash Flows \u00b7 in millions\n|  |  |  | Year Ended |\n|---|---|---|---|\n|  | Jan 28, 2024 | Jan 29, 2023 | Jan 30, 2022 |\n| Cash flows from operating activities: |  |  |  |\n| Net income | $29,760 | $4,368 | $9,752 |\n| Adjustments to reconcile net income to net cash provided by operating activities: |  |  |  |\n| Stock-based compensation expense | 3,549 | 2,709 | 2,004 |\n| Depreciation and amortization | 1,508 | 1,544 | 1,174 |\n| Deferred income taxes | (2,489) | (2,164) | (406) |\n| (Gains) losses on investments in non-affiliated entities, net | (238) | 45 | (100) |\n| Acquisition termination cost | \u2014 | 1,353 | \u2014 |\n| Other | (278) | (7) | 47 |\n| Changes in operating assets and liabilities, net of acquisitions: |  |  |  |\n| Accounts receivable | (6,172) | 822 | (2,215) |\n| Inventories | (98) | (2,554) | (774) |\n| Prepaid expenses and other assets | (1,522) | (1,517) | (1,715) |\n| Accounts payable | 1,531 | (551) | 568 |\n| Accrued and other current liabilities | 2,025 | 1,341 | 581 |\n| Other long-term liabilities | 514 | 252 | 192 |\n| Net cash provided by operating activities | 28,090 | 5,641 | 9,108 |\n| Cash flows from investing activities: |  |  |  |\n| Proceeds from maturities of marketable securities | 9,732 | 19,425 | 15,197 |\n| Proceeds from sales of marketable securities | 50 | 1,806 | 1,023 |\n| Purchases of marketable securities | (18,211) | (11,897) | (24,787) |\n| Purchases related to property and equipment and intangible assets | (1,069) | (1,833) | (976) |\n| Acquisitions, net of cash acquired | (83) | (49) | (263) |\n| Investments in non-affiliated entities and other, net | (985) | (77) | (24) |\n| Net cash provided by (used in) investing activities | (10,566) | 7,375 | (9,830) |\n| Cash flows from financing activities: |  |  |  |\n| Proceeds related to employee stock plans | 403 | 355 | 281 |\n| Payments related to repurchases of common stock | (9,533) | (10,039) | \u2014 |\n| Payments related to tax on restricted stock units | (2,783) | (1,475) | (1,904) |\n| Repayment of debt | (1,250) | \u2014 | (1,000) |\n| Dividends paid | (395) | (398) | (399) |"
+            },
+            {
+              "chunk_id": "0001045810-24-000029-0203",
+              "company": "NVIDIA Corporation",
+              "ticker": "NVDA",
+              "fiscal_year": 2024,
+              "section_name": "Item 7. Management's Discussion and Analysis",
+              "item_number": "7",
+              "chunk_type": "prose",
+              "table_name": "",
+              "source_url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581024000029/nvda-20240128.htm",
+              "period_end": "2024-01-28",
+              "accession": "0001045810-24-000029",
+              "text": "NVIDIA Corporation \u00b7 10-K FY2024 \u00b7 Item 7. Management's Discussion and Analysis \u00b7 Income Taxes\nWe recognized income tax expense of $4.1 billion for fiscal year 2024 and income tax benefit of $187 million for fiscal year 2023. Income tax as a percentage of income before income tax was an expense of 12.0% for fiscal year 2024 and a benefit of 4.5% for fiscal year 2023.\n\nDuring the third quarter of fiscal year 2024, the Internal Revenue Service, or IRS, audit of our federal income tax returns for fiscal years 2018 and 2019 was resolved. We recognized a non-cash net benefit of $145 million, related to this IRS audit resolution, for effectively settled positions. This benefit consists of a reduction in unrecognized tax benefits of $236 million and related accrued interest of $17 million, net of federal benefit, partially offset by additional cash tax payments and reductions in tax attribute carryforwards of $108 million.\n\nThe effective tax rate increased due to a decreased impact of tax benefits from the FDII deduction, stock-based compensation, and the U.S. federal research tax credit, relative to the increase in income before income tax. The increase in the effective tax rate was partially offset by a benefit due to the IRS audit resolution."
+            },
+            {
+              "chunk_id": "0001045810-24-000029-0176",
+              "company": "NVIDIA Corporation",
+              "ticker": "NVDA",
+              "fiscal_year": 2024,
+              "section_name": "Item 7. Management's Discussion and Analysis",
+              "item_number": "7",
+              "chunk_type": "table",
+              "table_name": "Fiscal Year 2024 Summary",
+              "source_url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581024000029/nvda-20240128.htm",
+              "period_end": "2024-01-28",
+              "accession": "0001045810-24-000029",
+              "text": "NVIDIA Corporation \u00b7 10-K FY2024 \u00b7 Item 7. Management's Discussion and Analysis \u00b7 Fiscal Year 2024 Summary \u00b7 in millions\n|  |  |  | Year Ended |\n|---|---|---|---|\n|  | Jan 28, 2024 | Jan 29, 2023 | Change |\n|  |  |  | ($ in millions, except per share data) |\n| Revenue | $60,922 | $26,974 | Up 126% |\n| Gross margin | 72.7% | 56.9% | Up 15.8 pts |\n| Operating expenses | $11,329 | $11,132 | Up 2% |\n| Operating income | $32,972 | $4,224 | Up 681% |\n| Net income | $29,760 | $4,368 | Up 581% |\n| Net income per diluted share | $11.93 | $1.74 | Up 586% |"
+            },
+            {
+              "chunk_id": "0001045810-24-000029-0251",
+              "company": "NVIDIA Corporation",
+              "ticker": "NVDA",
+              "fiscal_year": 2024,
+              "section_name": "Item 8. Financial Statements and Supplementary Data",
+              "item_number": "8",
+              "chunk_type": "table",
+              "table_name": "Consolidated Statements of Comprehensive Income",
+              "source_url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581024000029/nvda-20240128.htm",
+              "period_end": "2024-01-28",
+              "accession": "0001045810-24-000029",
+              "text": "NVIDIA Corporation \u00b7 10-K FY2024 \u00b7 Item 8. Financial Statements and Supplementary Data \u00b7 Consolidated Statements of Comprehensive Income \u00b7 in millions\n|  |  |  | Year Ended |\n|---|---|---|---|\n|  | Jan 28, 2024 | Jan 29, 2023 | Jan 30, 2022 |\n| Net income | $29,760 | $4,368 | $9,752 |\n| Other comprehensive income (loss), net of tax |  |  |  |\n| Available-for-sale securities: |  |  |  |\n| Net change in unrealized gain (loss) | 80 | (31) | (16) |\n| Reclassification adjustments for net realized gain included in net income | \u2014 | 1 | \u2014 |\n| Net change in unrealized gain (loss) | 80 | (30) | (16) |\n| Cash flow hedges: |  |  |  |\n| Net change in unrealized gain (loss) | 38 | 47 | (43) |\n| Reclassification adjustments for net realized gain (loss) included in net income | (48) | (49) | 29 |\n| Net change in unrealized loss | (10) | (2) | (14) |\n| Other comprehensive income (loss), net of tax | 70 | (32) | (30) |\n| Total comprehensive income | $29,830 | $4,336 | $9,722 |"
+            }
+          ]
+        }
+      ],
+      "case": {
+        "id": "metric-nvda-operating_income",
+        "type": "metric",
+        "question": "What was NVIDIA's operating income in fiscal year 2024?",
+        "tickers": [
+          "NVDA"
+        ],
+        "expected": [
+          {
+            "value": 32972000000,
+            "unit": "usd"
+          }
+        ],
+        "alternatives": [],
+        "evidence": {
+          "NVDA": [
+            "32,972"
+          ]
+        }
+      },
+      "run": 3
+    }
+  ]
+}

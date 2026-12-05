@@ -1,0 +1,164 @@
+{
+  "out": {
+    "guestThreads": [
+      {
+        "id": "ffa6777c-56ea-4395-a87c-4368671a257a",
+        "title": "What was Netflix's net income and operating margin",
+        "shared": false
+      },
+      {
+        "id": "e2463604-3f4c-425e-adf1-e4f4897d073b",
+        "title": "How did NVIDIA's revenue grow from fiscal 2023 to",
+        "shared": false
+      },
+      {
+        "id": "6c27ef0e-a80b-4605-85d1-61c8921e543f",
+        "title": "Compare Microsoft and Alphabet operating income in",
+        "shared": false
+      },
+      {
+        "id": "d171d10f-0213-471f-9eda-d6c17ca4003f",
+        "title": "What was Apple's revenue in fiscal 2024?",
+        "shared": false
+      }
+    ],
+    "guestMe": {
+      "id": "bbbe57fb-a7d6-4983-a9f9-1b1107bddbc4",
+      "kind": "anonymous",
+      "role": "user",
+      "email": null,
+      "can_ingest": true
+    },
+    "guestUsage": {
+      "questions_today": 5,
+      "quota": 20,
+      "remaining": 15,
+      "cost_today_usd": 0.0136,
+      "resets_at": "2026-12-05T00:00:00+00:00"
+    },
+    "settingsGuestShot": "docs/qa/phase-e/shots/e4-settings-guest.png",
+    "usageText": "Settings\nAccount\n\nYou're using FinRAG as a guest. Create a free account to keep your threads across devices, get a higher daily limit and use API keys.\n\nCreate account\nSign in\nEmail\nPassword\n\nAt least 8 characters.\n\nCreate account\nUsage today\n\nLimits reset at midnight UTC.\n\n5 of 20 questions\n$0.01 in model usage\nAPI keys\n\nUse FinRAG from scripts and notebooks. Every endpoint in the web app is available over the API.\n\nCreate an account to use API keys.\n\nAppearance\nLight\nDark\nMatch system\nDelete my data\n\nPermanently delete this browser’s threads, answers and uploaded documents.\n\nThis can’t be undone. See the privacy page for what is stored.\n\nDelete everything",
+    "validation": {
+      "email": "Please include an '@' in the email address. 'not-an-email' is missing an '@'.",
+      "password": "Please lengthen this text to 8 characters or more (you are currently using 5 characters)."
+    },
+    "serverValidation": {
+      "status": 422,
+      "body": "{\"error\":{\"code\":\"validation_error\",\"message\":\"email: String should have at least 3 characters; password: String should have at least 8 characters\",\"request_id\":\"b600eaf129bc\",\"fields\":[{\"field\":\"email\",\"message\":\"String should have at least 3 characters\"},{\"field\":\"password\",\"message\":\"String should have at least 8 characters\"}]}}"
+    },
+    "registeredShot": "docs/qa/phase-e/shots/e4-settings-registered.png",
+    "me1": {
+      "id": "bbbe57fb-a7d6-4983-a9f9-1b1107bddbc4",
+      "kind": "account",
+      "role": "admin",
+      "email": "qa-phase-e-1-1796413849521@example.com",
+      "can_ingest": true
+    },
+    "threadsAfterRegister": [
+      {
+        "id": "ffa6777c-56ea-4395-a87c-4368671a257a",
+        "title": "What was Netflix's net income and operating margin"
+      },
+      {
+        "id": "e2463604-3f4c-425e-adf1-e4f4897d073b",
+        "title": "How did NVIDIA's revenue grow from fiscal 2023 to"
+      },
+      {
+        "id": "6c27ef0e-a80b-4605-85d1-61c8921e543f",
+        "title": "Compare Microsoft and Alphabet operating income in"
+      },
+      {
+        "id": "d171d10f-0213-471f-9eda-d6c17ca4003f",
+        "title": "What was Apple's revenue in fiscal 2024?"
+      }
+    ],
+    "sidebar": "Companies\nCompare\nLibrary\nOperations",
+    "duplicate": {
+      "status": 409,
+      "body": "{\"error\":{\"code\":\"conflict\",\"message\":\"You're already signed in. Sign out to create another account.\",\"request_id\":\"ecfe74c9feaf\"}}"
+    },
+    "shareThread": "e2463604-3f4c-425e-adf1-e4f4897d073b",
+    "menu": [
+      "Create share link",
+      "Export Markdown",
+      "Feature on landing page",
+      "Print / save as PDF",
+      "Delete thread"
+    ],
+    "exportName": "how-did-nvidia-s-revenue-grow-from-fisca.md",
+    "export": "# How did NVIDIA's revenue grow from fiscal 2023 to\n\n_Exported from FinRAG on 12/5/2026_\n\n## How did NVIDIA's revenue grow from fiscal 2023 to fiscal 2024?\n\nNVIDIA's revenue grew about 126%, from $26,974 million in fiscal 2023 to $60,922 million in fiscal 2024, an increase of about $33,948 million (computed from the XBRL figures). Both years are NVIDIA's own fiscal years, so no calendar alignment is needed. FY2023 ended 2023-01-29 and FY2024 ended 2024-01-28[1].\n\n**Revenue summary**\n\n| Fiscal year | Period end | Revenue | Change |\n|---|---|---|---|\n| FY2023 | Jan 29, 2023 | $26,974 million ($27.0 billion) | — |\n| FY2024 | Jan 28, 2024 | $60,922 million ($60.9 billion) | +125.9% (+$33,948 million) |\n\nThe 10-K describes the same result: revenue for fiscal year 2024 was $60.9 billion, up 126% from a year ago.[2]\n\n**What drove the growth**\n\n- **Data Center** was the main driver. Data Center revenue for fiscal year 2024 was up 217%.[2] Compute grew 266% due to higher shipments of the NVIDIA Hopper GPU computing platform for the training and inference of LLMs, recommendation engines and generative AI applications.[3] Networking was up 133% due to higher shipments of InfiniBand.[3]\n- **Gaming** revenue for fiscal year 2024 was $10.4 billion, up 15% from fiscal year 2023.[4]\n- **Automotive** revenue for fiscal year 2024 was $1.1 billion, up 21% from fiscal year 2023.[4]\n- **Professional Visualization** revenue for fiscal year 2024 was $1.6 billion, up 1% from fiscal year 2023.[4]\n\nTh",
+    "toast": [
+      "",
+      "",
+      "Share link copied\n\nAnyone with the link can read this thread."
+    ],
+    "shareUrl": "http://localhost:3000/shared/58-FKNEhEtNZpx1AzHcS_A",
+    "threadShot": "docs/qa/phase-e/shots/e4-thread-shared.png",
+    "renameHint": "",
+    "titlesAfterRename": [
+      "What was Netflix's net income and operating margin",
+      "How did NVIDIA's revenue grow from fiscal 2023 to",
+      "Compare Microsoft and Alphabet operating income in",
+      "What was Apple's revenue in fiscal 2024?"
+    ],
+    "shared": {
+      "text": "FinRAG\nShared research thread · read-only\nAsk your own question\nHow did NVIDIA's revenue grow from fiscal 2023 to\n\nDec 5, 2026\n\nHow did NVIDIA's revenue grow from fiscal 2023 to fiscal 2024?\n\nNVIDIA's revenue grew about 126%, from $26,974 million in fiscal 2023 to $60,922 million in fiscal 2024, an increase of about $33,948 million (computed from the XBRL figures). Both years are NVIDIA's own fiscal years, so no calendar alignment is needed. FY2023 ended 2023-01-29 and FY2024 ended 2024-01-281.\n\nRevenue summary\n\nFiscal year\tPeriod end\tRevenue\tChange\nFY2023\tJan 29, 2023\t$26,974 million ($27.0 billion)\t—\nFY2024\tJan 28, 2024\t$60,922 million ($60.9 billion)\t+125.9% (+$33,948 million)\n\nThe 10-K describes the same result: revenue for fiscal year 2024 was $60.9 billion, up 126% from a year ago.2\n\nWhat drove the growth\n\nData Center was the main driver. Data Center revenue for fiscal year 2024 was up 217%.2 Compute grew 266% due to higher shipments of the NVIDIA Hopper GPU computing platform for the training and inference of LLMs, recommendation engines and generative AI applications.3 Networking was up 133% due to higher shipments of InfiniBand.3\nGaming revenue for fiscal year 2024 was $10.4 billion, up 15% from fiscal year 2023.4\nAutomotive revenue for fiscal year 2024 was $1.1 billion, up 21% from fiscal year 2023.4\nProfessional Visualization revenue for fiscal year 2024 was $1.6 billion, up 1% from fiscal year 2023.4\n\nThe documents give Data Center's growth rate but not its dollar",
+      "composer": 0,
+      "chips": 10,
+      "evidence": "Evidence\nSource 2 of 5\n\nNVIDIA Corporation\n\nForm 10-K · FY2024 · period ended Jan 28, 2024\n\nItem 7. Management's Discussion and Analysis\n\nOpen the filing on SEC.gov\n(0001045810-24-000029)\n\nWe are monitoring the impact of the geopolitical conflict in and around Israel on our operations, including the health and safety of our approximately 3,700 employees in the region who primarily support the rese"
+    },
+    "sharedShot": "docs/qa/phase-e/shots/e4-shared-readonly.png",
+    "strangerThread": "Thread not found\n\nIt may have been deleted, or it belongs to another account.\n\nStart a new thread",
+    "strangerThreadShot": "docs/qa/phase-e/shots/e4-stranger-thread.png",
+    "strangerTurnsApi": 404,
+    "me2": {
+      "id": "d57afd4a-86f5-41df-8aa1-afb8a7a44c44",
+      "kind": "account",
+      "role": "user",
+      "email": "qa-phase-e-2-1796413849521@example.com",
+      "can_ingest": true
+    },
+    "acct2Thread": "Thread not found\n\nIt may have been deleted, or it belongs to another account.\n\nStart a new thread",
+    "acct2TurnsApi": 404,
+    "acct2Rename": 404,
+    "acct2Share": 404,
+    "acct2Delete": 404,
+    "wrongPw": [
+      "Wrong email or password."
+    ],
+    "wrongPwShot": "docs/qa/phase-e/shots/e4-wrong-password.png",
+    "relogin": "ok"
+  },
+  "consoleLog": [
+    {
+      "tag": "shared-fresh",
+      "url": "http://localhost:3000/app/s/e2463604-3f4c-425e-adf1-e4f4897d073b",
+      "type": "error",
+      "text": "Failed to load resource: the server responded with a status of 404 (Not Found)"
+    },
+    {
+      "tag": "shared-fresh",
+      "url": "http://localhost:3000/app/s/e2463604-3f4c-425e-adf1-e4f4897d073b",
+      "type": "error",
+      "text": "Failed to load resource: the server responded with a status of 404 (Not Found)"
+    },
+    {
+      "tag": "acct2",
+      "url": "http://localhost:3000/app/s/e2463604-3f4c-425e-adf1-e4f4897d073b",
+      "type": "error",
+      "text": "Failed to load resource: the server responded with a status of 404 (Not Found)"
+    },
+    {
+      "tag": "acct2",
+      "url": "http://localhost:3000/app/s/e2463604-3f4c-425e-adf1-e4f4897d073b",
+      "type": "error",
+      "text": "Failed to load resource: the server responded with a status of 404 (Not Found)"
+    },
+    {
+      "tag": "acct2",
+      "url": "http://localhost:3000/app/settings",
+      "type": "error",
+      "text": "Failed to load resource: the server responded with a status of 401 (Unauthorized)"
+    }
+  ]
+}

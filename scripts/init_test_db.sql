@@ -1,0 +1,4 @@
+CREATE EXTENSION IF NOT EXISTS vector;
+CREATE DATABASE finrag_test;
+\c finrag_test
+CREATE EXTENSION IF NOT EXISTS vector;

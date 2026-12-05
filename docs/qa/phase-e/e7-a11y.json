@@ -1,0 +1,686 @@
+{
+  "out": {
+    "axe": [
+      {
+        "label": "landing-light",
+        "url": "http://localhost:3000/",
+        "violations": [
+          {
+            "id": "color-contrast",
+            "impact": "serious",
+            "help": "Elements must meet minimum color contrast ratio thresholds",
+            "n": 13,
+            "targets": [
+              "li:nth-child(1) > .gap-3.flex.items-center > .font-mono.text-fg-subtle",
+              "li:nth-child(2) > .gap-3.flex.items-center > .font-mono.text-fg-subtle",
+              "li:nth-child(3) > .gap-3.flex.items-center > .font-mono.text-fg-subtle",
+              "li:nth-child(4) > .gap-3.flex.items-center > .font-mono.text-fg-subtle"
+            ],
+            "summary": "Fix any of the following:\n  Element has insufficient color contrast of 4.25 (foreground color: #737b8c, background color: #ffffff, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1"
+          }
+        ]
+      },
+      {
+        "label": "app-home-light",
+        "url": "http://localhost:3000/app",
+        "violations": [
+          {
+            "id": "color-contrast",
+            "impact": "serious",
+            "help": "Elements must meet minimum color contrast ratio thresholds",
+            "n": 20,
+            "targets": [
+              ".hover\\:border-border-strong",
+              "kbd",
+              ".mb-1\\.5",
+              ".relative.group:nth-child(1) > .pr-8.pl-2\\.5.py-1\\.5 > .group-hover\\:hidden.text-\\[11px\\].ml-auto"
+            ],
+            "summary": "Fix any of the following:\n  Element has insufficient color contrast of 4.25 (foreground color: #737b8c, background color: #ffffff, font size: 9.8pt (13px), font weight: normal). Expected contrast ratio of 4.5:1"
+          }
+        ]
+      },
+      {
+        "label": "thread-light",
+        "url": "http://localhost:3000/app/s/e2463604-3f4c-425e-adf1-e4f4897d073b",
+        "violations": [
+          {
+            "id": "color-contrast",
+            "impact": "serious",
+            "help": "Elements must meet minimum color contrast ratio thresholds",
+            "n": 18,
+            "targets": [
+              ".hover\\:border-border-strong",
+              "kbd",
+              ".mb-1\\.5",
+              ".relative.group:nth-child(1) > .pr-8.pl-2\\.5.hover\\:bg-surface-2\\/70 > .group-hover\\:hidden.ml-auto.text-\\[11px\\]"
+            ],
+            "summary": "Fix any of the following:\n  Element has insufficient color contrast of 4.25 (foreground color: #737b8c, background color: #ffffff, font size: 9.8pt (13px), font weight: normal). Expected contrast ratio of 4.5:1"
+          },
+          {
+            "id": "empty-table-header",
+            "impact": "minor",
+            "help": "Table header text should not be empty",
+            "n": 3,
+            "targets": [
+              ".opacity-60.transition-opacity.hover\\:opacity-100:nth-child(3) > table > thead > tr > th:nth-child(1)",
+              ".opacity-60.transition-opacity.hover\\:opacity-100:nth-child(3) > table > thead > tr > th:nth-child(2)",
+              ".opacity-60.transition-opacity.hover\\:opacity-100:nth-child(3) > table > thead > tr > th:nth-child(3)"
+            ],
+            "summary": "Fix any of the following:\n  Element does not have text that is visible to screen readers\n  Element's default semantics were not overridden with role=\"none\" or role=\"presentation\""
+          }
+        ]
+      },
+      {
+        "label": "company-light",
+        "url": "http://localhost:3000/app/c/AAPL",
+        "violations": [
+          {
+            "id": "color-contrast",
+            "impact": "serious",
+            "help": "Elements must meet minimum color contrast ratio thresholds",
+            "n": 28,
+            "targets": [
+              ".hover\\:border-border-strong",
+              "kbd",
+              ".mb-1\\.5",
+              ".group.relative:nth-child(1) > .pr-8.pl-2\\.5.py-1\\.5 > .group-hover\\:hidden.ml-auto.text-\\[11px\\]"
+            ],
+            "summary": "Fix any of the following:\n  Element has insufficient color contrast of 4.25 (foreground color: #737b8c, background color: #ffffff, font size: 9.8pt (13px), font weight: normal). Expected contrast ratio of 4.5:1"
+          },
+          {
+            "id": "empty-table-header",
+            "impact": "minor",
+            "help": "Table header text should not be empty",
+            "n": 1,
+            "targets": [
+              "th:nth-child(5)"
+            ],
+            "summary": "Fix any of the following:\n  Element does not have text that is visible to screen readers\n  Element's default semantics were not overridden with role=\"none\" or role=\"presentation\""
+          }
+        ]
+      },
+      {
+        "label": "compare-light",
+        "url": "http://localhost:3000/app/compare?t=AAPL,MSFT&m=revenue",
+        "violations": [
+          {
+            "id": "color-contrast",
+            "impact": "serious",
+            "help": "Elements must meet minimum color contrast ratio thresholds",
+            "n": 22,
+            "targets": [
+              ".hover\\:border-border-strong",
+              "kbd",
+              ".mb-1\\.5",
+              ".group.relative:nth-child(1) > .pr-8.pl-2\\.5.text-\\[13px\\] > .group-hover\\:hidden.text-\\[11px\\].ml-auto"
+            ],
+            "summary": "Fix any of the following:\n  Element has insufficient color contrast of 4.25 (foreground color: #737b8c, background color: #ffffff, font size: 9.8pt (13px), font weight: normal). Expected contrast ratio of 4.5:1"
+          }
+        ]
+      },
+      {
+        "label": "settings-light",
+        "url": "http://localhost:3000/app/settings",
+        "violations": [
+          {
+            "id": "color-contrast",
+            "impact": "serious",
+            "help": "Elements must meet minimum color contrast ratio thresholds",
+            "n": 18,
+            "targets": [
+              ".hover\\:border-border-strong",
+              "kbd",
+              ".mb-1\\.5",
+              "li:nth-child(1) > .pr-8.pl-2\\.5.py-1\\.5 > .group-hover\\:hidden.ml-auto.text-\\[11px\\]"
+            ],
+            "summary": "Fix any of the following:\n  Element has insufficient color contrast of 4.25 (foreground color: #737b8c, background color: #ffffff, font size: 9.8pt (13px), font weight: normal). Expected contrast ratio of 4.5:1"
+          }
+        ]
+      },
+      {
+        "label": "library-light",
+        "url": "http://localhost:3000/app/library",
+        "violations": [
+          {
+            "id": "color-contrast",
+            "impact": "serious",
+            "help": "Elements must meet minimum color contrast ratio thresholds",
+            "n": 21,
+            "targets": [
+              ".hover\\:text-fg-muted",
+              "kbd",
+              ".mb-1\\.5",
+              ".group.relative:nth-child(1) > .pr-8.pl-2\\.5.py-1\\.5 > .group-hover\\:hidden.ml-auto.text-\\[11px\\]"
+            ],
+            "summary": "Fix any of the following:\n  Element has insufficient color contrast of 4.25 (foreground color: #737b8c, background color: #ffffff, font size: 9.8pt (13px), font weight: normal). Expected contrast ratio of 4.5:1"
+          }
+        ]
+      },
+      {
+        "label": "shared-light",
+        "url": "http://localhost:3000/shared/58-FKNEhEtNZpx1AzHcS_A",
+        "violations": [
+          {
+            "id": "color-contrast",
+            "impact": "serious",
+            "help": "Elements must meet minimum color contrast ratio thresholds",
+            "n": 11,
+            "targets": [
+              ".hidden",
+              ".mt-1",
+              "article:nth-child(2) > .mt-5:nth-child(3) > .rounded-xl.p-4.bg-surface > .mb-3.justify-between.gap-2 > div:nth-child(1) > .text-xs.text-fg-subtle",
+              "article:nth-child(2) > .mt-5:nth-child(4) > .tracking-wide.uppercase.mb-2"
+            ],
+            "summary": "Fix any of the following:\n  Element has insufficient color contrast of 4.25 (foreground color: #737b8c, background color: #ffffff, font size: 10.5pt (14px), font weight: normal). Expected contrast ratio of 4.5:1"
+          },
+          {
+            "id": "label-content-name-mismatch",
+            "impact": "serious",
+            "help": "Elements must have their visible text as part of their accessible name",
+            "n": 2,
+            "targets": [
+              "article:nth-child(2) > .border-t.pt-3.mt-5 > .flex-wrap.gap-x-4.gap-y-2 > .ml-auto.gap-3.tabular > .gap-1.no-print[aria-label=\"Show trace\"]",
+              "article:nth-child(3) > .border-t.pt-3.mt-5 > .flex-wrap.gap-x-4.gap-y-2 > .ml-auto.gap-3.tabular > .gap-1.no-print[aria-label=\"Show trace\"]"
+            ],
+            "summary": "Fix any of the following:\n  Text inside the element is not included in the accessible name"
+          }
+        ]
+      },
+      {
+        "label": "landing-dark",
+        "url": "http://localhost:3000/",
+        "violations": []
+      },
+      {
+        "label": "app-home-dark",
+        "url": "http://localhost:3000/app",
+        "violations": [
+          {
+            "id": "color-contrast",
+            "impact": "serious",
+            "help": "Elements must meet minimum color contrast ratio thresholds",
+            "n": 1,
+            "targets": [
+              "kbd"
+            ],
+            "summary": "Fix any of the following:\n  Element has insufficient color contrast of 4.47 (foreground color: #7b8394, background color: #181c25, font size: 8.3pt (11px), font weight: normal). Expected contrast ratio of 4.5:1"
+          }
+        ]
+      },
+      {
+        "label": "thread-dark",
+        "url": "http://localhost:3000/app/s/e2463604-3f4c-425e-adf1-e4f4897d073b",
+        "violations": [
+          {
+            "id": "color-contrast",
+            "impact": "serious",
+            "help": "Elements must meet minimum color contrast ratio thresholds",
+            "n": 2,
+            "targets": [
+              "kbd",
+              ".active > .group-hover\\:hidden.ml-auto.text-\\[11px\\]"
+            ],
+            "summary": "Fix any of the following:\n  Element has insufficient color contrast of 4.47 (foreground color: #7b8394, background color: #181c25, font size: 8.3pt (11px), font weight: normal). Expected contrast ratio of 4.5:1"
+          },
+          {
+            "id": "empty-table-header",
+            "impact": "minor",
+            "help": "Table header text should not be empty",
+            "n": 3,
+            "targets": [
+              ".opacity-60.transition-opacity.hover\\:opacity-100:nth-child(3) > table > thead > tr > th:nth-child(1)",
+              ".opacity-60.transition-opacity.hover\\:opacity-100:nth-child(3) > table > thead > tr > th:nth-child(2)",
+              ".opacity-60.transition-opacity.hover\\:opacity-100:nth-child(3) > table > thead > tr > th:nth-child(3)"
+            ],
+            "summary": "Fix any of the following:\n  Element does not have text that is visible to screen readers\n  Element's default semantics were not overridden with role=\"none\" or role=\"presentation\""
+          }
+        ]
+      },
+      {
+        "label": "company-dark",
+        "url": "http://localhost:3000/app/c/AAPL",
+        "violations": [
+          {
+            "id": "color-contrast",
+            "impact": "serious",
+            "help": "Elements must meet minimum color contrast ratio thresholds",
+            "n": 1,
+            "targets": [
+              "kbd"
+            ],
+            "summary": "Fix any of the following:\n  Element has insufficient color contrast of 4.47 (foreground color: #7b8394, background color: #181c25, font size: 8.3pt (11px), font weight: normal). Expected contrast ratio of 4.5:1"
+          },
+          {
+            "id": "empty-table-header",
+            "impact": "minor",
+            "help": "Table header text should not be empty",
+            "n": 1,
+            "targets": [
+              "th:nth-child(5)"
+            ],
+            "summary": "Fix any of the following:\n  Element does not have text that is visible to screen readers\n  Element's default semantics were not overridden with role=\"none\" or role=\"presentation\""
+          }
+        ]
+      },
+      {
+        "label": "compare-dark",
+        "url": "http://localhost:3000/app/compare?t=AAPL,MSFT&m=revenue",
+        "violations": [
+          {
+            "id": "color-contrast",
+            "impact": "serious",
+            "help": "Elements must meet minimum color contrast ratio thresholds",
+            "n": 1,
+            "targets": [
+              "kbd"
+            ],
+            "summary": "Fix any of the following:\n  Element has insufficient color contrast of 4.47 (foreground color: #7b8394, background color: #181c25, font size: 8.3pt (11px), font weight: normal). Expected contrast ratio of 4.5:1"
+          }
+        ]
+      },
+      {
+        "label": "settings-dark",
+        "url": "http://localhost:3000/app/settings",
+        "violations": [
+          {
+            "id": "color-contrast",
+            "impact": "serious",
+            "help": "Elements must meet minimum color contrast ratio thresholds",
+            "n": 2,
+            "targets": [
+              "kbd",
+              ".block.text-\\[11px\\].text-fg-subtle"
+            ],
+            "summary": "Fix any of the following:\n  Element has insufficient color contrast of 4.47 (foreground color: #7b8394, background color: #181c25, font size: 8.3pt (11px), font weight: normal). Expected contrast ratio of 4.5:1"
+          }
+        ]
+      },
+      {
+        "label": "library-dark",
+        "url": "http://localhost:3000/app/library",
+        "violations": [
+          {
+            "id": "color-contrast",
+            "impact": "serious",
+            "help": "Elements must meet minimum color contrast ratio thresholds",
+            "n": 1,
+            "targets": [
+              "kbd"
+            ],
+            "summary": "Fix any of the following:\n  Element has insufficient color contrast of 4.47 (foreground color: #7b8394, background color: #181c25, font size: 8.3pt (11px), font weight: normal). Expected contrast ratio of 4.5:1"
+          }
+        ]
+      },
+      {
+        "label": "shared-dark",
+        "url": "http://localhost:3000/shared/58-FKNEhEtNZpx1AzHcS_A",
+        "violations": [
+          {
+            "id": "label-content-name-mismatch",
+            "impact": "serious",
+            "help": "Elements must have their visible text as part of their accessible name",
+            "n": 2,
+            "targets": [
+              "article:nth-child(2) > .border-t.pt-3.mt-5 > .flex-wrap.gap-x-4.gap-y-2 > .ml-auto.gap-3.tabular > .gap-1.no-print[aria-label=\"Show trace\"]",
+              "article:nth-child(3) > .border-t.pt-3.mt-5 > .flex-wrap.gap-x-4.gap-y-2 > .ml-auto.gap-3.tabular > .gap-1.no-print[aria-label=\"Show trace\"]"
+            ],
+            "summary": "Fix any of the following:\n  Text inside the element is not included in the accessible name"
+          }
+        ]
+      }
+    ],
+    "keyboard": {
+      "appTabOrder": [
+        {
+          "tag": "textarea",
+          "role": null,
+          "name": "Your question",
+          "visible": false,
+          "outline": "none 2px",
+          "shadow": "none",
+          "inDialog": false
+        },
+        {
+          "tag": "button",
+          "role": null,
+          "name": "How did Apple's gross margin change from",
+          "visible": true,
+          "outline": "solid 2px",
+          "shadow": "none",
+          "inDialog": false
+        },
+        {
+          "tag": "button",
+          "role": null,
+          "name": "What drove NVIDIA's data center revenue ",
+          "visible": true,
+          "outline": "solid 2px",
+          "shadow": "none",
+          "inDialog": false
+        },
+        {
+          "tag": "button",
+          "role": null,
+          "name": "Compare Microsoft and Alphabet on R&D sp",
+          "visible": true,
+          "outline": "solid 2px",
+          "shadow": "none",
+          "inDialog": false
+        },
+        {
+          "tag": "button",
+          "role": null,
+          "name": "What are the main risk factors Tesla lis",
+          "visible": true,
+          "outline": "solid 2px",
+          "shadow": "none",
+          "inDialog": false
+        },
+        {
+          "tag": "a",
+          "role": null,
+          "name": "9 companies indexed · AAPL, ADBE, AMZN, ",
+          "visible": true,
+          "outline": "solid 2px",
+          "shadow": "none",
+          "inDialog": false
+        },
+        {
+          "tag": "a",
+          "role": null,
+          "name": "Add any SEC company or upload your own d",
+          "visible": true,
+          "outline": "solid 2px",
+          "shadow": "none",
+          "inDialog": false
+        },
+        {
+          "tag": "a",
+          "role": null,
+          "name": "Untitled thread\n7m ago",
+          "visible": true,
+          "outline": "solid 2px",
+          "shadow": "none",
+          "inDialog": false
+        },
+        {
+          "tag": "a",
+          "role": null,
+          "name": "Untitled thread\n7m ago",
+          "visible": true,
+          "outline": "solid 2px",
+          "shadow": "none",
+          "inDialog": false
+        },
+        {
+          "tag": "a",
+          "role": null,
+          "name": "Untitled thread\n7m ago",
+          "visible": true,
+          "outline": "solid 2px",
+          "shadow": "none",
+          "inDialog": false
+        },
+        {
+          "tag": "a",
+          "role": null,
+          "name": "Untitled thread\n7m ago",
+          "visible": true,
+          "outline": "solid 2px",
+          "shadow": "none",
+          "inDialog": false
+        },
+        {
+          "tag": "a",
+          "role": null,
+          "name": "QA upload pdf retry\n10m ago",
+          "visible": true,
+          "outline": "solid 2px",
+          "shadow": "none",
+          "inDialog": false
+        },
+        {
+          "tag": "body"
+        },
+        {
+          "tag": "a",
+          "role": null,
+          "name": "FinRAG home",
+          "visible": true,
+          "outline": "solid 2px",
+          "shadow": "none",
+          "inDialog": false
+        },
+        {
+          "tag": "button",
+          "role": null,
+          "name": "Toggle theme",
+          "visible": true,
+          "outline": "solid 2px",
+          "shadow": "none",
+          "inDialog": false
+        },
+        {
+          "tag": "button",
+          "role": null,
+          "name": "New research",
+          "visible": true,
+          "outline": "solid 2px",
+          "shadow": "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0",
+          "inDialog": false
+        },
+        {
+          "tag": "button",
+          "role": null,
+          "name": "Search\n⌘K",
+          "visible": true,
+          "outline": "solid 2px",
+          "shadow": "none",
+          "inDialog": false
+        },
+        {
+          "tag": "a",
+          "role": null,
+          "name": "Companies",
+          "visible": true,
+          "outline": "solid 2px",
+          "shadow": "none",
+          "inDialog": false
+        },
+        {
+          "tag": "a",
+          "role": null,
+          "name": "Compare",
+          "visible": true,
+          "outline": "solid 2px",
+          "shadow": "none",
+          "inDialog": false
+        },
+        {
+          "tag": "a",
+          "role": null,
+          "name": "Library",
+          "visible": true,
+          "outline": "solid 2px",
+          "shadow": "none",
+          "inDialog": false
+        },
+        {
+          "tag": "a",
+          "role": null,
+          "name": "Operations",
+          "visible": true,
+          "outline": "solid 2px",
+          "shadow": "none",
+          "inDialog": false
+        },
+        {
+          "tag": "a",
+          "role": null,
+          "name": "Untitled thread\n7m ago",
+          "visible": true,
+          "outline": "solid 2px",
+          "shadow": "none",
+          "inDialog": false
+        },
+        {
+          "tag": "button",
+          "role": null,
+          "name": "Thread options for untitled thread",
+          "visible": true,
+          "outline": "solid 2px",
+          "shadow": "none",
+          "inDialog": false
+        },
+        {
+          "tag": "a",
+          "role": null,
+          "name": "Untitled thread\n7m ago",
+          "visible": true,
+          "outline": "solid 2px",
+          "shadow": "none",
+          "inDialog": false
+        },
+        {
+          "tag": "button",
+          "role": null,
+          "name": "Thread options for untitled thread",
+          "visible": true,
+          "outline": "solid 2px",
+          "shadow": "none",
+          "inDialog": false
+        }
+      ],
+      "focusShot": "docs/qa/phase-e/shots/e7-focus-visible.png",
+      "paletteOpens": true,
+      "paletteFocus": {
+        "tag": "input",
+        "role": "combobox",
+        "name": "Jump to a company, thread or action…",
+        "visible": false,
+        "outline": "none 2px",
+        "shadow": "none",
+        "inDialog": true
+      },
+      "paletteTrap": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "paletteClosedByEsc": true,
+      "chipReached": {
+        "i": 36,
+        "tag": "button",
+        "role": null,
+        "name": "Source 1: NVDA · SEC XBRL financial data",
+        "visible": true,
+        "outline": "solid 2px",
+        "shadow": "none",
+        "inDialog": false
+      },
+      "panelOpenedByEnter": true,
+      "focusAfterOpen": {
+        "tag": "button",
+        "role": null,
+        "name": "Source 1: NVDA · SEC XBRL financial data",
+        "visible": true,
+        "outline": "solid 2px",
+        "shadow": "none",
+        "inDialog": false
+      },
+      "panelClosedByEsc": true,
+      "focusAfterEsc": {
+        "tag": "button",
+        "role": null,
+        "name": "Source 1: NVDA · SEC XBRL financial data",
+        "visible": true,
+        "outline": "solid 2px",
+        "shadow": "none",
+        "inDialog": false
+      },
+      "optionsButtonReachable": {
+        "tag": "button",
+        "role": null,
+        "name": "Thread options for untitled thread",
+        "visible": true,
+        "outline": "solid 2px",
+        "shadow": "none",
+        "inDialog": false
+      },
+      "menuItems": [
+        "Rename",
+        "Delete"
+      ],
+      "renameDialog": true,
+      "renameFocus": {
+        "tag": "input",
+        "role": null,
+        "name": "Thread title",
+        "visible": true,
+        "outline": "none 2px",
+        "shadow": "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0",
+        "inDialog": true
+      },
+      "renameTrap": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "renameClosedByEsc": true,
+      "focusAfterRenameEsc": {
+        "tag": "body"
+      },
+      "deleteDialogFocus": {
+        "tag": "input",
+        "role": null,
+        "name": "Confirmation",
+        "visible": true,
+        "outline": "none 2px",
+        "shadow": "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0",
+        "inDialog": true
+      },
+      "deleteTrap": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "deleteDialogShot": "docs/qa/phase-e/shots/e7-delete-dialog.png",
+      "deleteClosedByEsc": true,
+      "focusAfterDeleteEsc": {
+        "tag": "body"
+      },
+      "composerReachedByTab": true,
+      "kbAnswer": "What was Adobe's revenue in fiscal 2025?\n\nAdobe's fiscal 2025 revenue was $23,769 million ($23.8 billion), for the year ended November 28, 2025. Revenue $21,505 million (FY2024, ended 2024-11-29) and $23,769 million (FY2025, ended 2025-11-28)1.\n\nGrowth and mix from the 10-K:\n\nTotal revenue rose 11% from fiscal 2024's $21,505 million. Subscription revenue was $22,904 million, 96% of total revenue, and total revenue was $23,769 million, up 11%.2\nBy segment, Digital Media was $17,649 million, Digital Experience was $5,864 million, and Publishing and Advertising was $256 million.3\n\nSOURCES\n\n1\nADBE · SEC XBRL financial data\n2\nADBE FY2025 · Revenue\n3\nADBE FY2025 · Segment Information\n13/13 figures verified\n12.3 s · $0.0012\nHow has ADBE's revenue changed over the last three years?\nWhat was ADBE's operating margin, and why did it change?\nCompare ADBE and MSFT on net income and free cash flow.",
+      "kbShot": "docs/qa/phase-e/shots/e7-keyboard-answer.png",
+      "kbSession": "http://localhost:3000/app/s/6d1dda3d-2e18-4418-b575-79cdd8cd080d",
+      "zoomOverflowX": 0,
+      "zoomShot": "docs/qa/phase-e/shots/e7-zoom-200.png"
+    }
+  },
+  "consoleLog": []
+}

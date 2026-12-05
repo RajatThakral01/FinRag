@@ -1,0 +1,2967 @@
+{
+  "generated": "2026-12-05",
+  "source": "data.sec.gov companyfacts + submissions (independent of FinRAG)",
+  "counts": {
+    "match": 52,
+    "inspection": 11
+  },
+  "fiscal_years": [
+    {
+      "ticker": "AAPL",
+      "fiscal_year": 2023,
+      "period_end": "2023-09-30",
+      "own_10k_accn": "0000320193-23-000106",
+      "submissions_report_date": "2023-09-30",
+      "report_date_agrees": true,
+      "convention_ok": true,
+      "url": "https://www.sec.gov/Archives/edgar/data/320193/000032019323000106/aapl-20230930.htm",
+      "is_latest": false
+    },
+    {
+      "ticker": "AAPL",
+      "fiscal_year": 2024,
+      "period_end": "2024-09-28",
+      "own_10k_accn": "0000320193-24-000123",
+      "submissions_report_date": "2024-09-28",
+      "report_date_agrees": true,
+      "convention_ok": true,
+      "url": "https://www.sec.gov/Archives/edgar/data/320193/000032019324000123/aapl-20240928.htm",
+      "is_latest": false
+    },
+    {
+      "ticker": "AAPL",
+      "fiscal_year": 2026,
+      "period_end": "2026-09-26",
+      "own_10k_accn": "0000320193-26-000026",
+      "submissions_report_date": "2026-09-26",
+      "report_date_agrees": true,
+      "convention_ok": true,
+      "url": "https://www.sec.gov/Archives/edgar/data/320193/000032019326000026/aapl-20260926.htm",
+      "is_latest": true
+    },
+    {
+      "ticker": "ADBE",
+      "fiscal_year": 2024,
+      "period_end": "2024-11-29",
+      "own_10k_accn": "0000796343-25-000004",
+      "submissions_report_date": "2024-11-29",
+      "report_date_agrees": true,
+      "convention_ok": true,
+      "url": "https://www.sec.gov/Archives/edgar/data/796343/000079634325000004/adbe-20241129.htm",
+      "is_latest": false
+    },
+    {
+      "ticker": "ADBE",
+      "fiscal_year": 2025,
+      "period_end": "2025-11-28",
+      "own_10k_accn": "0000796343-26-000003",
+      "submissions_report_date": "2025-11-28",
+      "report_date_agrees": true,
+      "convention_ok": true,
+      "url": "https://www.sec.gov/Archives/edgar/data/796343/000079634326000003/adbe-20251128.htm",
+      "is_latest": true
+    },
+    {
+      "ticker": "AMZN",
+      "fiscal_year": 2023,
+      "period_end": "2023-12-31",
+      "own_10k_accn": "0001018724-24-000008",
+      "submissions_report_date": "2023-12-31",
+      "report_date_agrees": true,
+      "convention_ok": true,
+      "url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872424000008/amzn-20231231.htm",
+      "is_latest": false
+    },
+    {
+      "ticker": "AMZN",
+      "fiscal_year": 2025,
+      "period_end": "2025-12-31",
+      "own_10k_accn": "0001018724-26-000004",
+      "submissions_report_date": "2025-12-31",
+      "report_date_agrees": true,
+      "convention_ok": true,
+      "url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872426000004/amzn-20251231.htm",
+      "is_latest": true
+    },
+    {
+      "ticker": "GOOGL",
+      "fiscal_year": 2024,
+      "period_end": "2024-12-31",
+      "own_10k_accn": "0001652044-25-000014",
+      "submissions_report_date": "2024-12-31",
+      "report_date_agrees": true,
+      "convention_ok": true,
+      "url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204425000014/goog-20241231.htm",
+      "is_latest": false
+    },
+    {
+      "ticker": "GOOGL",
+      "fiscal_year": 2025,
+      "period_end": "2025-12-31",
+      "own_10k_accn": "0001652044-26-000018",
+      "submissions_report_date": "2025-12-31",
+      "report_date_agrees": true,
+      "convention_ok": true,
+      "url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000018/goog-20251231.htm",
+      "is_latest": true
+    },
+    {
+      "ticker": "META",
+      "fiscal_year": 2023,
+      "period_end": "2023-12-31",
+      "own_10k_accn": "0001326801-24-000012",
+      "submissions_report_date": "2023-12-31",
+      "report_date_agrees": true,
+      "convention_ok": true,
+      "url": "https://www.sec.gov/Archives/edgar/data/1326801/000132680124000012/meta-20231231.htm",
+      "is_latest": false
+    },
+    {
+      "ticker": "META",
+      "fiscal_year": 2024,
+      "period_end": "2024-12-31",
+      "own_10k_accn": "0001326801-25-000017",
+      "submissions_report_date": "2024-12-31",
+      "report_date_agrees": true,
+      "convention_ok": true,
+      "url": "https://www.sec.gov/Archives/edgar/data/1326801/000132680125000017/meta-20241231.htm",
+      "is_latest": false
+    },
+    {
+      "ticker": "META",
+      "fiscal_year": 2025,
+      "period_end": "2025-12-31",
+      "own_10k_accn": "0001628280-26-003942",
+      "submissions_report_date": "2025-12-31",
+      "report_date_agrees": true,
+      "convention_ok": true,
+      "url": "https://www.sec.gov/Archives/edgar/data/1326801/000162828026003942/meta-20251231.htm",
+      "is_latest": true
+    },
+    {
+      "ticker": "MSFT",
+      "fiscal_year": 2023,
+      "period_end": "2023-06-30",
+      "own_10k_accn": "0000950170-23-035122",
+      "submissions_report_date": "2023-06-30",
+      "report_date_agrees": true,
+      "convention_ok": true,
+      "url": "https://www.sec.gov/Archives/edgar/data/789019/000095017023035122/msft-20230630.htm",
+      "is_latest": false
+    },
+    {
+      "ticker": "MSFT",
+      "fiscal_year": 2024,
+      "period_end": "2024-06-30",
+      "own_10k_accn": "0000950170-24-087843",
+      "submissions_report_date": "2024-06-30",
+      "report_date_agrees": true,
+      "convention_ok": true,
+      "url": "https://www.sec.gov/Archives/edgar/data/789019/000095017024087843/msft-20240630.htm",
+      "is_latest": false
+    },
+    {
+      "ticker": "MSFT",
+      "fiscal_year": 2026,
+      "period_end": "2026-06-30",
+      "own_10k_accn": "0001193125-26-323660",
+      "submissions_report_date": "2026-06-30",
+      "report_date_agrees": true,
+      "convention_ok": true,
+      "url": "https://www.sec.gov/Archives/edgar/data/789019/000119312526323660/msft-20260630.htm",
+      "is_latest": true
+    },
+    {
+      "ticker": "NFLX",
+      "fiscal_year": 2024,
+      "period_end": "2024-12-31",
+      "own_10k_accn": "0001065280-25-000044",
+      "submissions_report_date": "2024-12-31",
+      "report_date_agrees": true,
+      "convention_ok": true,
+      "url": "https://www.sec.gov/Archives/edgar/data/1065280/000106528025000044/nflx-20241231.htm",
+      "is_latest": false
+    },
+    {
+      "ticker": "NFLX",
+      "fiscal_year": 2025,
+      "period_end": "2025-12-31",
+      "own_10k_accn": "0001065280-26-000034",
+      "submissions_report_date": "2025-12-31",
+      "report_date_agrees": true,
+      "convention_ok": true,
+      "url": "https://www.sec.gov/Archives/edgar/data/1065280/000106528026000034/nflx-20251231.htm",
+      "is_latest": true
+    },
+    {
+      "ticker": "NVDA",
+      "fiscal_year": 2023,
+      "period_end": "2023-01-29",
+      "own_10k_accn": "0001045810-23-000017",
+      "submissions_report_date": "2023-01-29",
+      "report_date_agrees": true,
+      "convention_ok": true,
+      "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581023000017/nvda-20230129.htm",
+      "is_latest": false
+    },
+    {
+      "ticker": "NVDA",
+      "fiscal_year": 2024,
+      "period_end": "2024-01-28",
+      "own_10k_accn": "0001045810-24-000029",
+      "submissions_report_date": "2024-01-28",
+      "report_date_agrees": true,
+      "convention_ok": true,
+      "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581024000029/nvda-20240128.htm",
+      "is_latest": false
+    },
+    {
+      "ticker": "NVDA",
+      "fiscal_year": 2026,
+      "period_end": "2026-01-25",
+      "own_10k_accn": "0001045810-26-000021",
+      "submissions_report_date": "2026-01-25",
+      "report_date_agrees": true,
+      "convention_ok": true,
+      "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000021/nvda-20260125.htm",
+      "is_latest": true
+    },
+    {
+      "ticker": "TSLA",
+      "fiscal_year": 2023,
+      "period_end": "2023-12-31",
+      "own_10k_accn": "0001628280-24-002390",
+      "submissions_report_date": "2023-12-31",
+      "report_date_agrees": true,
+      "convention_ok": true,
+      "url": "https://www.sec.gov/Archives/edgar/data/1318605/000162828024002390/tsla-20231231.htm",
+      "is_latest": false
+    },
+    {
+      "ticker": "TSLA",
+      "fiscal_year": 2024,
+      "period_end": "2024-12-31",
+      "own_10k_accn": "0001628280-25-003063",
+      "submissions_report_date": "2024-12-31",
+      "report_date_agrees": true,
+      "convention_ok": true,
+      "url": "https://www.sec.gov/Archives/edgar/data/1318605/000162828025003063/tsla-20241231.htm",
+      "is_latest": false
+    },
+    {
+      "ticker": "TSLA",
+      "fiscal_year": 2025,
+      "period_end": "2025-12-31",
+      "own_10k_accn": "0001628280-26-003952",
+      "submissions_report_date": "2025-12-31",
+      "report_date_agrees": true,
+      "convention_ok": true,
+      "url": "https://www.sec.gov/Archives/edgar/data/1318605/000162828026003952/tsla-20251231.htm",
+      "is_latest": true
+    }
+  ],
+  "filings": {
+    "AAPL": {
+      "2017": "https://www.sec.gov/Archives/edgar/data/320193/000032019317000070/a10-k20179302017.htm",
+      "2018": "https://www.sec.gov/Archives/edgar/data/320193/000032019318000145/a10-k20189292018.htm",
+      "2019": "https://www.sec.gov/Archives/edgar/data/320193/000032019319000119/a10-k20199282019.htm",
+      "2020": "https://www.sec.gov/Archives/edgar/data/320193/000032019320000096/aapl-20200926.htm",
+      "2021": "https://www.sec.gov/Archives/edgar/data/320193/000032019321000105/aapl-20210925.htm",
+      "2022": "https://www.sec.gov/Archives/edgar/data/320193/000032019322000108/aapl-20220924.htm",
+      "2023": "https://www.sec.gov/Archives/edgar/data/320193/000032019323000106/aapl-20230930.htm",
+      "2024": "https://www.sec.gov/Archives/edgar/data/320193/000032019324000123/aapl-20240928.htm",
+      "2025": "https://www.sec.gov/Archives/edgar/data/320193/000032019325000079/aapl-20250927.htm",
+      "2026": "https://www.sec.gov/Archives/edgar/data/320193/000032019326000026/aapl-20260926.htm",
+      "2009": null,
+      "2010": null,
+      "2011": null,
+      "2012": null,
+      "2013": null,
+      "2014": null,
+      "2015": "https://www.sec.gov/Archives/edgar/data/320193/000119312515356351/d17062d10k.htm",
+      "2016": "https://www.sec.gov/Archives/edgar/data/320193/000162828016020309/a201610-k9242016.htm"
+    },
+    "ADBE": {
+      "2009": null,
+      "2010": null,
+      "2011": null,
+      "2012": null,
+      "2013": null,
+      "2014": null,
+      "2015": null,
+      "2016": null,
+      "2017": null,
+      "2018": "https://www.sec.gov/Archives/edgar/data/796343/000079634319000019/adbe10kfy18.htm",
+      "2019": "https://www.sec.gov/Archives/edgar/data/796343/000079634320000013/adbe10kfy19.htm",
+      "2020": "https://www.sec.gov/Archives/edgar/data/796343/000079634321000004/adbe-20201127.htm",
+      "2021": "https://www.sec.gov/Archives/edgar/data/796343/000079634322000032/adbe-20211203.htm",
+      "2022": "https://www.sec.gov/Archives/edgar/data/796343/000079634323000007/adbe-20221202.htm",
+      "2023": "https://www.sec.gov/Archives/edgar/data/796343/000079634324000006/adbe-20231201.htm",
+      "2024": "https://www.sec.gov/Archives/edgar/data/796343/000079634325000004/adbe-20241129.htm",
+      "2025": "https://www.sec.gov/Archives/edgar/data/796343/000079634326000003/adbe-20251128.htm"
+    },
+    "AMZN": {
+      "2013": null,
+      "2014": null,
+      "2015": null,
+      "2016": null,
+      "2017": null,
+      "2018": null,
+      "2019": null,
+      "2020": "https://www.sec.gov/Archives/edgar/data/1018724/000101872421000004/amzn-20201231.htm",
+      "2021": "https://www.sec.gov/Archives/edgar/data/1018724/000101872422000005/amzn-20211231.htm",
+      "2022": "https://www.sec.gov/Archives/edgar/data/1018724/000101872423000004/amzn-20221231.htm",
+      "2023": "https://www.sec.gov/Archives/edgar/data/1018724/000101872424000008/amzn-20231231.htm",
+      "2024": "https://www.sec.gov/Archives/edgar/data/1018724/000101872425000004/amzn-20241231.htm",
+      "2025": "https://www.sec.gov/Archives/edgar/data/1018724/000101872426000004/amzn-20251231.htm",
+      "2009": null,
+      "2010": null,
+      "2011": null,
+      "2012": null
+    },
+    "GOOGL": {
+      "2015": "https://www.sec.gov/Archives/edgar/data/1652044/000165204416000012/goog10-k2015.htm",
+      "2016": "https://www.sec.gov/Archives/edgar/data/1652044/000165204417000008/goog10-kq42016.htm",
+      "2017": "https://www.sec.gov/Archives/edgar/data/1652044/000165204418000007/goog10-kq42017.htm",
+      "2018": "https://www.sec.gov/Archives/edgar/data/1652044/000165204419000004/goog10-kq42018.htm",
+      "2019": "https://www.sec.gov/Archives/edgar/data/1652044/000165204420000008/goog10-k2019.htm",
+      "2020": "https://www.sec.gov/Archives/edgar/data/1652044/000165204421000010/goog-20201231.htm",
+      "2021": "https://www.sec.gov/Archives/edgar/data/1652044/000165204422000019/goog-20211231.htm",
+      "2022": "https://www.sec.gov/Archives/edgar/data/1652044/000165204423000016/goog-20221231.htm",
+      "2023": "https://www.sec.gov/Archives/edgar/data/1652044/000165204424000022/goog-20231231.htm",
+      "2024": "https://www.sec.gov/Archives/edgar/data/1652044/000165204425000014/goog-20241231.htm",
+      "2025": "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000018/goog-20251231.htm"
+    },
+    "META": {
+      "2012": null,
+      "2013": null,
+      "2014": null,
+      "2015": null,
+      "2016": null,
+      "2017": "https://www.sec.gov/Archives/edgar/data/1326801/000132680118000009/fb-12312017x10k.htm",
+      "2018": "https://www.sec.gov/Archives/edgar/data/1326801/000132680119000009/fb-12312018x10k.htm",
+      "2019": "https://www.sec.gov/Archives/edgar/data/1326801/000132680120000013/fb-12312019x10k.htm",
+      "2020": "https://www.sec.gov/Archives/edgar/data/1326801/000132680121000014/fb-20201231.htm",
+      "2021": "https://www.sec.gov/Archives/edgar/data/1326801/000132680122000018/fb-20211231.htm",
+      "2022": "https://www.sec.gov/Archives/edgar/data/1326801/000132680123000013/meta-20221231.htm",
+      "2023": "https://www.sec.gov/Archives/edgar/data/1326801/000132680124000012/meta-20231231.htm",
+      "2024": "https://www.sec.gov/Archives/edgar/data/1326801/000132680125000017/meta-20241231.htm",
+      "2025": "https://www.sec.gov/Archives/edgar/data/1326801/000162828026003942/meta-20251231.htm"
+    },
+    "MSFT": {
+      "2023": "https://www.sec.gov/Archives/edgar/data/789019/000095017023035122/msft-20230630.htm",
+      "2024": "https://www.sec.gov/Archives/edgar/data/789019/000095017024087843/msft-20240630.htm",
+      "2025": "https://www.sec.gov/Archives/edgar/data/789019/000095017025100235/msft-20250630.htm",
+      "2010": null,
+      "2011": null,
+      "2012": null,
+      "2013": null,
+      "2014": null,
+      "2015": null,
+      "2016": null,
+      "2026": "https://www.sec.gov/Archives/edgar/data/789019/000119312526323660/msft-20260630.htm",
+      "2017": null,
+      "2018": null,
+      "2019": null,
+      "2020": null,
+      "2021": "https://www.sec.gov/Archives/edgar/data/789019/000156459021039151/msft-10k_20210630.htm",
+      "2022": "https://www.sec.gov/Archives/edgar/data/789019/000156459022026876/msft-10k_20220630.htm"
+    },
+    "NFLX": {
+      "2012": null,
+      "2013": null,
+      "2014": null,
+      "2015": null,
+      "2017": "https://www.sec.gov/Archives/edgar/data/1065280/000106528018000069/q4nflx201710k.htm",
+      "2018": "https://www.sec.gov/Archives/edgar/data/1065280/000106528019000043/form10k_q418.htm",
+      "2019": "https://www.sec.gov/Archives/edgar/data/1065280/000106528020000040/form10kq419.htm",
+      "2020": "https://www.sec.gov/Archives/edgar/data/1065280/000106528021000040/nflx-20201231.htm",
+      "2021": "https://www.sec.gov/Archives/edgar/data/1065280/000106528022000036/nflx-20211231.htm",
+      "2022": "https://www.sec.gov/Archives/edgar/data/1065280/000106528023000035/nflx-20221231.htm",
+      "2023": "https://www.sec.gov/Archives/edgar/data/1065280/000106528024000030/nflx-20231231.htm",
+      "2024": "https://www.sec.gov/Archives/edgar/data/1065280/000106528025000044/nflx-20241231.htm",
+      "2025": "https://www.sec.gov/Archives/edgar/data/1065280/000106528026000034/nflx-20251231.htm",
+      "2009": null,
+      "2010": null,
+      "2011": null,
+      "2016": "https://www.sec.gov/Archives/edgar/data/1065280/000162828017000496/nflx201610k.htm"
+    },
+    "NVDA": {
+      "2010": null,
+      "2011": null,
+      "2012": null,
+      "2013": null,
+      "2015": null,
+      "2016": null,
+      "2017": null,
+      "2018": null,
+      "2019": null,
+      "2020": null,
+      "2021": "https://www.sec.gov/Archives/edgar/data/1045810/000104581021000010/nvda-20210131.htm",
+      "2022": "https://www.sec.gov/Archives/edgar/data/1045810/000104581022000036/nvda-20220130.htm",
+      "2023": "https://www.sec.gov/Archives/edgar/data/1045810/000104581023000017/nvda-20230129.htm",
+      "2024": "https://www.sec.gov/Archives/edgar/data/1045810/000104581024000029/nvda-20240128.htm",
+      "2025": "https://www.sec.gov/Archives/edgar/data/1045810/000104581025000023/nvda-20250126.htm",
+      "2026": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000021/nvda-20260125.htm"
+    },
+    "TSLA": {
+      "2021": "https://www.sec.gov/Archives/edgar/data/1318605/000095017022000796/tsla-20211231.htm",
+      "2022": "https://www.sec.gov/Archives/edgar/data/1318605/000095017023001409/tsla-20221231.htm",
+      "2011": null,
+      "2012": null,
+      "2013": null,
+      "2014": null,
+      "2015": null,
+      "2016": null,
+      "2017": null,
+      "2018": "https://www.sec.gov/Archives/edgar/data/1318605/000156459019003165/tsla-10k_20181231.htm",
+      "2019": "https://www.sec.gov/Archives/edgar/data/1318605/000156459020004475/tsla-10k_20191231.htm",
+      "2020": "https://www.sec.gov/Archives/edgar/data/1318605/000156459021004599/tsla-10k_20201231.htm",
+      "2023": "https://www.sec.gov/Archives/edgar/data/1318605/000162828024002390/tsla-20231231.htm",
+      "2024": "https://www.sec.gov/Archives/edgar/data/1318605/000162828025003063/tsla-20241231.htm",
+      "2025": "https://www.sec.gov/Archives/edgar/data/1318605/000162828026003952/tsla-20251231.htm"
+    }
+  },
+  "cases": [
+    {
+      "id": "metric-aapl-revenue",
+      "type": "metric",
+      "question": "What was Apple's total net sales in fiscal 2024?",
+      "checks": [
+        {
+          "expected": 391035000000,
+          "sec": 391035000000,
+          "ref": {
+            "ticker": "AAPL",
+            "fy": 2024,
+            "metric": "revenue",
+            "concept": "RevenueFromContractWithCustomerExcludingAssessedTax",
+            "value": 391035000000,
+            "period": "2023-10-01..2024-09-28",
+            "accn": "0000320193-24-000123",
+            "from_own_10k": true,
+            "values_by_accn": {
+              "391035000000": [
+                "0000320193-24-000123",
+                "0000320193-25-000079",
+                "0000320193-26-000026"
+              ]
+            },
+            "restated": false
+          },
+          "status": "match"
+        }
+      ],
+      "evidence": [
+        {
+          "ticker": "AAPL",
+          "evidence": "391,035",
+          "ok": true
+        }
+      ],
+      "ticker_ok": true,
+      "status": "match"
+    },
+    {
+      "id": "metric-aapl-net_income",
+      "type": "metric",
+      "question": "What was Apple's net income in fiscal 2024?",
+      "checks": [
+        {
+          "expected": 93736000000,
+          "sec": 93736000000,
+          "ref": {
+            "ticker": "AAPL",
+            "fy": 2024,
+            "metric": "net_income",
+            "concept": "NetIncomeLoss",
+            "value": 93736000000,
+            "period": "2023-10-01..2024-09-28",
+            "accn": "0000320193-24-000123",
+            "from_own_10k": true,
+            "values_by_accn": {
+              "93736000000": [
+                "0000320193-24-000123",
+                "0000320193-25-000079",
+                "0000320193-26-000026"
+              ]
+            },
+            "restated": false
+          },
+          "status": "match"
+        }
+      ],
+      "evidence": [
+        {
+          "ticker": "AAPL",
+          "evidence": "93,736",
+          "ok": true
+        }
+      ],
+      "ticker_ok": true,
+      "status": "match"
+    },
+    {
+      "id": "metric-aapl-rd",
+      "type": "metric",
+      "question": "How much did Apple spend on research and development in fiscal 2024?",
+      "checks": [
+        {
+          "expected": 31370000000,
+          "sec": 31370000000,
+          "ref": {
+            "ticker": "AAPL",
+            "fy": 2024,
+            "metric": "rd",
+            "concept": "ResearchAndDevelopmentExpense",
+            "value": 31370000000,
+            "period": "2023-10-01..2024-09-28",
+            "accn": "0000320193-24-000123",
+            "from_own_10k": true,
+            "values_by_accn": {
+              "31370000000": [
+                "0000320193-24-000123",
+                "0000320193-25-000079",
+                "0000320193-26-000026"
+              ]
+            },
+            "restated": false
+          },
+          "status": "match"
+        }
+      ],
+      "evidence": [
+        {
+          "ticker": "AAPL",
+          "evidence": "31,370",
+          "ok": true
+        }
+      ],
+      "ticker_ok": true,
+      "status": "match"
+    },
+    {
+      "id": "metric-aapl-operating_income",
+      "type": "metric",
+      "question": "What was Apple's operating income in fiscal 2024?",
+      "checks": [
+        {
+          "expected": 123216000000,
+          "sec": 123216000000,
+          "ref": {
+            "ticker": "AAPL",
+            "fy": 2024,
+            "metric": "operating_income",
+            "concept": "OperatingIncomeLoss",
+            "value": 123216000000,
+            "period": "2023-10-01..2024-09-28",
+            "accn": "0000320193-24-000123",
+            "from_own_10k": true,
+            "values_by_accn": {
+              "123216000000": [
+                "0000320193-24-000123",
+                "0000320193-25-000079",
+                "0000320193-26-000026"
+              ]
+            },
+            "restated": false
+          },
+          "status": "match"
+        }
+      ],
+      "evidence": [
+        {
+          "ticker": "AAPL",
+          "evidence": "123,216",
+          "ok": true
+        }
+      ],
+      "ticker_ok": true,
+      "status": "match"
+    },
+    {
+      "id": "metric-msft-revenue",
+      "type": "metric",
+      "question": "What was Microsoft's total revenue in fiscal year 2024?",
+      "checks": [
+        {
+          "expected": 245122000000,
+          "sec": 245122000000,
+          "ref": {
+            "ticker": "MSFT",
+            "fy": 2024,
+            "metric": "revenue",
+            "concept": "RevenueFromContractWithCustomerExcludingAssessedTax",
+            "value": 245122000000,
+            "period": "2023-07-01..2024-06-30",
+            "accn": "0000950170-24-087843",
+            "from_own_10k": true,
+            "values_by_accn": {
+              "245122000000": [
+                "0000950170-24-087843",
+                "0000950170-25-100235",
+                "0001193125-26-323660"
+              ]
+            },
+            "restated": false
+          },
+          "status": "match"
+        }
+      ],
+      "evidence": [
+        {
+          "ticker": "MSFT",
+          "evidence": "245,122",
+          "ok": true
+        }
+      ],
+      "ticker_ok": true,
+      "status": "match"
+    },
+    {
+      "id": "metric-msft-net_income",
+      "type": "metric",
+      "question": "What was Microsoft's net income in fiscal year 2024?",
+      "checks": [
+        {
+          "expected": 88136000000,
+          "sec": 88136000000,
+          "ref": {
+            "ticker": "MSFT",
+            "fy": 2024,
+            "metric": "net_income",
+            "concept": "NetIncomeLoss",
+            "value": 88136000000,
+            "period": "2023-07-01..2024-06-30",
+            "accn": "0000950170-24-087843",
+            "from_own_10k": true,
+            "values_by_accn": {
+              "88136000000": [
+                "0000950170-24-087843",
+                "0000950170-25-100235",
+                "0001193125-26-323660"
+              ]
+            },
+            "restated": false
+          },
+          "status": "match"
+        }
+      ],
+      "evidence": [
+        {
+          "ticker": "MSFT",
+          "evidence": "88,136",
+          "ok": true
+        }
+      ],
+      "ticker_ok": true,
+      "status": "match"
+    },
+    {
+      "id": "metric-msft-rd",
+      "type": "metric",
+      "question": "How much did Microsoft spend on research and development in fiscal year 2024?",
+      "checks": [
+        {
+          "expected": 29510000000,
+          "sec": 29510000000,
+          "ref": {
+            "ticker": "MSFT",
+            "fy": 2024,
+            "metric": "rd",
+            "concept": "ResearchAndDevelopmentExpense",
+            "value": 29510000000,
+            "period": "2023-07-01..2024-06-30",
+            "accn": "0000950170-24-087843",
+            "from_own_10k": true,
+            "values_by_accn": {
+              "29510000000": [
+                "0000950170-24-087843",
+                "0000950170-25-100235",
+                "0001193125-26-323660"
+              ]
+            },
+            "restated": false
+          },
+          "status": "match"
+        }
+      ],
+      "evidence": [
+        {
+          "ticker": "MSFT",
+          "evidence": "29,510",
+          "ok": true
+        }
+      ],
+      "ticker_ok": true,
+      "status": "match"
+    },
+    {
+      "id": "metric-msft-operating_income",
+      "type": "metric",
+      "question": "What was Microsoft's operating income in fiscal year 2024?",
+      "checks": [
+        {
+          "expected": 109433000000,
+          "sec": 109433000000,
+          "ref": {
+            "ticker": "MSFT",
+            "fy": 2024,
+            "metric": "operating_income",
+            "concept": "OperatingIncomeLoss",
+            "value": 109433000000,
+            "period": "2023-07-01..2024-06-30",
+            "accn": "0000950170-24-087843",
+            "from_own_10k": true,
+            "values_by_accn": {
+              "109433000000": [
+                "0000950170-24-087843",
+                "0000950170-25-100235",
+                "0001193125-26-323660"
+              ]
+            },
+            "restated": false
+          },
+          "status": "match"
+        }
+      ],
+      "evidence": [
+        {
+          "ticker": "MSFT",
+          "evidence": "109,433",
+          "ok": true
+        }
+      ],
+      "ticker_ok": true,
+      "status": "match"
+    },
+    {
+      "id": "metric-nvda-revenue",
+      "type": "metric",
+      "question": "What was NVIDIA's revenue in fiscal year 2024?",
+      "checks": [
+        {
+          "expected": 60922000000,
+          "sec": 60922000000,
+          "ref": {
+            "ticker": "NVDA",
+            "fy": 2024,
+            "metric": "revenue",
+            "concept": "Revenues",
+            "value": 60922000000,
+            "period": "2023-01-30..2024-01-28",
+            "accn": "0001045810-24-000029",
+            "from_own_10k": true,
+            "values_by_accn": {
+              "60922000000": [
+                "0001045810-24-000029",
+                "0001045810-25-000023",
+                "0001045810-26-000021"
+              ]
+            },
+            "restated": false
+          },
+          "status": "match"
+        }
+      ],
+      "evidence": [
+        {
+          "ticker": "NVDA",
+          "evidence": "60,922",
+          "ok": true
+        }
+      ],
+      "ticker_ok": true,
+      "status": "match"
+    },
+    {
+      "id": "metric-nvda-net_income",
+      "type": "metric",
+      "question": "What was NVIDIA's net income in fiscal year 2024?",
+      "checks": [
+        {
+          "expected": 29760000000,
+          "sec": 29760000000,
+          "ref": {
+            "ticker": "NVDA",
+            "fy": 2024,
+            "metric": "net_income",
+            "concept": "NetIncomeLoss",
+            "value": 29760000000,
+            "period": "2023-01-30..2024-01-28",
+            "accn": "0001045810-24-000029",
+            "from_own_10k": true,
+            "values_by_accn": {
+              "29760000000": [
+                "0001045810-24-000029",
+                "0001045810-25-000023",
+                "0001045810-26-000021"
+              ]
+            },
+            "restated": false
+          },
+          "status": "match"
+        }
+      ],
+      "evidence": [
+        {
+          "ticker": "NVDA",
+          "evidence": "29,760",
+          "ok": true
+        }
+      ],
+      "ticker_ok": true,
+      "status": "match"
+    },
+    {
+      "id": "metric-nvda-rd",
+      "type": "metric",
+      "question": "How much did NVIDIA spend on research and development in fiscal year 2024?",
+      "checks": [
+        {
+          "expected": 8675000000,
+          "sec": 8675000000,
+          "ref": {
+            "ticker": "NVDA",
+            "fy": 2024,
+            "metric": "rd",
+            "concept": "ResearchAndDevelopmentExpense",
+            "value": 8675000000,
+            "period": "2023-01-30..2024-01-28",
+            "accn": "0001045810-24-000029",
+            "from_own_10k": true,
+            "values_by_accn": {
+              "8675000000": [
+                "0001045810-24-000029",
+                "0001045810-25-000023",
+                "0001045810-26-000021"
+              ]
+            },
+            "restated": false
+          },
+          "status": "match"
+        }
+      ],
+      "evidence": [
+        {
+          "ticker": "NVDA",
+          "evidence": "8,675",
+          "ok": true
+        }
+      ],
+      "ticker_ok": true,
+      "status": "match"
+    },
+    {
+      "id": "metric-nvda-operating_income",
+      "type": "metric",
+      "question": "What was NVIDIA's operating income in fiscal year 2024?",
+      "checks": [
+        {
+          "expected": 32972000000,
+          "sec": 32972000000,
+          "ref": {
+            "ticker": "NVDA",
+            "fy": 2024,
+            "metric": "operating_income",
+            "concept": "OperatingIncomeLoss",
+            "value": 32972000000,
+            "period": "2023-01-30..2024-01-28",
+            "accn": "0001045810-24-000029",
+            "from_own_10k": true,
+            "values_by_accn": {
+              "32972000000": [
+                "0001045810-24-000029",
+                "0001045810-25-000023",
+                "0001045810-26-000021"
+              ]
+            },
+            "restated": false
+          },
+          "status": "match"
+        }
+      ],
+      "evidence": [
+        {
+          "ticker": "NVDA",
+          "evidence": "32,972",
+          "ok": true
+        }
+      ],
+      "ticker_ok": true,
+      "status": "match"
+    },
+    {
+      "id": "metric-tsla-revenue",
+      "type": "metric",
+      "question": "What was Tesla's total revenues in 2024?",
+      "checks": [
+        {
+          "expected": 97690000000,
+          "sec": 97690000000,
+          "ref": {
+            "ticker": "TSLA",
+            "fy": 2024,
+            "metric": "revenue",
+            "concept": "Revenues",
+            "value": 97690000000,
+            "period": "2024-01-01..2024-12-31",
+            "accn": "0001628280-25-003063",
+            "from_own_10k": true,
+            "values_by_accn": {
+              "97690000000": [
+                "0001628280-25-003063",
+                "0001628280-26-003952"
+              ]
+            },
+            "restated": false
+          },
+          "status": "match"
+        }
+      ],
+      "evidence": [
+        {
+          "ticker": "TSLA",
+          "evidence": "97,690",
+          "ok": true
+        }
+      ],
+      "ticker_ok": true,
+      "status": "match"
+    },
+    {
+      "id": "metric-tsla-net_income",
+      "type": "metric",
+      "question": "What was Tesla's net income in 2024?",
+      "checks": [
+        {
+          "expected": 7091000000,
+          "sec": 7091000000,
+          "ref": {
+            "ticker": "TSLA",
+            "fy": 2024,
+            "metric": "net_income",
+            "concept": "NetIncomeLoss",
+            "value": 7091000000,
+            "period": "2024-01-01..2024-12-31",
+            "accn": "0001628280-25-003063",
+            "from_own_10k": true,
+            "values_by_accn": {
+              "7091000000": [
+                "0001628280-25-003063",
+                "0001628280-26-003952"
+              ]
+            },
+            "restated": false
+          },
+          "status": "match"
+        },
+        {
+          "expected": 7153000000,
+          "sec": 7153000000,
+          "ref": {
+            "ticker": "TSLA",
+            "fy": 2024,
+            "metric": "profit_loss",
+            "concept": "ProfitLoss",
+            "value": 7153000000,
+            "period": "2024-01-01..2024-12-31",
+            "accn": "0001628280-25-003063",
+            "from_own_10k": true,
+            "values_by_accn": {
+              "7153000000": [
+                "0001628280-25-003063",
+                "0001628280-26-003952"
+              ]
+            },
+            "restated": false
+          },
+          "status": "match",
+          "role": "alternative"
+        }
+      ],
+      "evidence": [
+        {
+          "ticker": "TSLA",
+          "evidence": "7,091",
+          "ok": true
+        },
+        {
+          "ticker": "TSLA",
+          "evidence": "7,153",
+          "ok": true
+        }
+      ],
+      "ticker_ok": true,
+      "status": "match"
+    },
+    {
+      "id": "metric-tsla-rd",
+      "type": "metric",
+      "question": "How much did Tesla spend on research and development in 2024?",
+      "checks": [
+        {
+          "expected": 4540000000,
+          "sec": 4540000000,
+          "ref": {
+            "ticker": "TSLA",
+            "fy": 2024,
+            "metric": "rd",
+            "concept": "ResearchAndDevelopmentExpense",
+            "value": 4540000000,
+            "period": "2024-01-01..2024-12-31",
+            "accn": "0001628280-25-003063",
+            "from_own_10k": true,
+            "values_by_accn": {
+              "4540000000": [
+                "0001628280-25-003063",
+                "0001628280-26-003952"
+              ]
+            },
+            "restated": false
+          },
+          "status": "match"
+        }
+      ],
+      "evidence": [
+        {
+          "ticker": "TSLA",
+          "evidence": "4,540",
+          "ok": true
+        }
+      ],
+      "ticker_ok": true,
+      "status": "match"
+    },
+    {
+      "id": "metric-tsla-operating_income",
+      "type": "metric",
+      "question": "What was Tesla's operating income in 2024?",
+      "checks": [
+        {
+          "expected": 7076000000,
+          "sec": 7076000000,
+          "ref": {
+            "ticker": "TSLA",
+            "fy": 2024,
+            "metric": "operating_income",
+            "concept": "OperatingIncomeLoss",
+            "value": 7076000000,
+            "period": "2024-01-01..2024-12-31",
+            "accn": "0001628280-25-003063",
+            "from_own_10k": true,
+            "values_by_accn": {
+              "7076000000": [
+                "0001628280-25-003063",
+                "0001628280-26-003952"
+              ]
+            },
+            "restated": false
+          },
+          "status": "match"
+        }
+      ],
+      "evidence": [
+        {
+          "ticker": "TSLA",
+          "evidence": "7,076",
+          "ok": true
+        }
+      ],
+      "ticker_ok": true,
+      "status": "match"
+    },
+    {
+      "id": "metric-meta-revenue",
+      "type": "metric",
+      "question": "What was Meta's revenue in 2024?",
+      "checks": [
+        {
+          "expected": 164501000000,
+          "sec": 164501000000,
+          "ref": {
+            "ticker": "META",
+            "fy": 2024,
+            "metric": "revenue",
+            "concept": "RevenueFromContractWithCustomerExcludingAssessedTax",
+            "value": 164501000000,
+            "period": "2024-01-01..2024-12-31",
+            "accn": "0001326801-25-000017",
+            "from_own_10k": true,
+            "values_by_accn": {
+              "164501000000": [
+                "0001326801-25-000017",
+                "0001628280-26-003942"
+              ]
+            },
+            "restated": false
+          },
+          "status": "match"
+        }
+      ],
+      "evidence": [
+        {
+          "ticker": "META",
+          "evidence": "164,501",
+          "ok": true
+        }
+      ],
+      "ticker_ok": true,
+      "status": "match"
+    },
+    {
+      "id": "metric-meta-net_income",
+      "type": "metric",
+      "question": "What was Meta's net income in 2024?",
+      "checks": [
+        {
+          "expected": 62360000000,
+          "sec": 62360000000,
+          "ref": {
+            "ticker": "META",
+            "fy": 2024,
+            "metric": "net_income",
+            "concept": "NetIncomeLoss",
+            "value": 62360000000,
+            "period": "2024-01-01..2024-12-31",
+            "accn": "0001326801-25-000017",
+            "from_own_10k": true,
+            "values_by_accn": {
+              "62360000000": [
+                "0001326801-25-000017",
+                "0001628280-26-003942"
+              ]
+            },
+            "restated": false
+          },
+          "status": "match"
+        }
+      ],
+      "evidence": [
+        {
+          "ticker": "META",
+          "evidence": "62,360",
+          "ok": true
+        }
+      ],
+      "ticker_ok": true,
+      "status": "match"
+    },
+    {
+      "id": "metric-meta-rd",
+      "type": "metric",
+      "question": "How much did Meta spend on research and development in 2024?",
+      "checks": [
+        {
+          "expected": 43873000000,
+          "sec": 43873000000,
+          "ref": {
+            "ticker": "META",
+            "fy": 2024,
+            "metric": "rd",
+            "concept": "ResearchAndDevelopmentExpense",
+            "value": 43873000000,
+            "period": "2024-01-01..2024-12-31",
+            "accn": "0001326801-25-000017",
+            "from_own_10k": true,
+            "values_by_accn": {
+              "43873000000": [
+                "0001326801-25-000017",
+                "0001628280-26-003942"
+              ]
+            },
+            "restated": false
+          },
+          "status": "match"
+        }
+      ],
+      "evidence": [
+        {
+          "ticker": "META",
+          "evidence": "43,873",
+          "ok": true
+        }
+      ],
+      "ticker_ok": true,
+      "status": "match"
+    },
+    {
+      "id": "metric-meta-operating_income",
+      "type": "metric",
+      "question": "What was Meta's operating income in 2024?",
+      "checks": [
+        {
+          "expected": 69380000000,
+          "sec": 69380000000,
+          "ref": {
+            "ticker": "META",
+            "fy": 2024,
+            "metric": "operating_income",
+            "concept": "OperatingIncomeLoss",
+            "value": 69380000000,
+            "period": "2024-01-01..2024-12-31",
+            "accn": "0001326801-25-000017",
+            "from_own_10k": true,
+            "values_by_accn": {
+              "69380000000": [
+                "0001326801-25-000017",
+                "0001628280-26-003942"
+              ]
+            },
+            "restated": false
+          },
+          "status": "match"
+        }
+      ],
+      "evidence": [
+        {
+          "ticker": "META",
+          "evidence": "69,380",
+          "ok": true
+        }
+      ],
+      "ticker_ok": true,
+      "status": "match"
+    },
+    {
+      "id": "metric-googl-revenue",
+      "type": "metric",
+      "question": "What was Alphabet's revenues in 2025?",
+      "checks": [
+        {
+          "expected": 402836000000,
+          "sec": 402836000000,
+          "ref": {
+            "ticker": "GOOGL",
+            "fy": 2025,
+            "metric": "revenue",
+            "concept": "Revenues",
+            "value": 402836000000,
+            "period": "2025-01-01..2025-12-31",
+            "accn": "0001652044-26-000018",
+            "from_own_10k": true,
+            "values_by_accn": {
+              "402836000000": [
+                "0001652044-26-000018"
+              ]
+            },
+            "restated": false
+          },
+          "status": "match"
+        }
+      ],
+      "evidence": [
+        {
+          "ticker": "GOOGL",
+          "evidence": "402,836",
+          "ok": true
+        }
+      ],
+      "ticker_ok": true,
+      "status": "match"
+    },
+    {
+      "id": "metric-googl-net_income",
+      "type": "metric",
+      "question": "What was Alphabet's net income in 2025?",
+      "checks": [
+        {
+          "expected": 132170000000,
+          "sec": 132170000000,
+          "ref": {
+            "ticker": "GOOGL",
+            "fy": 2025,
+            "metric": "net_income",
+            "concept": "NetIncomeLoss",
+            "value": 132170000000,
+            "period": "2025-01-01..2025-12-31",
+            "accn": "0001652044-26-000018",
+            "from_own_10k": true,
+            "values_by_accn": {
+              "132170000000": [
+                "0001652044-26-000018"
+              ]
+            },
+            "restated": false
+          },
+          "status": "match"
+        }
+      ],
+      "evidence": [
+        {
+          "ticker": "GOOGL",
+          "evidence": "132,170",
+          "ok": true
+        }
+      ],
+      "ticker_ok": true,
+      "status": "match"
+    },
+    {
+      "id": "metric-googl-rd",
+      "type": "metric",
+      "question": "How much did Alphabet spend on research and development in 2025?",
+      "checks": [
+        {
+          "expected": 61087000000,
+          "sec": 61087000000,
+          "ref": {
+            "ticker": "GOOGL",
+            "fy": 2025,
+            "metric": "rd",
+            "concept": "ResearchAndDevelopmentExpense",
+            "value": 61087000000,
+            "period": "2025-01-01..2025-12-31",
+            "accn": "0001652044-26-000018",
+            "from_own_10k": true,
+            "values_by_accn": {
+              "61087000000": [
+                "0001652044-26-000018"
+              ]
+            },
+            "restated": false
+          },
+          "status": "match"
+        }
+      ],
+      "evidence": [
+        {
+          "ticker": "GOOGL",
+          "evidence": "61,087",
+          "ok": true
+        }
+      ],
+      "ticker_ok": true,
+      "status": "match"
+    },
+    {
+      "id": "metric-googl-operating_income",
+      "type": "metric",
+      "question": "What was Alphabet's operating income in 2025?",
+      "checks": [
+        {
+          "expected": 129039000000,
+          "sec": 129039000000,
+          "ref": {
+            "ticker": "GOOGL",
+            "fy": 2025,
+            "metric": "operating_income",
+            "concept": "OperatingIncomeLoss",
+            "value": 129039000000,
+            "period": "2025-01-01..2025-12-31",
+            "accn": "0001652044-26-000018",
+            "from_own_10k": true,
+            "values_by_accn": {
+              "129039000000": [
+                "0001652044-26-000018"
+              ]
+            },
+            "restated": false
+          },
+          "status": "match"
+        }
+      ],
+      "evidence": [
+        {
+          "ticker": "GOOGL",
+          "evidence": "129,039",
+          "ok": true
+        }
+      ],
+      "ticker_ok": true,
+      "status": "match"
+    },
+    {
+      "id": "metric-amzn-revenue",
+      "type": "metric",
+      "question": "What was Amazon's total net sales in 2023?",
+      "checks": [
+        {
+          "expected": 574785000000,
+          "sec": 574785000000,
+          "ref": {
+            "ticker": "AMZN",
+            "fy": 2023,
+            "metric": "revenue",
+            "concept": "RevenueFromContractWithCustomerExcludingAssessedTax",
+            "value": 574785000000,
+            "period": "2023-01-01..2023-12-31",
+            "accn": "0001018724-24-000008",
+            "from_own_10k": true,
+            "values_by_accn": {
+              "574785000000": [
+                "0001018724-24-000008",
+                "0001018724-25-000004",
+                "0001018724-26-000004"
+              ]
+            },
+            "restated": false
+          },
+          "status": "match"
+        }
+      ],
+      "evidence": [
+        {
+          "ticker": "AMZN",
+          "evidence": "574,785",
+          "ok": true
+        }
+      ],
+      "ticker_ok": true,
+      "status": "match"
+    },
+    {
+      "id": "metric-amzn-net_income",
+      "type": "metric",
+      "question": "What was Amazon's net income in 2023?",
+      "checks": [
+        {
+          "expected": 30425000000,
+          "sec": 30425000000,
+          "ref": {
+            "ticker": "AMZN",
+            "fy": 2023,
+            "metric": "net_income",
+            "concept": "NetIncomeLoss",
+            "value": 30425000000,
+            "period": "2023-01-01..2023-12-31",
+            "accn": "0001018724-24-000008",
+            "from_own_10k": true,
+            "values_by_accn": {
+              "30425000000": [
+                "0001018724-24-000008",
+                "0001018724-25-000004",
+                "0001018724-26-000004"
+              ]
+            },
+            "restated": false
+          },
+          "status": "match"
+        }
+      ],
+      "evidence": [
+        {
+          "ticker": "AMZN",
+          "evidence": "30,425",
+          "ok": true
+        }
+      ],
+      "ticker_ok": true,
+      "status": "match"
+    },
+    {
+      "id": "metric-amzn-rd",
+      "type": "metric",
+      "question": "How much did Amazon spend on technology and infrastructure in 2023?",
+      "checks": [
+        {
+          "expected": 85622000000,
+          "sec": 85622000000,
+          "ref": {
+            "ticker": "AMZN",
+            "fy": 2023,
+            "metric": "rd",
+            "concept": "amzn:TechnologyAndInfrastructureExpense (instance doc)",
+            "value": 85622000000,
+            "period": "..2023-12-31",
+            "accn": "0001018724-24-000008",
+            "from_own_10k": true,
+            "values_by_accn": {
+              "85622000000": [
+                "0001018724-24-000008"
+              ]
+            },
+            "restated": false
+          },
+          "status": "match"
+        }
+      ],
+      "evidence": [
+        {
+          "ticker": "AMZN",
+          "evidence": "85,622",
+          "ok": true
+        }
+      ],
+      "ticker_ok": true,
+      "status": "match"
+    },
+    {
+      "id": "metric-amzn-operating_income",
+      "type": "metric",
+      "question": "What was Amazon's operating income in 2023?",
+      "checks": [
+        {
+          "expected": 36852000000,
+          "sec": 36852000000,
+          "ref": {
+            "ticker": "AMZN",
+            "fy": 2023,
+            "metric": "operating_income",
+            "concept": "OperatingIncomeLoss",
+            "value": 36852000000,
+            "period": "2023-01-01..2023-12-31",
+            "accn": "0001018724-24-000008",
+            "from_own_10k": true,
+            "values_by_accn": {
+              "36852000000": [
+                "0001018724-24-000008",
+                "0001018724-25-000004",
+                "0001018724-26-000004"
+              ]
+            },
+            "restated": false
+          },
+          "status": "match"
+        }
+      ],
+      "evidence": [
+        {
+          "ticker": "AMZN",
+          "evidence": "36,852",
+          "ok": true
+        }
+      ],
+      "ticker_ok": true,
+      "status": "match"
+    },
+    {
+      "id": "metric-adbe-revenue",
+      "type": "metric",
+      "question": "What was Adobe's total revenue in fiscal 2024?",
+      "checks": [
+        {
+          "expected": 21505000000,
+          "sec": 21505000000,
+          "ref": {
+            "ticker": "ADBE",
+            "fy": 2024,
+            "metric": "revenue",
+            "concept": "Revenues",
+            "value": 21505000000,
+            "period": "2023-12-02..2024-11-29",
+            "accn": "0000796343-25-000004",
+            "from_own_10k": true,
+            "values_by_accn": {
+              "21505000000": [
+                "0000796343-25-000004",
+                "0000796343-26-000003"
+              ]
+            },
+            "restated": false
+          },
+          "status": "match"
+        }
+      ],
+      "evidence": [
+        {
+          "ticker": "ADBE",
+          "evidence": "21,505",
+          "ok": true
+        }
+      ],
+      "ticker_ok": true,
+      "status": "match"
+    },
+    {
+      "id": "metric-adbe-net_income",
+      "type": "metric",
+      "question": "What was Adobe's net income in fiscal 2024?",
+      "checks": [
+        {
+          "expected": 5560000000,
+          "sec": 5560000000,
+          "ref": {
+            "ticker": "ADBE",
+            "fy": 2024,
+            "metric": "net_income",
+            "concept": "NetIncomeLoss",
+            "value": 5560000000,
+            "period": "2023-12-02..2024-11-29",
+            "accn": "0000796343-25-000004",
+            "from_own_10k": true,
+            "values_by_accn": {
+              "5560000000": [
+                "0000796343-25-000004",
+                "0000796343-26-000003"
+              ]
+            },
+            "restated": false
+          },
+          "status": "match"
+        }
+      ],
+      "evidence": [
+        {
+          "ticker": "ADBE",
+          "evidence": "5,560",
+          "ok": true
+        }
+      ],
+      "ticker_ok": true,
+      "status": "match"
+    },
+    {
+      "id": "metric-adbe-rd",
+      "type": "metric",
+      "question": "How much did Adobe spend on research and development in fiscal 2024?",
+      "checks": [
+        {
+          "expected": 3944000000,
+          "sec": 3944000000,
+          "ref": {
+            "ticker": "ADBE",
+            "fy": 2024,
+            "metric": "rd",
+            "concept": "ResearchAndDevelopmentExpenseSoftwareExcludingAcquiredInProcessCost",
+            "value": 3944000000,
+            "period": "2023-12-02..2024-11-29",
+            "accn": "0000796343-25-000004",
+            "from_own_10k": true,
+            "values_by_accn": {
+              "3944000000": [
+                "0000796343-25-000004",
+                "0000796343-26-000003"
+              ]
+            },
+            "restated": false
+          },
+          "status": "match"
+        }
+      ],
+      "evidence": [
+        {
+          "ticker": "ADBE",
+          "evidence": "3,944",
+          "ok": true
+        }
+      ],
+      "ticker_ok": true,
+      "status": "match"
+    },
+    {
+      "id": "metric-adbe-operating_income",
+      "type": "metric",
+      "question": "What was Adobe's operating income in fiscal 2024?",
+      "checks": [
+        {
+          "expected": 6741000000,
+          "sec": 6741000000,
+          "ref": {
+            "ticker": "ADBE",
+            "fy": 2024,
+            "metric": "operating_income",
+            "concept": "OperatingIncomeLoss",
+            "value": 6741000000,
+            "period": "2023-12-02..2024-11-29",
+            "accn": "0000796343-25-000004",
+            "from_own_10k": true,
+            "values_by_accn": {
+              "6741000000": [
+                "0000796343-25-000004",
+                "0000796343-26-000003"
+              ]
+            },
+            "restated": false
+          },
+          "status": "match"
+        }
+      ],
+      "evidence": [
+        {
+          "ticker": "ADBE",
+          "evidence": "6,741",
+          "ok": true
+        }
+      ],
+      "ticker_ok": true,
+      "status": "match"
+    },
+    {
+      "id": "metric-nflx-revenue",
+      "type": "metric",
+      "question": "What were Netflix's total revenues in 2024?",
+      "checks": [
+        {
+          "expected": 39000966000,
+          "sec": 39000966000,
+          "ref": {
+            "ticker": "NFLX",
+            "fy": 2024,
+            "metric": "revenue",
+            "concept": "Revenues",
+            "value": 39000966000,
+            "period": "2024-01-01..2024-12-31",
+            "accn": "0001065280-25-000044",
+            "from_own_10k": true,
+            "values_by_accn": {
+              "39000966000": [
+                "0001065280-25-000044",
+                "0001065280-26-000034"
+              ]
+            },
+            "restated": false
+          },
+          "status": "match"
+        }
+      ],
+      "evidence": [
+        {
+          "ticker": "NFLX",
+          "evidence": "39,000,966",
+          "ok": true
+        }
+      ],
+      "ticker_ok": true,
+      "status": "match"
+    },
+    {
+      "id": "metric-nflx-net_income",
+      "type": "metric",
+      "question": "What was Netflix's net income in 2024?",
+      "checks": [
+        {
+          "expected": 8711631000,
+          "sec": 8711631000,
+          "ref": {
+            "ticker": "NFLX",
+            "fy": 2024,
+            "metric": "net_income",
+            "concept": "NetIncomeLoss",
+            "value": 8711631000,
+            "period": "2024-01-01..2024-12-31",
+            "accn": "0001065280-25-000044",
+            "from_own_10k": true,
+            "values_by_accn": {
+              "8711631000": [
+                "0001065280-25-000044",
+                "0001065280-26-000034"
+              ]
+            },
+            "restated": false
+          },
+          "status": "match"
+        }
+      ],
+      "evidence": [
+        {
+          "ticker": "NFLX",
+          "evidence": "8,711,631",
+          "ok": true
+        }
+      ],
+      "ticker_ok": true,
+      "status": "match"
+    },
+    {
+      "id": "metric-nflx-operating_income",
+      "type": "metric",
+      "question": "What was Netflix's operating income in 2024?",
+      "checks": [
+        {
+          "expected": 10417614000,
+          "sec": 10417614000,
+          "ref": {
+            "ticker": "NFLX",
+            "fy": 2024,
+            "metric": "operating_income",
+            "concept": "OperatingIncomeLoss",
+            "value": 10417614000,
+            "period": "2024-01-01..2024-12-31",
+            "accn": "0001065280-25-000044",
+            "from_own_10k": true,
+            "values_by_accn": {
+              "10417614000": [
+                "0001065280-25-000044",
+                "0001065280-26-000034"
+              ]
+            },
+            "restated": false
+          },
+          "status": "match"
+        }
+      ],
+      "evidence": [
+        {
+          "ticker": "NFLX",
+          "evidence": "10,417,614",
+          "ok": true
+        }
+      ],
+      "ticker_ok": true,
+      "status": "match"
+    },
+    {
+      "id": "metric-nflx-tech_dev",
+      "type": "metric",
+      "question": "How much did Netflix spend on technology and development in 2024?",
+      "checks": [
+        {
+          "expected": 2925295000,
+          "sec": 2925295000,
+          "ref": {
+            "ticker": "NFLX",
+            "fy": 2024,
+            "metric": "rd",
+            "concept": "ResearchAndDevelopmentExpense",
+            "value": 2925295000,
+            "period": "2024-01-01..2024-12-31",
+            "accn": "0001065280-25-000044",
+            "from_own_10k": true,
+            "values_by_accn": {
+              "2925295000": [
+                "0001065280-25-000044",
+                "0001065280-26-000034"
+              ]
+            },
+            "restated": false
+          },
+          "status": "match"
+        }
+      ],
+      "evidence": [
+        {
+          "ticker": "NFLX",
+          "evidence": "2,925,295",
+          "ok": true
+        }
+      ],
+      "ticker_ok": true,
+      "status": "match"
+    },
+    {
+      "id": "calc-aapl-rev-growth",
+      "type": "calc",
+      "question": "By what percentage did Apple's total net sales grow from fiscal 2023 to fiscal 2024?",
+      "checks": [
+        {
+          "expected": 2.02,
+          "sec": 2.022,
+          "formula": "growth(('AAPL', 2024, 'revenue') , ('AAPL', 2023, 'revenue'))",
+          "inputs": [
+            {
+              "ticker": "AAPL",
+              "fy": 2024,
+              "metric": "revenue",
+              "concept": "RevenueFromContractWithCustomerExcludingAssessedTax",
+              "value": 391035000000,
+              "period": "2023-10-01..2024-09-28",
+              "accn": "0000320193-24-000123",
+              "from_own_10k": true,
+              "values_by_accn": {
+                "391035000000": [
+                  "0000320193-24-000123",
+                  "0000320193-25-000079",
+                  "0000320193-26-000026"
+                ]
+              },
+              "restated": false
+            },
+            {
+              "ticker": "AAPL",
+              "fy": 2023,
+              "metric": "revenue",
+              "concept": "RevenueFromContractWithCustomerExcludingAssessedTax",
+              "value": 383285000000,
+              "period": "2022-09-25..2023-09-30",
+              "accn": "0000320193-23-000106",
+              "from_own_10k": true,
+              "values_by_accn": {
+                "383285000000": [
+                  "0000320193-23-000106",
+                  "0000320193-24-000123",
+                  "0000320193-25-000079"
+                ]
+              },
+              "restated": false
+            }
+          ],
+          "delta_pp": 0.002,
+          "status": "match"
+        }
+      ],
+      "ticker_ok": true,
+      "evidence": [
+        {
+          "ticker": "AAPL",
+          "evidence": "391,035",
+          "ok": true
+        },
+        {
+          "ticker": "AAPL",
+          "evidence": "383,285",
+          "ok": true
+        }
+      ],
+      "status": "match"
+    },
+    {
+      "id": "calc-msft-rev-growth",
+      "type": "calc",
+      "question": "What was Microsoft's revenue growth rate from fiscal 2023 to fiscal 2024?",
+      "checks": [
+        {
+          "expected": 15.67,
+          "sec": 15.67,
+          "formula": "growth(('MSFT', 2024, 'revenue') , ('MSFT', 2023, 'revenue'))",
+          "inputs": [
+            {
+              "ticker": "MSFT",
+              "fy": 2024,
+              "metric": "revenue",
+              "concept": "RevenueFromContractWithCustomerExcludingAssessedTax",
+              "value": 245122000000,
+              "period": "2023-07-01..2024-06-30",
+              "accn": "0000950170-24-087843",
+              "from_own_10k": true,
+              "values_by_accn": {
+                "245122000000": [
+                  "0000950170-24-087843",
+                  "0000950170-25-100235",
+                  "0001193125-26-323660"
+                ]
+              },
+              "restated": false
+            },
+            {
+              "ticker": "MSFT",
+              "fy": 2023,
+              "metric": "revenue",
+              "concept": "RevenueFromContractWithCustomerExcludingAssessedTax",
+              "value": 211915000000,
+              "period": "2022-07-01..2023-06-30",
+              "accn": "0000950170-23-035122",
+              "from_own_10k": true,
+              "values_by_accn": {
+                "211915000000": [
+                  "0000950170-23-035122",
+                  "0000950170-24-087843",
+                  "0000950170-25-100235"
+                ]
+              },
+              "restated": false
+            }
+          ],
+          "delta_pp": -0.0,
+          "status": "match"
+        }
+      ],
+      "ticker_ok": true,
+      "evidence": [
+        {
+          "ticker": "MSFT",
+          "evidence": "245,122",
+          "ok": true
+        },
+        {
+          "ticker": "MSFT",
+          "evidence": "211,915",
+          "ok": true
+        }
+      ],
+      "status": "match"
+    },
+    {
+      "id": "calc-nvda-rev-growth",
+      "type": "calc",
+      "question": "How much did NVIDIA's revenue grow in percent from fiscal 2023 to fiscal 2024?",
+      "checks": [
+        {
+          "expected": 125.85,
+          "sec": 125.8545,
+          "formula": "growth(('NVDA', 2024, 'revenue') , ('NVDA', 2023, 'revenue'))",
+          "inputs": [
+            {
+              "ticker": "NVDA",
+              "fy": 2024,
+              "metric": "revenue",
+              "concept": "Revenues",
+              "value": 60922000000,
+              "period": "2023-01-30..2024-01-28",
+              "accn": "0001045810-24-000029",
+              "from_own_10k": true,
+              "values_by_accn": {
+                "60922000000": [
+                  "0001045810-24-000029",
+                  "0001045810-25-000023",
+                  "0001045810-26-000021"
+                ]
+              },
+              "restated": false
+            },
+            {
+              "ticker": "NVDA",
+              "fy": 2023,
+              "metric": "revenue",
+              "concept": "Revenues",
+              "value": 26974000000,
+              "period": "2022-01-31..2023-01-29",
+              "accn": "0001045810-23-000017",
+              "from_own_10k": true,
+              "values_by_accn": {
+                "26974000000": [
+                  "0001045810-23-000017",
+                  "0001045810-24-000029",
+                  "0001045810-25-000023"
+                ]
+              },
+              "restated": false
+            }
+          ],
+          "delta_pp": 0.0045,
+          "status": "match"
+        }
+      ],
+      "ticker_ok": true,
+      "evidence": [
+        {
+          "ticker": "NVDA",
+          "evidence": "60,922",
+          "ok": true
+        },
+        {
+          "ticker": "NVDA",
+          "evidence": "26,974",
+          "ok": true
+        }
+      ],
+      "status": "match"
+    },
+    {
+      "id": "calc-meta-rev-growth",
+      "type": "calc",
+      "question": "What was Meta's year-over-year revenue growth in 2024?",
+      "checks": [
+        {
+          "expected": 21.94,
+          "sec": 21.9411,
+          "formula": "growth(('META', 2024, 'revenue') , ('META', 2023, 'revenue'))",
+          "inputs": [
+            {
+              "ticker": "META",
+              "fy": 2024,
+              "metric": "revenue",
+              "concept": "RevenueFromContractWithCustomerExcludingAssessedTax",
+              "value": 164501000000,
+              "period": "2024-01-01..2024-12-31",
+              "accn": "0001326801-25-000017",
+              "from_own_10k": true,
+              "values_by_accn": {
+                "164501000000": [
+                  "0001326801-25-000017",
+                  "0001628280-26-003942"
+                ]
+              },
+              "restated": false
+            },
+            {
+              "ticker": "META",
+              "fy": 2023,
+              "metric": "revenue",
+              "concept": "RevenueFromContractWithCustomerExcludingAssessedTax",
+              "value": 134902000000,
+              "period": "2023-01-01..2023-12-31",
+              "accn": "0001326801-24-000012",
+              "from_own_10k": true,
+              "values_by_accn": {
+                "134902000000": [
+                  "0001326801-24-000012",
+                  "0001326801-25-000017",
+                  "0001628280-26-003942"
+                ]
+              },
+              "restated": false
+            }
+          ],
+          "delta_pp": 0.0011,
+          "status": "match"
+        }
+      ],
+      "ticker_ok": true,
+      "evidence": [
+        {
+          "ticker": "META",
+          "evidence": "164,501",
+          "ok": true
+        },
+        {
+          "ticker": "META",
+          "evidence": "134,902",
+          "ok": true
+        }
+      ],
+      "status": "match"
+    },
+    {
+      "id": "calc-tsla-rev-growth",
+      "type": "calc",
+      "question": "By what percent did Tesla's total revenues change from 2023 to 2024?",
+      "checks": [
+        {
+          "expected": 0.95,
+          "sec": 0.9476,
+          "formula": "growth(('TSLA', 2024, 'revenue') , ('TSLA', 2023, 'revenue'))",
+          "inputs": [
+            {
+              "ticker": "TSLA",
+              "fy": 2024,
+              "metric": "revenue",
+              "concept": "Revenues",
+              "value": 97690000000,
+              "period": "2024-01-01..2024-12-31",
+              "accn": "0001628280-25-003063",
+              "from_own_10k": true,
+              "values_by_accn": {
+                "97690000000": [
+                  "0001628280-25-003063",
+                  "0001628280-26-003952"
+                ]
+              },
+              "restated": false
+            },
+            {
+              "ticker": "TSLA",
+              "fy": 2023,
+              "metric": "revenue",
+              "concept": "Revenues",
+              "value": 96773000000,
+              "period": "2023-01-01..2023-12-31",
+              "accn": "0001628280-24-002390",
+              "from_own_10k": true,
+              "values_by_accn": {
+                "96773000000": [
+                  "0001628280-24-002390",
+                  "0001628280-25-003063",
+                  "0001628280-26-003952"
+                ]
+              },
+              "restated": false
+            }
+          ],
+          "delta_pp": -0.0024,
+          "status": "match"
+        }
+      ],
+      "ticker_ok": true,
+      "evidence": [
+        {
+          "ticker": "TSLA",
+          "evidence": "97,690",
+          "ok": true
+        },
+        {
+          "ticker": "TSLA",
+          "evidence": "96,773",
+          "ok": true
+        }
+      ],
+      "status": "match"
+    },
+    {
+      "id": "calc-aapl-net-margin",
+      "type": "calc",
+      "question": "What was Apple's net profit margin in fiscal 2024?",
+      "checks": [
+        {
+          "expected": 23.97,
+          "sec": 23.9713,
+          "formula": "ratio(('AAPL', 2024, 'net_income') , ('AAPL', 2024, 'revenue'))",
+          "inputs": [
+            {
+              "ticker": "AAPL",
+              "fy": 2024,
+              "metric": "net_income",
+              "concept": "NetIncomeLoss",
+              "value": 93736000000,
+              "period": "2023-10-01..2024-09-28",
+              "accn": "0000320193-24-000123",
+              "from_own_10k": true,
+              "values_by_accn": {
+                "93736000000": [
+                  "0000320193-24-000123",
+                  "0000320193-25-000079",
+                  "0000320193-26-000026"
+                ]
+              },
+              "restated": false
+            },
+            {
+              "ticker": "AAPL",
+              "fy": 2024,
+              "metric": "revenue",
+              "concept": "RevenueFromContractWithCustomerExcludingAssessedTax",
+              "value": 391035000000,
+              "period": "2023-10-01..2024-09-28",
+              "accn": "0000320193-24-000123",
+              "from_own_10k": true,
+              "values_by_accn": {
+                "391035000000": [
+                  "0000320193-24-000123",
+                  "0000320193-25-000079",
+                  "0000320193-26-000026"
+                ]
+              },
+              "restated": false
+            }
+          ],
+          "delta_pp": 0.0013,
+          "status": "match"
+        }
+      ],
+      "ticker_ok": true,
+      "evidence": [
+        {
+          "ticker": "AAPL",
+          "evidence": "93,736",
+          "ok": true
+        },
+        {
+          "ticker": "AAPL",
+          "evidence": "391,035",
+          "ok": true
+        }
+      ],
+      "status": "match"
+    },
+    {
+      "id": "calc-meta-op-margin",
+      "type": "calc",
+      "question": "What was Meta's operating margin in 2024?",
+      "checks": [
+        {
+          "expected": 42.18,
+          "sec": 42.176,
+          "formula": "ratio(('META', 2024, 'operating_income') , ('META', 2024, 'revenue'))",
+          "inputs": [
+            {
+              "ticker": "META",
+              "fy": 2024,
+              "metric": "operating_income",
+              "concept": "OperatingIncomeLoss",
+              "value": 69380000000,
+              "period": "2024-01-01..2024-12-31",
+              "accn": "0001326801-25-000017",
+              "from_own_10k": true,
+              "values_by_accn": {
+                "69380000000": [
+                  "0001326801-25-000017",
+                  "0001628280-26-003942"
+                ]
+              },
+              "restated": false
+            },
+            {
+              "ticker": "META",
+              "fy": 2024,
+              "metric": "revenue",
+              "concept": "RevenueFromContractWithCustomerExcludingAssessedTax",
+              "value": 164501000000,
+              "period": "2024-01-01..2024-12-31",
+              "accn": "0001326801-25-000017",
+              "from_own_10k": true,
+              "values_by_accn": {
+                "164501000000": [
+                  "0001326801-25-000017",
+                  "0001628280-26-003942"
+                ]
+              },
+              "restated": false
+            }
+          ],
+          "delta_pp": -0.004,
+          "status": "match"
+        }
+      ],
+      "ticker_ok": true,
+      "evidence": [
+        {
+          "ticker": "META",
+          "evidence": "69,380",
+          "ok": true
+        },
+        {
+          "ticker": "META",
+          "evidence": "164,501",
+          "ok": true
+        }
+      ],
+      "status": "match"
+    },
+    {
+      "id": "calc-adbe-rd-share",
+      "type": "calc",
+      "question": "What percentage of Adobe's fiscal 2024 revenue was spent on research and development?",
+      "checks": [
+        {
+          "expected": 18.34,
+          "sec": 18.3399,
+          "formula": "ratio(('ADBE', 2024, 'rd') , ('ADBE', 2024, 'revenue'))",
+          "inputs": [
+            {
+              "ticker": "ADBE",
+              "fy": 2024,
+              "metric": "rd",
+              "concept": "ResearchAndDevelopmentExpenseSoftwareExcludingAcquiredInProcessCost",
+              "value": 3944000000,
+              "period": "2023-12-02..2024-11-29",
+              "accn": "0000796343-25-000004",
+              "from_own_10k": true,
+              "values_by_accn": {
+                "3944000000": [
+                  "0000796343-25-000004",
+                  "0000796343-26-000003"
+                ]
+              },
+              "restated": false
+            },
+            {
+              "ticker": "ADBE",
+              "fy": 2024,
+              "metric": "revenue",
+              "concept": "Revenues",
+              "value": 21505000000,
+              "period": "2023-12-02..2024-11-29",
+              "accn": "0000796343-25-000004",
+              "from_own_10k": true,
+              "values_by_accn": {
+                "21505000000": [
+                  "0000796343-25-000004",
+                  "0000796343-26-000003"
+                ]
+              },
+              "restated": false
+            }
+          ],
+          "delta_pp": -0.0001,
+          "status": "match"
+        }
+      ],
+      "ticker_ok": true,
+      "evidence": [
+        {
+          "ticker": "ADBE",
+          "evidence": "3,944",
+          "ok": true
+        },
+        {
+          "ticker": "ADBE",
+          "evidence": "21,505",
+          "ok": true
+        }
+      ],
+      "status": "match"
+    },
+    {
+      "id": "calc-nflx-op-margin",
+      "type": "calc",
+      "question": "What was Netflix's operating margin in 2024?",
+      "checks": [
+        {
+          "expected": 26.71,
+          "sec": 26.7112,
+          "formula": "ratio(('NFLX', 2024, 'operating_income') , ('NFLX', 2024, 'revenue'))",
+          "inputs": [
+            {
+              "ticker": "NFLX",
+              "fy": 2024,
+              "metric": "operating_income",
+              "concept": "OperatingIncomeLoss",
+              "value": 10417614000,
+              "period": "2024-01-01..2024-12-31",
+              "accn": "0001065280-25-000044",
+              "from_own_10k": true,
+              "values_by_accn": {
+                "10417614000": [
+                  "0001065280-25-000044",
+                  "0001065280-26-000034"
+                ]
+              },
+              "restated": false
+            },
+            {
+              "ticker": "NFLX",
+              "fy": 2024,
+              "metric": "revenue",
+              "concept": "Revenues",
+              "value": 39000966000,
+              "period": "2024-01-01..2024-12-31",
+              "accn": "0001065280-25-000044",
+              "from_own_10k": true,
+              "values_by_accn": {
+                "39000966000": [
+                  "0001065280-25-000044",
+                  "0001065280-26-000034"
+                ]
+              },
+              "restated": false
+            }
+          ],
+          "delta_pp": 0.0012,
+          "status": "match"
+        }
+      ],
+      "ticker_ok": true,
+      "evidence": [
+        {
+          "ticker": "NFLX",
+          "evidence": "10,417,614",
+          "ok": true
+        },
+        {
+          "ticker": "NFLX",
+          "evidence": "39,000,966",
+          "ok": true
+        }
+      ],
+      "status": "match"
+    },
+    {
+      "id": "calc-googl-ni-growth",
+      "type": "calc",
+      "question": "How much did Alphabet's net income grow from 2024 to 2025, in percent?",
+      "checks": [
+        {
+          "expected": 32.01,
+          "sec": 32.0142,
+          "formula": "growth(('GOOGL', 2025, 'net_income') , ('GOOGL', 2024, 'net_income'))",
+          "inputs": [
+            {
+              "ticker": "GOOGL",
+              "fy": 2025,
+              "metric": "net_income",
+              "concept": "NetIncomeLoss",
+              "value": 132170000000,
+              "period": "2025-01-01..2025-12-31",
+              "accn": "0001652044-26-000018",
+              "from_own_10k": true,
+              "values_by_accn": {
+                "132170000000": [
+                  "0001652044-26-000018"
+                ]
+              },
+              "restated": false
+            },
+            {
+              "ticker": "GOOGL",
+              "fy": 2024,
+              "metric": "net_income",
+              "concept": "NetIncomeLoss",
+              "value": 100118000000,
+              "period": "2024-01-01..2024-12-31",
+              "accn": "0001652044-25-000014",
+              "from_own_10k": true,
+              "values_by_accn": {
+                "100118000000": [
+                  "0001652044-25-000014",
+                  "0001652044-26-000018"
+                ]
+              },
+              "restated": false
+            }
+          ],
+          "delta_pp": 0.0042,
+          "status": "match"
+        }
+      ],
+      "ticker_ok": true,
+      "evidence": [
+        {
+          "ticker": "GOOGL",
+          "evidence": "132,170",
+          "ok": true
+        },
+        {
+          "ticker": "GOOGL",
+          "evidence": "100,118",
+          "ok": true
+        }
+      ],
+      "status": "match"
+    },
+    {
+      "id": "calc-amzn-op-margin",
+      "type": "calc",
+      "question": "What was Amazon's operating margin in 2023?",
+      "checks": [
+        {
+          "expected": 6.41,
+          "sec": 6.4114,
+          "formula": "ratio(('AMZN', 2023, 'operating_income') , ('AMZN', 2023, 'revenue'))",
+          "inputs": [
+            {
+              "ticker": "AMZN",
+              "fy": 2023,
+              "metric": "operating_income",
+              "concept": "OperatingIncomeLoss",
+              "value": 36852000000,
+              "period": "2023-01-01..2023-12-31",
+              "accn": "0001018724-24-000008",
+              "from_own_10k": true,
+              "values_by_accn": {
+                "36852000000": [
+                  "0001018724-24-000008",
+                  "0001018724-25-000004",
+                  "0001018724-26-000004"
+                ]
+              },
+              "restated": false
+            },
+            {
+              "ticker": "AMZN",
+              "fy": 2023,
+              "metric": "revenue",
+              "concept": "RevenueFromContractWithCustomerExcludingAssessedTax",
+              "value": 574785000000,
+              "period": "2023-01-01..2023-12-31",
+              "accn": "0001018724-24-000008",
+              "from_own_10k": true,
+              "values_by_accn": {
+                "574785000000": [
+                  "0001018724-24-000008",
+                  "0001018724-25-000004",
+                  "0001018724-26-000004"
+                ]
+              },
+              "restated": false
+            }
+          ],
+          "delta_pp": 0.0014,
+          "status": "match"
+        }
+      ],
+      "ticker_ok": true,
+      "evidence": [
+        {
+          "ticker": "AMZN",
+          "evidence": "36,852",
+          "ok": true
+        },
+        {
+          "ticker": "AMZN",
+          "evidence": "574,785",
+          "ok": true
+        }
+      ],
+      "status": "match"
+    },
+    {
+      "id": "compare-aapl-msft-rd",
+      "type": "compare",
+      "question": "Which spent more on research and development in fiscal 2024, Apple or Microsoft?",
+      "checks": [
+        {
+          "expected": 31370000000,
+          "sec": 31370000000,
+          "ref": {
+            "ticker": "AAPL",
+            "fy": 2024,
+            "metric": "rd",
+            "concept": "ResearchAndDevelopmentExpense",
+            "value": 31370000000,
+            "period": "2023-10-01..2024-09-28",
+            "accn": "0000320193-24-000123",
+            "from_own_10k": true,
+            "values_by_accn": {
+              "31370000000": [
+                "0000320193-24-000123",
+                "0000320193-25-000079",
+                "0000320193-26-000026"
+              ]
+            },
+            "restated": false
+          },
+          "status": "match"
+        },
+        {
+          "expected": 29510000000,
+          "sec": 29510000000,
+          "ref": {
+            "ticker": "MSFT",
+            "fy": 2024,
+            "metric": "rd",
+            "concept": "ResearchAndDevelopmentExpense",
+            "value": 29510000000,
+            "period": "2023-07-01..2024-06-30",
+            "accn": "0000950170-24-087843",
+            "from_own_10k": true,
+            "values_by_accn": {
+              "29510000000": [
+                "0000950170-24-087843",
+                "0000950170-25-100235",
+                "0001193125-26-323660"
+              ]
+            },
+            "restated": false
+          },
+          "status": "match"
+        },
+        {
+          "role": "winner",
+          "expected": [
+            "Apple"
+          ],
+          "sec": "Apple",
+          "values": {
+            "AAPL": [
+              2024,
+              31370000000
+            ],
+            "MSFT": [
+              2024,
+              29510000000
+            ]
+          },
+          "status": "match"
+        }
+      ],
+      "ticker_ok": true,
+      "evidence": [
+        {
+          "ticker": "AAPL",
+          "evidence": "31,370",
+          "ok": true
+        },
+        {
+          "ticker": "MSFT",
+          "evidence": "29,510",
+          "ok": true
+        }
+      ],
+      "status": "match"
+    },
+    {
+      "id": "compare-rd-three",
+      "type": "compare",
+      "question": "Among Apple, Microsoft and Meta, which company had the highest R&D expense in fiscal 2024?",
+      "checks": [
+        {
+          "expected": 43873000000,
+          "sec": 43873000000,
+          "ref": {
+            "ticker": "META",
+            "fy": 2024,
+            "metric": "rd",
+            "concept": "ResearchAndDevelopmentExpense",
+            "value": 43873000000,
+            "period": "2024-01-01..2024-12-31",
+            "accn": "0001326801-25-000017",
+            "from_own_10k": true,
+            "values_by_accn": {
+              "43873000000": [
+                "0001326801-25-000017",
+                "0001628280-26-003942"
+              ]
+            },
+            "restated": false
+          },
+          "status": "match"
+        },
+        {
+          "role": "winner",
+          "expected": [
+            "Meta"
+          ],
+          "sec": "Meta",
+          "values": {
+            "AAPL": [
+              2024,
+              31370000000
+            ],
+            "MSFT": [
+              2024,
+              29510000000
+            ],
+            "META": [
+              2024,
+              43873000000
+            ]
+          },
+          "status": "match"
+        }
+      ],
+      "ticker_ok": true,
+      "evidence": [
+        {
+          "ticker": "AAPL",
+          "evidence": "31,370",
+          "ok": true
+        },
+        {
+          "ticker": "MSFT",
+          "evidence": "29,510",
+          "ok": true
+        },
+        {
+          "ticker": "META",
+          "evidence": "43,873",
+          "ok": true
+        }
+      ],
+      "status": "match"
+    },
+    {
+      "id": "compare-tsla-adbe-ni",
+      "type": "compare",
+      "question": "Compare Tesla's and Adobe's net income for 2024.",
+      "checks": [
+        {
+          "expected": 7091000000,
+          "sec": 7091000000,
+          "ref": {
+            "ticker": "TSLA",
+            "fy": 2024,
+            "metric": "net_income",
+            "concept": "NetIncomeLoss",
+            "value": 7091000000,
+            "period": "2024-01-01..2024-12-31",
+            "accn": "0001628280-25-003063",
+            "from_own_10k": true,
+            "values_by_accn": {
+              "7091000000": [
+                "0001628280-25-003063",
+                "0001628280-26-003952"
+              ]
+            },
+            "restated": false
+          },
+          "status": "match"
+        },
+        {
+          "expected": 5560000000,
+          "sec": 5560000000,
+          "ref": {
+            "ticker": "ADBE",
+            "fy": 2024,
+            "metric": "net_income",
+            "concept": "NetIncomeLoss",
+            "value": 5560000000,
+            "period": "2023-12-02..2024-11-29",
+            "accn": "0000796343-25-000004",
+            "from_own_10k": true,
+            "values_by_accn": {
+              "5560000000": [
+                "0000796343-25-000004",
+                "0000796343-26-000003"
+              ]
+            },
+            "restated": false
+          },
+          "status": "match"
+        },
+        {
+          "expected": 7153000000,
+          "sec": 7153000000,
+          "ref": {
+            "ticker": "TSLA",
+            "fy": 2024,
+            "metric": "profit_loss",
+            "concept": "ProfitLoss",
+            "value": 7153000000,
+            "period": "2024-01-01..2024-12-31",
+            "accn": "0001628280-25-003063",
+            "from_own_10k": true,
+            "values_by_accn": {
+              "7153000000": [
+                "0001628280-25-003063",
+                "0001628280-26-003952"
+              ]
+            },
+            "restated": false
+          },
+          "status": "match",
+          "role": "alternative"
+        }
+      ],
+      "ticker_ok": true,
+      "evidence": [
+        {
+          "ticker": "TSLA",
+          "evidence": "7,091",
+          "ok": true
+        },
+        {
+          "ticker": "TSLA",
+          "evidence": "7,153",
+          "ok": true
+        },
+        {
+          "ticker": "ADBE",
+          "evidence": "5,560",
+          "ok": true
+        }
+      ],
+      "status": "match"
+    },
+    {
+      "id": "narr-adbe-segments",
+      "type": "narrative",
+      "question": "What are Adobe's reportable segments?",
+      "checks": [],
+      "status": "inspection"
+    },
+    {
+      "id": "narr-tsla-segments",
+      "type": "narrative",
+      "question": "What are Tesla's reportable business segments?",
+      "checks": [],
+      "status": "inspection"
+    },
+    {
+      "id": "narr-aapl-geo",
+      "type": "narrative",
+      "question": "Which geographic segments does Apple report?",
+      "checks": [],
+      "status": "inspection"
+    },
+    {
+      "id": "narr-nvda-risks",
+      "type": "narrative",
+      "question": "What are the main risk factors NVIDIA highlights?",
+      "checks": [],
+      "status": "inspection"
+    },
+    {
+      "id": "narr-nflx-revenue",
+      "type": "narrative",
+      "question": "How does Netflix make money?",
+      "checks": [],
+      "status": "inspection"
+    },
+    {
+      "id": "narr-msft-segments",
+      "type": "narrative",
+      "question": "What are Microsoft's operating segments?",
+      "checks": [],
+      "status": "inspection"
+    },
+    {
+      "id": "direct-ebitda",
+      "type": "direct",
+      "question": "What does EBITDA stand for?",
+      "checks": [],
+      "status": "inspection"
+    },
+    {
+      "id": "direct-op-margin",
+      "type": "direct",
+      "question": "How is operating margin calculated?",
+      "checks": [],
+      "status": "inspection"
+    },
+    {
+      "id": "refuse-costco",
+      "type": "refusal",
+      "question": "What was Costco's revenue in fiscal 2024?",
+      "checks": [],
+      "status": "inspection"
+    },
+    {
+      "id": "refuse-old-year",
+      "type": "refusal",
+      "question": "What was Apple's revenue in fiscal 1995?",
+      "checks": [],
+      "status": "inspection"
+    },
+    {
+      "id": "refuse-forecast",
+      "type": "refusal",
+      "question": "What will Tesla's revenue be in 2028?",
+      "checks": [],
+      "status": "inspection"
+    },
+    {
+      "id": "followup-switch-company",
+      "type": "followup",
+      "question": "What about Microsoft?",
+      "checks": [
+        {
+          "expected": 245122000000,
+          "sec": 245122000000,
+          "ref": {
+            "ticker": "MSFT",
+            "fy": 2024,
+            "metric": "revenue",
+            "concept": "RevenueFromContractWithCustomerExcludingAssessedTax",
+            "value": 245122000000,
+            "period": "2023-07-01..2024-06-30",
+            "accn": "0000950170-24-087843",
+            "from_own_10k": true,
+            "values_by_accn": {
+              "245122000000": [
+                "0000950170-24-087843",
+                "0000950170-25-100235",
+                "0001193125-26-323660"
+              ]
+            },
+            "restated": false
+          },
+          "status": "match"
+        }
+      ],
+      "ticker_ok": true,
+      "evidence": [],
+      "status": "match"
+    },
+    {
+      "id": "followup-growth",
+      "type": "followup",
+      "question": "How much did it grow compared with 2023?",
+      "checks": [
+        {
+          "expected": 14.01,
+          "sec": 14.0062,
+          "formula": "growth(('META', 2024, 'rd') , ('META', 2023, 'rd'))",
+          "inputs": [
+            {
+              "ticker": "META",
+              "fy": 2024,
+              "metric": "rd",
+              "concept": "ResearchAndDevelopmentExpense",
+              "value": 43873000000,
+              "period": "2024-01-01..2024-12-31",
+              "accn": "0001326801-25-000017",
+              "from_own_10k": true,
+              "values_by_accn": {
+                "43873000000": [
+                  "0001326801-25-000017",
+                  "0001628280-26-003942"
+                ]
+              },
+              "restated": false
+            },
+            {
+              "ticker": "META",
+              "fy": 2023,
+              "metric": "rd",
+              "concept": "ResearchAndDevelopmentExpense",
+              "value": 38483000000,
+              "period": "2023-01-01..2023-12-31",
+              "accn": "0001326801-24-000012",
+              "from_own_10k": true,
+              "values_by_accn": {
+                "38483000000": [
+                  "0001326801-24-000012",
+                  "0001326801-25-000017",
+                  "0001628280-26-003942"
+                ]
+              },
+              "restated": false
+            }
+          ],
+          "delta_pp": -0.0038,
+          "status": "match"
+        },
+        {
+          "role": "alternative",
+          "expected": 5390000000,
+          "sec": 5390000000,
+          "formula": "META R&D 2024 - 2023",
+          "status": "match"
+        }
+      ],
+      "ticker_ok": true,
+      "evidence": [],
+      "status": "match"
+    }
+  ]
+}

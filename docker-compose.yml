@@ -1,0 +1,80 @@
+# Full stack:   docker compose up -d --build        (web + API on http://localhost:8000)
+# Database only (local development):  make db-up    (= docker compose up -d db)
+#
+# Settings come from .env (see .env.example). SECRET_KEY is required for api/worker:
+#   python -c "import secrets; print(secrets.token_hex(32))"
+
+x-app: &app
+  build:
+    context: .
+    args:  # operator details baked into the web app (set them in .env)
+      VITE_OPERATOR_NAME: ${VITE_OPERATOR_NAME:-}
+      VITE_OPERATOR_URL: ${VITE_OPERATOR_URL:-}
+      VITE_CONTACT_EMAIL: ${VITE_CONTACT_EMAIL:-}
+      VITE_JURISDICTION: ${VITE_JURISDICTION:-}
+      VITE_SITE_URL: ${VITE_SITE_URL:-}
+      VITE_BUILT_BY_NAME: ${VITE_BUILT_BY_NAME:-}
+      VITE_BUILT_BY_URL: ${VITE_BUILT_BY_URL:-}
+      VITE_SOURCE_URL: ${VITE_SOURCE_URL:-}
+  image: finrag:latest
+  restart: unless-stopped
+  env_file:
+    - path: .env
+      required: false
+  environment:
+    DATABASE_URL: postgresql+psycopg://finrag:${POSTGRES_PASSWORD:-finrag}@db:5432/finrag
+    SECRET_KEY: ${SECRET_KEY:-} # required: the API refuses to start in production without it
+    ENVIRONMENT: ${ENVIRONMENT:-production}
+    CORS_ORIGINS: ${CORS_ORIGINS:-[]}
+  volumes:
+    - appdata:/data # uploads + EDGAR download cache
+  depends_on:
+    db:
+      condition: service_healthy
+
+services:
+  db:
+    image: pgvector/pgvector:pg17
+    restart: unless-stopped
+    environment:
+      POSTGRES_USER: finrag
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:-finrag}
+      POSTGRES_DB: finrag
+    ports:
+      - "127.0.0.1:5433:5432" # local tools only; never published on a public interface
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+      - ./scripts/init_test_db.sql:/docker-entrypoint-initdb.d/init_test_db.sql:ro
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U finrag"]
+      interval: 5s
+      retries: 10
+
+  api:
+    <<: *app
+    command: ["api"] # runs migrations, then serves the API and the web app
+    stop_grace_period: 75s # answers in flight get up to 60 s to finish on deploys
+    ports:
+      - "${API_PORT:-8000}:8000"
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request; urllib.request.urlopen('http://127.0.0.1:8000/ready', timeout=4)"]
+      interval: 10s
+      timeout: 5s
+      start_period: 60s
+      retries: 6
+
+  worker:
+    <<: *app
+    command: ["worker"]
+    stop_grace_period: 2m # let the current ingestion step finish on deploys
+    healthcheck:
+      disable: true
+    depends_on:
+      db:
+        condition: service_healthy
+      api:
+        condition: service_healthy # migrations have run
+
+volumes:
+  pgdata:
+  appdata:

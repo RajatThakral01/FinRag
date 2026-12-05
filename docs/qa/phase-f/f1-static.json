@@ -1,0 +1,61 @@
+{
+  "static": {
+    "/api/v1/companies": {
+      "requests": 200,
+      "concurrency": 20,
+      "statuses": {
+        "200": 200
+      },
+      "p50_ms": 40.6,
+      "p95_ms": 74.4,
+      "max_ms": 807.1,
+      "rps": 247.6
+    },
+    "/api/v1/companies/AAPL/facts": {
+      "requests": 200,
+      "concurrency": 20,
+      "statuses": {
+        "200": 200
+      },
+      "p50_ms": 82.2,
+      "p95_ms": 346.9,
+      "max_ms": 374.2,
+      "rps": 162.7
+    },
+    "/api/v1/stats": {
+      "requests": 200,
+      "concurrency": 20,
+      "statuses": {
+        "200": 200
+      },
+      "p50_ms": 33.0,
+      "p95_ms": 84.5,
+      "max_ms": 167.8,
+      "rps": 472.5
+    },
+    "/": {
+      "requests": 200,
+      "concurrency": 20,
+      "statuses": {
+        "200": 200
+      },
+      "p50_ms": 34.9,
+      "p95_ms": 99.9,
+      "max_ms": 169.0,
+      "rps": 442.1
+    },
+    "/health": {
+      "requests": 200,
+      "concurrency": 20,
+      "statuses": {
+        "200": 200
+      },
+      "p50_ms": 32.9,
+      "p95_ms": 84.5,
+      "max_ms": 164.5,
+      "rps": 490.3
+    }
+  },
+  "mode": "static",
+  "finished_at": "2026-12-05T02:29:25+0530"
+}

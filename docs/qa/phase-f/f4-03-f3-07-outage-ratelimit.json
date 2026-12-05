@@ -1,0 +1,77 @@
+[
+  {
+    "test": "F4-03 blocking",
+    "status": 503,
+    "body": {
+      "error": {
+        "code": "llm_not_configured",
+        "message": "The Anthropic API key was rejected.",
+        "request_id": "3c179f9175a6"
+      }
+    },
+    "wall_s": 6.33
+  },
+  {
+    "test": "F4-03 stream",
+    "status": 200,
+    "events": [
+      "event: stage",
+      "data: {\"stage\": \"planning\", \"label\": \"Planning\", \"detail\": \"\"}",
+      "event: stage",
+      "data: {\"stage\": \"retrieving\", \"label\": \"Searching filings\", \"detail\": \"TSLA\"}",
+      "event: stage",
+      "data: {\"stage\": \"answering\", \"label\": \"Writing a cited answer\", \"detail\": \"8 passages from 1 filing\"}",
+      "event: error",
+      "data: {\"code\": \"llm_not_configured\", \"message\": \"The Anthropic API key was rejected.\"}",
+      "event: done",
+      "data: {}"
+    ],
+    "wall_s": 1.74
+  },
+  {
+    "test": "F3-07 third question (limit 3)",
+    "status": 503,
+    "code": "llm_not_configured"
+  },
+  {
+    "test": "F3-07 fourth question",
+    "status": 429,
+    "body": {
+      "error": {
+        "code": "rate_limited",
+        "message": "Too many questions \u2014 try again in 51s.",
+        "request_id": "ded9ef9aa77b"
+      }
+    },
+    "retry_after": "51"
+  },
+  {
+    "test": "F3-07 new identity same IP",
+    "status": 429,
+    "code": "rate_limited"
+  },
+  {
+    "cleanup": {
+      "threads": 1,
+      "documents": 0
+    }
+  },
+  {
+    "turns_stored_for_failed_questions": 0
+  },
+  {
+    "usage": {
+      "questions_today": 0,
+      "quota": 20,
+      "remaining": 20,
+      "cost_today_usd": 0.0,
+      "resets_at": "2026-12-05T00:00:00+00:00"
+    }
+  },
+  {
+    "cleanup": {
+      "threads": 1,
+      "documents": 0
+    }
+  }
+]

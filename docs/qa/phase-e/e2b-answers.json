@@ -1,0 +1,1779 @@
+{
+  "results": [
+    {
+      "name": "e2b-q1",
+      "answerText": "Compare Microsoft and Alphabet operating income in their latest fiscal year\n\nMicrosoft's operating income was about 1.2x Alphabet's in their latest fiscal years. Microsoft reported $155,237 million, and Alphabet reported $129,039 million, a gap of $26,198 million.\n\n\tMicrosoft (FY2026)\tAlphabet (FY2025)\nFiscal year end\tJune 30, 2026\tDecember 31, 2025\nRevenue\t$331,839 million\t$402,836 million\nOperating income\t$155,237 million ($155.2 billion)\t$129,039 million ($129.0 billion)\nOperating margin (computed)\t46.78%\t32.03%\nMicrosoft: FY2026 (ended 2026-06-30) operating income of $155,237 million1. Operating income increased $26.7 billion or 21% driven by growth in Productivity and Business Processes and Intelligent Cloud.2 By segment, Intelligent Cloud operating income was $56,972 million, up 28%, and Productivity and Business Processes was $83,879 million, up 20%.3\nAlphabet: FY2025 (ended 2025-12-31) operating income of $129,039 million4, up $16,649 million or 15% from 2024.5 Google Cloud operating income increased $7.8 billion from 2024 to 2025.6\n\nCaveats:\n\nThe fiscal years end about six months apart (June 2026 vs. December 2025), so these are not calendar-aligned periods.\nMicrosoft's FY2026 operating income includes some drags. Operating expenses increased $4.9 billion or 7% driven by... impairment and other related expenses in our XBOX business... and higher Copilot advertising expenses.2\nAlphabet's margin is a lower share of revenue, partly because its revenue base is larger. Its operating margin was 32% in both 2024 and 2025.5\nOperating income is a different measure from net income. Microsoft's net income also includes net gains from investments in OpenAI, which resulted in an increase in net income and diluted EPS of $5.0 billion and $0.67, respectively.2 I did not adjust the operating income figures for this.\n\nOperating income\n\nFrom SEC XBRL financial data · MSFT, GOOGL\n\nPNG\nGOOGLMSFT\nFY2021\nFY2022\nFY2023\nFY2024\nFY2025\nFY2026\n$0\n$40.0B\n$80.0B\n$120.0B\n$160.0B\n\nSOURCES\n\n1\nMSFT · SEC XBRL financial data\n2\nMSFT FY2026 · Item 7. Management's Discussion and Analysis\n3\nMSFT FY2026 · SEGMENT RESULTS OF OPERATIONS\n4\nGOOGL · SEC XBRL financial data\n5\nGOOGL FY2025 · Executive Overview\n6\nGOOGL FY2025 · Item 7. Management's Discussion and Analysis\n27/27 figures verified\n21.4 s · $0.0045\nWhich of MSFT and GOOGL grew revenue faster, and why?\nCompare R&D spending as a share of revenue for MSFT and GOOGL.\nWhat drove the change, according to management?",
+      "shot": "docs/qa/phase-e/shots/e2b-q1-answer.png",
+      "chips": [
+        {
+          "label": "Source 1: MSFT · SEC XBRL financial data",
+          "sentence": "Microsoft: FY2026 (ended 2026-06-30) operating income of $155,237 million1. Operating income increased $26.7 billion or 21% driven by growth in Productivity and Business Processes and Intelligent Cloud.2 By segment, Intelligent Cloud operating income was $56,972 million, up 28%, and Productivity and Business Processes was $83,879 million, up 20%.3",
+          "loadMs": 1,
+          "text": "Evidence\nSource 1 of 6\nSEC XBRL financial data\n\nThis source is the structured financial data the company filed with the SEC alongside its 10-K (XBRL “Company Facts”): exact reported values for each fiscal year, not text.\n\nVALUES CITED\n\nMicrosoft Corporation (MSFT) · SEC XBRL financial data · as reported in 10-K filings | Metric | FY2024 (ended 2024-06-30) | FY2025 (ended 2025-06-30) | FY2026 (ended 2026-06-30) | |---|---|---|---| | Revenue | $245,122 million | $281,724 million | $331,839 million | | Cost of revenue | $74,114 million | $87,831 million | $106,374 million | | Gross profit | $171,008 million | $193,893 million | $225,465 million | | Research and development | $29,510 million | $32,488 million | $35,562 million | | Selling, general and administrative | $7,609 million | $7,223 million | $7,956 million | | Operating income | $109,433 million | $128,528 million | $155,237 million | | Net income | $88,136 million | $101,832 million | $133,749 million | | Diluted EPS | $11.80 | $13.64 | $17.95 | | Operating cash flow | $118,548 million | $136,162 million | $182,935 million | | Capital expenditures | $44,477 million | $64,551 million | $115,948 million | | Total assets | $512,163 million | $619,003 million | $758,376 million | | Total liabilities | $243,686 million | $275,524 million | $315,989 million | | Stockholders' equity | $268,477 million | $343,479 million | $442,387 million | | Cash and cash equivalents | $18,315 million | $30,242 million | $20,935 million | | ",
+          "marks": [],
+          "links": [
+            "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=MSFT&type=10-K"
+          ],
+          "xbrl": true,
+          "linkStatus": {
+            "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=MSFT&type=10-K": 200
+          },
+          "shot": "docs/qa/phase-e/shots/e2b-q1-chip1.png"
+        },
+        {
+          "label": "Source 2: MSFT FY2026 · Item 7. Management's Discussion and Analysis",
+          "sentence": "Microsoft: FY2026 (ended 2026-06-30) operating income of $155,237 million1. Operating income increased $26.7 billion or 21% driven by growth in Productivity and Business Processes and Intelligent Cloud.2 By segment, Intelligent Cloud operating income was $56,972 million, up 28%, and Productivity and Business Processes was $83,879 million, up 20%.3",
+          "loadMs": 5676,
+          "text": "Evidence\nSource 2 of 6\n\nMicrosoft Corporation\n\nForm 10-K · FY2026 · period ended Jun 30, 2026\n\nItem 7. Management's Discussion and Analysis\n\nOpen the filing on SEC.gov\n(0001193125-26-323660)\n(In millions, except percentages and per share amounts)\t2026\t2025\tPercentage Change\nRevenue\t$331,839\t$281,724\t18%\nGross margin\t225,465\t193,893\t16%\nOperating income\t155,237\t128,528\t21%\nNet income\t133,749\t101,832\t31%\nDiluted earnings per share\t17.95\t13.64\t32%\nAdjusted net income (non-GAAP)\t128,786\t105,452\t22%\nAdjusted diluted earnings per share (non-GAAP)\t17.28\t14.13\t22%\n\nAdjusted net income and adjusted diluted earnings per share (“EPS”) are non-GAAP financial measures. These non-GAAP financial measures exclude net gains and losses from investments in OpenAI. Refer to the Non-GAAP Financial Measures section below for a reconciliation of our financial results reported in accordance with GAAP to non-GAAP financial results.\n\nRevenue increased $50.1 billion or 18% driven by growth in Microsoft Cloud. Intelligent Cloud revenue increased driven by Azure. Productivity and Business Processes revenue increased driven by Microsoft 365 Commercial cloud. More Personal Computing revenue decreased driven by XBOX (formerly Gaming), offset in part by growth in Search advertising.\n\nCost of revenue increased $18.5 billion or 21% driven by growth in Microsoft Cloud.\n\nGross margin increased $31.6 billion or 16% with growth across each of our segments.\n\nGross margin percentage decreased slightly driven by cont",
+          "marks": [
+            "Operating income increased $26.7 billion or 21% driven by growth in Productivity and Business Processes and Intelligent Cloud.",
+            "Current year net income and diluted EPS were positively impacted by net gains from investments in OpenAI, which resulted in an increase in net income and diluted EPS of $5.0 billion and $0.67, respect"
+          ],
+          "links": [
+            "https://www.sec.gov/Archives/edgar/data/789019/000119312526323660/msft-20260630.htm"
+          ],
+          "xbrl": false,
+          "linkStatus": {
+            "https://www.sec.gov/Archives/edgar/data/789019/000119312526323660/msft-20260630.htm": 200
+          },
+          "shot": "docs/qa/phase-e/shots/e2b-q1-chip2.png"
+        },
+        {
+          "label": "Source 3: MSFT FY2026 · SEGMENT RESULTS OF OPERATIONS",
+          "sentence": "Microsoft: FY2026 (ended 2026-06-30) operating income of $155,237 million1. Operating income increased $26.7 billion or 21% driven by growth in Productivity and Business Processes and Intelligent Cloud.2 By segment, Intelligent Cloud operating income was $56,972 million, up 28%, and Productivity and Business Processes was $83,879 million, up 20%.3",
+          "loadMs": 33,
+          "text": "Evidence\nSource 3 of 6\n\nMicrosoft Corporation\n\nForm 10-K · FY2026 · period ended Jun 30, 2026\n\nItem 7. Management's Discussion and Analysis › SEGMENT RESULTS OF OPERATIONS\n\nOpen the filing on SEC.gov\n(0001193125-26-323660)\n\nAdjusted net income and adjusted diluted earnings per share (“EPS”) are non-GAAP financial measures. These non-GAAP financial measures exclude net gains and losses from investments in OpenAI. Refer to the Non-GAAP Financial Measures section below for a reconciliation of our financial results reported in accordance with GAAP to non-GAAP financial results.\n\nRevenue increased $50.1 billion or 18% driven by growth in Microsoft Cloud. Intelligent Cloud revenue increased driven by Azure. Productivity and Business Processes revenue increased driven by Microsoft 365 Commercial cloud. More Personal Computing revenue decreased driven by XBOX (formerly Gaming), offset in part by growth in Search advertising.\n\nCost of revenue increased $18.5 billion or 21% driven by growth in Microsoft Cloud.\n\nGross margin increased $31.6 billion or 16% with growth across each of our segments.\n\nGross margin percentage decreased slightly driven by continued investments in AI infrastructure and growing AI product usage, offset in part by efficiency gains across the Microsoft Cloud.\n\nMicrosoft Cloud gross margin percentage decreased to 66% driven by continued investments in AI infrastructure and growing AI product usage, offset in part by efficiency gains in Azure and Microsoft 365 Comme",
+          "marks": [],
+          "links": [
+            "https://www.sec.gov/Archives/edgar/data/789019/000119312526323660/msft-20260630.htm"
+          ],
+          "xbrl": false,
+          "linkStatus": {
+            "https://www.sec.gov/Archives/edgar/data/789019/000119312526323660/msft-20260630.htm": 200
+          },
+          "shot": "docs/qa/phase-e/shots/e2b-q1-chip3.png"
+        },
+        {
+          "label": "Source 4: GOOGL · SEC XBRL financial data",
+          "sentence": "Alphabet: FY2025 (ended 2025-12-31) operating income of $129,039 million4, up $16,649 million or 15% from 2024.5 Google Cloud operating income increased $7.8 billion from 2024 to 2025.6",
+          "loadMs": 2,
+          "text": "Evidence\nSource 4 of 6\nSEC XBRL financial data\n\nThis source is the structured financial data the company filed with the SEC alongside its 10-K (XBRL “Company Facts”): exact reported values for each fiscal year, not text.\n\nVALUES CITED\n\nAlphabet Inc. (GOOGL) · SEC XBRL financial data · as reported in 10-K filings | Metric | FY2023 (ended 2023-12-31) | FY2024 (ended 2024-12-31) | FY2025 (ended 2025-12-31) | |---|---|---|---| | Revenue | $307,394 million | $350,018 million | $402,836 million | | Cost of revenue | $133,332 million | $146,306 million | $162,535 million | | Research and development | $45,427 million | $49,326 million | $61,087 million | | Selling, general and administrative | $16,425 million | $14,188 million | $21,482 million | | Operating income | $84,293 million | $112,390 million | $129,039 million | | Net income | $73,795 million | $100,118 million | $132,170 million | | Diluted EPS | $5.80 | $8.04 | $10.81 | | Operating cash flow | $101,746 million | $125,299 million | $164,713 million | | Capital expenditures | $32,251 million | $52,535 million | $91,447 million | | Total assets | $402,392 million | $450,256 million | $595,281 million | | Total liabilities | $119,013 million | $125,172 million | $180,016 million | | Stockholders' equity | $283,379 million | $325,084 million | $415,265 million | | Cash and cash equivalents | $24,048 million | $23,466 million | $30,708 million | | Long-term debt | $14,862 million | $10,883 million | $46,547 million | | Diluted",
+          "marks": [],
+          "links": [
+            "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=GOOGL&type=10-K"
+          ],
+          "xbrl": true,
+          "linkStatus": {
+            "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=GOOGL&type=10-K": 200
+          }
+        },
+        {
+          "label": "Source 5: GOOGL FY2025 · Executive Overview",
+          "sentence": "Alphabet: FY2025 (ended 2025-12-31) operating income of $129,039 million4, up $16,649 million or 15% from 2024.5 Google Cloud operating income increased $7.8 billion from 2024 to 2025.6",
+          "loadMs": 24,
+          "text": "Evidence\nSource 5 of 6\n\nAlphabet Inc.\n\nForm 10-K · FY2025 · period ended Dec 31, 2025\n\nItem 7. Management's Discussion and Analysis › Executive Overview\n\nOpen the filing on SEC.gov\n(0001652044-26-000018)\n\nProvision for income taxes represents the estimated amount of federal, state, and foreign income taxes incurred in the US and the many jurisdictions in which we operate. The provision includes the effect of reserve provisions and changes to reserves that are considered appropriate as well as the related net interest and penalties.\n\nFor additional information, including a reconciliation of the US federal statutory rate to our effective tax rate, see Note 14 of the Notes to Consolidated Financial Statements included in Item 8 of this Annual Report on Form 10-K.\n\nThe following table summarizes consolidated financial results (in millions, except for per share information and percentages):\n\n“Management's Discussion and Analysis · Executive Overview · in millions | | | | | Year Ended December 31, | |---|---|---|---|---| | | 2024 | 2025 | $ Change | % Change | | Consolidated revenues | $350,018 | $402,836 | $52,818 | 15% | | Cost of revenues | $146,306 | $162,535 | $16,229 | 11% | | Operating expenses | $91,322 | $111,262 | $19,940 | 22% | | Operating income | $112,390 | $129,039 | $16,649 | 15% | | Operating margin | 32% | 32% | 0% | | | Other income (expense), net | $7,425 | $29,787 | $22,362 | 301% | | Net income | $100,118 | $132,170 | $32,052 | 32% | | Diluted net income per s",
+          "marks": [],
+          "links": [
+            "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000018/goog-20251231.htm"
+          ],
+          "xbrl": false,
+          "linkStatus": {
+            "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000018/goog-20251231.htm": 200
+          }
+        },
+        {
+          "label": "Source 6: GOOGL FY2025 · Item 7. Management's Discussion and Analysis",
+          "sentence": "Alphabet: FY2025 (ended 2025-12-31) operating income of $129,039 million4, up $16,649 million or 15% from 2024.5 Google Cloud operating income increased $7.8 billion from 2024 to 2025.6",
+          "loadMs": 18,
+          "text": "Evidence\nSource 6 of 6\n\nAlphabet Inc.\n\nForm 10-K · FY2025 · period ended Dec 31, 2025\n\nItem 7. Management's Discussion and Analysis\n\nOpen the filing on SEC.gov\n(0001652044-26-000018)\n\nWe report our segment results as Google Services, Google Cloud, and Other Bets. Additionally, certain costs are not allocated to our segments because they represent Alphabet-level activities. For further details on our segments, see Part I, Item 1 Business and Note 15 of the Notes to Consolidated Financial Statements included in Item 8 of this Annual Report on Form 10-K.\n\nThe following table presents segment operating income (loss) (in millions).\n\n\t\tYear Ended December 31,\n\t2024\t2025\nOperating income (loss):\t\t\nGoogle Services\t$121,263\t$139,404\nGoogle Cloud\t6,112\t13,910\nOther Bets\t(4,444)\t(7,515)\nAlphabet-level activities(1)\t(10,541)\t(16,760)\nTotal income from operations\t$112,390\t$129,039\n\n(1)Alphabet-level activities primarily reflect expenses related to our shared AI research and development.\n\nGoogle Services operating income increased $18.1 billion from 2024 to 2025. The increase in operating income was primarily driven by an increase in revenues, partially offset by an increase in expenses related to legal and other matters, TAC, and content acquisition costs.\n\nGoogle Cloud operating income increased $7.8 billion from 2024 to 2025. The increase in operating income was primarily driven by an increase in revenues, partially offset by increases in usage costs for technical infrastructure and emp",
+          "marks": [
+            "Google Cloud operating income increased $7.8 billion from 2024 to 2025."
+          ],
+          "links": [
+            "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000018/goog-20251231.htm"
+          ],
+          "xbrl": false,
+          "linkStatus": {
+            "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000018/goog-20251231.htm": 200
+          }
+        },
+        {
+          "label": "Source 2: MSFT FY2026 · Item 7. Management's Discussion and Analysis",
+          "sentence": "Microsoft's FY2026 operating income includes some drags. Operating expenses increased $4.9 billion or 7% driven by... impairment and other related expenses in our XBOX business... and higher Copilot advertising expenses.2",
+          "loadMs": 1,
+          "text": "Evidence\nSource 2 of 6\n\nMicrosoft Corporation\n\nForm 10-K · FY2026 · period ended Jun 30, 2026\n\nItem 7. Management's Discussion and Analysis\n\nOpen the filing on SEC.gov\n(0001193125-26-323660)\n(In millions, except percentages and per share amounts)\t2026\t2025\tPercentage Change\nRevenue\t$331,839\t$281,724\t18%\nGross margin\t225,465\t193,893\t16%\nOperating income\t155,237\t128,528\t21%\nNet income\t133,749\t101,832\t31%\nDiluted earnings per share\t17.95\t13.64\t32%\nAdjusted net income (non-GAAP)\t128,786\t105,452\t22%\nAdjusted diluted earnings per share (non-GAAP)\t17.28\t14.13\t22%\n\nAdjusted net income and adjusted diluted earnings per share (“EPS”) are non-GAAP financial measures. These non-GAAP financial measures exclude net gains and losses from investments in OpenAI. Refer to the Non-GAAP Financial Measures section below for a reconciliation of our financial results reported in accordance with GAAP to non-GAAP financial results.\n\nRevenue increased $50.1 billion or 18% driven by growth in Microsoft Cloud. Intelligent Cloud revenue increased driven by Azure. Productivity and Business Processes revenue increased driven by Microsoft 365 Commercial cloud. More Personal Computing revenue decreased driven by XBOX (formerly Gaming), offset in part by growth in Search advertising.\n\nCost of revenue increased $18.5 billion or 21% driven by growth in Microsoft Cloud.\n\nGross margin increased $31.6 billion or 16% with growth across each of our segments.\n\nGross margin percentage decreased slightly driven by cont",
+          "marks": [
+            "Operating income increased $26.7 billion or 21% driven by growth in Productivity and Business Processes and Intelligent Cloud.",
+            "Current year net income and diluted EPS were positively impacted by net gains from investments in OpenAI, which resulted in an increase in net income and diluted EPS of $5.0 billion and $0.67, respect"
+          ],
+          "links": [
+            "https://www.sec.gov/Archives/edgar/data/789019/000119312526323660/msft-20260630.htm"
+          ],
+          "xbrl": false,
+          "linkStatus": {
+            "https://www.sec.gov/Archives/edgar/data/789019/000119312526323660/msft-20260630.htm": 200
+          }
+        },
+        {
+          "label": "Source 5: GOOGL FY2025 · Executive Overview",
+          "sentence": "Alphabet's margin is a lower share of revenue, partly because its revenue base is larger. Its operating margin was 32% in both 2024 and 2025.5",
+          "loadMs": 2,
+          "text": "Evidence\nSource 5 of 6\n\nAlphabet Inc.\n\nForm 10-K · FY2025 · period ended Dec 31, 2025\n\nItem 7. Management's Discussion and Analysis › Executive Overview\n\nOpen the filing on SEC.gov\n(0001652044-26-000018)\n\nProvision for income taxes represents the estimated amount of federal, state, and foreign income taxes incurred in the US and the many jurisdictions in which we operate. The provision includes the effect of reserve provisions and changes to reserves that are considered appropriate as well as the related net interest and penalties.\n\nFor additional information, including a reconciliation of the US federal statutory rate to our effective tax rate, see Note 14 of the Notes to Consolidated Financial Statements included in Item 8 of this Annual Report on Form 10-K.\n\nThe following table summarizes consolidated financial results (in millions, except for per share information and percentages):\n\n“Management's Discussion and Analysis · Executive Overview · in millions | | | | | Year Ended December 31, | |---|---|---|---|---| | | 2024 | 2025 | $ Change | % Change | | Consolidated revenues | $350,018 | $402,836 | $52,818 | 15% | | Cost of revenues | $146,306 | $162,535 | $16,229 | 11% | | Operating expenses | $91,322 | $111,262 | $19,940 | 22% | | Operating income | $112,390 | $129,039 | $16,649 | 15% | | Operating margin | 32% | 32% | 0% | | | Other income (expense), net | $7,425 | $29,787 | $22,362 | 301% | | Net income | $100,118 | $132,170 | $32,052 | 32% | | Diluted net income per s",
+          "marks": [],
+          "links": [
+            "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000018/goog-20251231.htm"
+          ],
+          "xbrl": false,
+          "linkStatus": {
+            "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000018/goog-20251231.htm": 200
+          }
+        },
+        {
+          "label": "Source 2: MSFT FY2026 · Item 7. Management's Discussion and Analysis",
+          "sentence": "Operating income is a different measure from net income. Microsoft's net income also includes net gains from investments in OpenAI, which resulted in an increase in net income and diluted EPS of $5.0 billion and $0.67, respectively.2 I did not adjust the operating income figures for this.",
+          "loadMs": 2,
+          "text": "Evidence\nSource 2 of 6\n\nMicrosoft Corporation\n\nForm 10-K · FY2026 · period ended Jun 30, 2026\n\nItem 7. Management's Discussion and Analysis\n\nOpen the filing on SEC.gov\n(0001193125-26-323660)\n(In millions, except percentages and per share amounts)\t2026\t2025\tPercentage Change\nRevenue\t$331,839\t$281,724\t18%\nGross margin\t225,465\t193,893\t16%\nOperating income\t155,237\t128,528\t21%\nNet income\t133,749\t101,832\t31%\nDiluted earnings per share\t17.95\t13.64\t32%\nAdjusted net income (non-GAAP)\t128,786\t105,452\t22%\nAdjusted diluted earnings per share (non-GAAP)\t17.28\t14.13\t22%\n\nAdjusted net income and adjusted diluted earnings per share (“EPS”) are non-GAAP financial measures. These non-GAAP financial measures exclude net gains and losses from investments in OpenAI. Refer to the Non-GAAP Financial Measures section below for a reconciliation of our financial results reported in accordance with GAAP to non-GAAP financial results.\n\nRevenue increased $50.1 billion or 18% driven by growth in Microsoft Cloud. Intelligent Cloud revenue increased driven by Azure. Productivity and Business Processes revenue increased driven by Microsoft 365 Commercial cloud. More Personal Computing revenue decreased driven by XBOX (formerly Gaming), offset in part by growth in Search advertising.\n\nCost of revenue increased $18.5 billion or 21% driven by growth in Microsoft Cloud.\n\nGross margin increased $31.6 billion or 16% with growth across each of our segments.\n\nGross margin percentage decreased slightly driven by cont",
+          "marks": [
+            "Operating income increased $26.7 billion or 21% driven by growth in Productivity and Business Processes and Intelligent Cloud.",
+            "Current year net income and diluted EPS were positively impacted by net gains from investments in OpenAI, which resulted in an increase in net income and diluted EPS of $5.0 billion and $0.67, respect"
+          ],
+          "links": [
+            "https://www.sec.gov/Archives/edgar/data/789019/000119312526323660/msft-20260630.htm"
+          ],
+          "xbrl": false,
+          "linkStatus": {
+            "https://www.sec.gov/Archives/edgar/data/789019/000119312526323660/msft-20260630.htm": 200
+          }
+        }
+      ],
+      "panelClosedByEscape": true,
+      "badge": "27/27 figures verified",
+      "figures": [
+        [],
+        [
+          "Fiscal year end",
+          "June 30, 2026",
+          "December 31, 2025"
+        ],
+        [
+          "Revenue",
+          "$331,839 million",
+          "$402,836 million"
+        ],
+        [
+          "Operating income",
+          "$155,237 million ($155.2 billion)",
+          "$129,039 million ($129.0 billion)"
+        ],
+        [
+          "Operating margin (computed)",
+          "46.78%",
+          "32.03%"
+        ],
+        [
+          "$155,237 million",
+          "In source",
+          "Source [1]"
+        ],
+        [
+          "$129,039 million",
+          "In source",
+          "Source [4]"
+        ],
+        [
+          "$26,198 million",
+          "Calculated",
+          "Calculation 1"
+        ],
+        [
+          "$331,839 million",
+          "In source",
+          "Source [1]"
+        ],
+        [
+          "$402,836 million",
+          "In source",
+          "Source [4]"
+        ],
+        [
+          "$155,237 million",
+          "In source",
+          "Source [1]"
+        ],
+        [
+          "$155.2 billion",
+          "In source",
+          "Source [1]"
+        ],
+        [
+          "$129,039 million",
+          "In source",
+          "Source [4]"
+        ],
+        [
+          "$129.0 billion",
+          "In source",
+          "Source [4]"
+        ],
+        [
+          "46.78%",
+          "Calculated",
+          "Calculation 4"
+        ],
+        [
+          "32.03%",
+          "Calculated",
+          "Calculation 5"
+        ],
+        [
+          "$155,237 million",
+          "In source",
+          "Source [1]"
+        ],
+        [
+          "$26.7 billion",
+          "In source",
+          "Source [2]"
+        ],
+        [
+          "21%",
+          "In source",
+          "Source [2]"
+        ],
+        [
+          "$56,972 million",
+          "In source",
+          "Source [3]"
+        ],
+        [
+          "28%",
+          "In source",
+          "Source [3]"
+        ],
+        [
+          "$83,879 million",
+          "In source",
+          "Source [3]"
+        ],
+        [
+          "20%",
+          "In source",
+          "Source [3]"
+        ],
+        [
+          "$129,039 million",
+          "In source",
+          "Source [4]"
+        ],
+        [
+          "$16,649 million",
+          "In source",
+          "Source [5]"
+        ],
+        [
+          "15%",
+          "In source",
+          "Source [5]"
+        ],
+        [
+          "$7.8 billion",
+          "In source",
+          ""
+        ],
+        [
+          "$4.9 billion",
+          "In source",
+          "Source [2]"
+        ],
+        [
+          "7%",
+          "In source",
+          "Source [2]"
+        ],
+        [
+          "32%",
+          "In source",
+          "Source [5]"
+        ],
+        [
+          "$5.0 billion",
+          "In source",
+          "Source [2]"
+        ],
+        [
+          "$0.67",
+          "In source",
+          "Source [2]"
+        ]
+      ],
+      "computations": [
+        "difference = 26,198.0\n\nMicrosoft FY2026 operating income ($M, ended 2026-06-30) · Alphabet FY2025 operating income ($M, ended 2025-12-31)",
+        "margin = 67.94%\n\nMicrosoft FY2026 revenue ($M) · Microsoft FY2026 cost of revenue ($M)",
+        "ratio = 1.2030\n\nMicrosoft FY2026 operating income ($M) · Alphabet FY2025 operating income ($M)",
+        "percentage = 46.78%\n\nMicrosoft FY2026 operating income ($M) · Microsoft FY2026 revenue ($M)",
+        "percentage = 32.03%\n\nAlphabet FY2025 operating income ($M) · Alphabet FY2025 revenue ($M)"
+      ],
+      "verifShot": "docs/qa/phase-e/shots/e2b-q1-verification.png",
+      "q": "Compare Microsoft and Alphabet operating income in their latest fiscal year",
+      "ms": 22567,
+      "sessionId": "6c27ef0e-a80b-4605-85d1-61c8921e543f",
+      "turn": {
+        "turn_id": 145,
+        "turn_number": 1,
+        "raw_question": "Compare Microsoft and Alphabet operating income in their latest fiscal year",
+        "resolved_question": "Compare Microsoft and Alphabet operating income in their latest fiscal year",
+        "route": "calculate",
+        "companies": [
+          "GOOGL",
+          "MSFT"
+        ],
+        "final_answer": "**Microsoft's operating income was about 1.2x Alphabet's in their latest fiscal years.** Microsoft reported $155,237 million, and Alphabet reported $129,039 million, a gap of $26,198 million.\n\n| | Microsoft (FY2026) | Alphabet (FY2025) |\n|---|---|---|\n| Fiscal year end | June 30, 2026 | December 31, 2025 |\n| Revenue | $331,839 million | $402,836 million |\n| Operating income | $155,237 million ($155.2 billion) | $129,039 million ($129.0 billion) |\n| Operating margin (computed) | 46.78% | 32.03% |\n\n- **Microsoft:** FY2026 (ended 2026-06-30) operating income of $155,237 million[1]. Operating income increased $26.7 billion or 21% driven by growth in Productivity and Business Processes and Intelligent Cloud.[2] By segment, Intelligent Cloud operating income was $56,972 million, up 28%, and Productivity and Business Processes was $83,879 million, up 20%.[3]\n- **Alphabet:** FY2025 (ended 2025-12-31) operating income of $129,039 million[4], up $16,649 million or 15% from 2024.[5] Google Cloud operating income increased $7.8 billion from 2024 to 2025.[6]\n\n**Caveats:**\n- The fiscal years end about six months apart (June 2026 vs. December 2025), so these are not calendar-aligned periods.\n- Microsoft's FY2026 operating income includes some drags. Operating expenses increased $4.9 billion or 7% driven by... impairment and other related expenses in our XBOX business... and higher Copilot advertising expenses.[2]\n- Alphabet's margin is a lower share of revenue, partly because its revenue base is larger. Its operating margin was 32% in both 2024 and 2025.[5]\n- Operating income is a different measure from net income. Microsoft's net income also includes net gains from investments in OpenAI, which resulted in an increase in net income and diluted EPS of $5.0 billion and $0.67, respectively.[2] I did not adjust the operating income figures for this.",
+        "error_message": null,
+        "details": {
+          "answer_source": "generated",
+          "citations": [
+            {
+              "n": 1,
+              "chunk_id": "xbrl-MSFT-2024-2026",
+              "company": "Microsoft Corporation",
+              "ticker": "MSFT",
+              "fiscal_year": 2026,
+              "section_name": "SEC XBRL financial data",
+              "table_name": "Financial data (XBRL)",
+              "chunk_type": "xbrl",
+              "source_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=MSFT&type=10-K",
+              "period_end": "2026-06-30",
+              "quotes": [
+                "Microsoft Corporation (MSFT) · SEC XBRL financial data · as reported in 10-K filings\n| Metric | FY2024 (ended 2024-06-30) | FY2025 (ended 2025-06-30) | FY2026 (ended 2026-06-30) |\n|---|---|---|---|\n| Revenue | $245,122 million | $281,724 million | $331,839 million |\n| Cost of revenue | $74,114 million | $87,831 million | $106,374 million |\n| Gross profit | $171,008 million | $193,893 million | $225,465 million |\n| Research and development | $29,510 million | $32,488 million | $35,562 million |\n| Selling, general and administrative | $7,609 million | $7,223 million | $7,956 million |\n| Operating income | $109,433 million | $128,528 million | $155,237 million |\n| Net income | $88,136 million | $101,832 million | $133,749 million |\n| Diluted EPS | $11.80 | $13.64 | $17.95 |\n| Operating cash flow | $118,548 million | $136,162 million | $182,935 million |\n| Capital expenditures | $44,477 million | $64,551 million | $115,948 million |\n| Total assets | $512,163 million | $619,003 million | $758,376 million |\n| Total liabilities | $243,686 million | $275,524 million | $315,989 million |\n| Stockholders' equity | $268,477 million | $343,479 million | $442,387 million |\n| Cash and cash equivalents | $18,315 million | $30,242 million | $20,935 million |\n| Long-term debt | $42,688 million | $40,152 million | $31,067 million |\n| Diluted weighted-average shares | 7,469 million shares | 7,465 million shares | 7,453 million shares |\n| Free cash flow (operating cash flow − capex) | $74,071 million | $71,611 million | $66,987 million |"
+              ]
+            },
+            {
+              "n": 2,
+              "chunk_id": "0001193125-26-323660-0149",
+              "company": "Microsoft Corporation",
+              "ticker": "MSFT",
+              "fiscal_year": 2026,
+              "section_name": "Item 7. Management's Discussion and Analysis",
+              "table_name": "",
+              "chunk_type": "prose",
+              "source_url": "https://www.sec.gov/Archives/edgar/data/789019/000119312526323660/msft-20260630.htm",
+              "period_end": "2026-06-30",
+              "quotes": [
+                "Operating income increased $26.7 billion or 21% driven by growth in Productivity and Business Processes and Intelligent Cloud.",
+                "Management's Discussion and Analysis · SUMMARY RESULTS OF OPERATIONS\nOperating expenses increased $4.9 billion or 7% driven by continued investments in research and development compute capacity, AI talent, and data to support product development that benefits the entire portfolio, impairment and other related expenses in our XBOX business, investments in commercial sales, and higher Copilot advertising expenses.",
+                "Current year net income and diluted EPS were positively impacted by net gains from investments in OpenAI, which resulted in an increase in net income and diluted EPS of $5.0 billion and $0.67, respectively."
+              ]
+            },
+            {
+              "n": 3,
+              "chunk_id": "0001193125-26-323660-0150",
+              "company": "Microsoft Corporation",
+              "ticker": "MSFT",
+              "fiscal_year": 2026,
+              "section_name": "Item 7. Management's Discussion and Analysis",
+              "table_name": "SEGMENT RESULTS OF OPERATIONS",
+              "chunk_type": "table",
+              "source_url": "https://www.sec.gov/Archives/edgar/data/789019/000119312526323660/msft-20260630.htm",
+              "period_end": "2026-06-30",
+              "quotes": [
+                "Management's Discussion and Analysis · SEGMENT RESULTS OF OPERATIONS · in millions\n| (In millions, except percentages) | 2026 | 2025 | Percentage Change |\n|---|---|---|---|\n| Productivity and Business Processes |  |  |  |\n| Revenue | $139,996 | $120,810 | 16% |\n| Cost of revenue | 25,017 | 22,422 | 12% |\n| Operating expenses | 31,100 | 28,615 | 9% |\n| Operating income | $83,879 | $69,773 | 20% |\n| Intelligent Cloud |  |  |  |\n| Revenue | $137,791 | $106,265 | 30% |\n| Cost of revenue | 57,876 | 40,171 | 44% |\n| Operating expenses | 22,943 | 21,505 | 7% |\n| Operating income | $56,972 | $44,589 | 28% |\n| More Personal Computing |  |  |  |\n| Revenue | $54,052 | $54,649 | (1)% |\n| Cost of revenue | 23,481 | 25,238 | (7)% |\n| Operating expenses | 16,185 | 15,245 | 6% |\n| Operating income | $14,386 | $14,166 | 2% |\n| Total |  |  |  |\n| Revenue | $331,839 | $281,724 | 18% |\n| Cost of revenue | 106,374 | 87,831 | 21% |\n| Operating expenses | 70,228 | 65,365 | 7% |\n| Operating income | $155,237 | $128,528 | 21% |"
+              ]
+            },
+            {
+              "n": 4,
+              "chunk_id": "xbrl-GOOGL-2023-2025",
+              "company": "Alphabet Inc.",
+              "ticker": "GOOGL",
+              "fiscal_year": 2025,
+              "section_name": "SEC XBRL financial data",
+              "table_name": "Financial data (XBRL)",
+              "chunk_type": "xbrl",
+              "source_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=GOOGL&type=10-K",
+              "period_end": "2025-12-31",
+              "quotes": [
+                "Alphabet Inc. (GOOGL) · SEC XBRL financial data · as reported in 10-K filings\n| Metric | FY2023 (ended 2023-12-31) | FY2024 (ended 2024-12-31) | FY2025 (ended 2025-12-31) |\n|---|---|---|---|\n| Revenue | $307,394 million | $350,018 million | $402,836 million |\n| Cost of revenue | $133,332 million | $146,306 million | $162,535 million |\n| Research and development | $45,427 million | $49,326 million | $61,087 million |\n| Selling, general and administrative | $16,425 million | $14,188 million | $21,482 million |\n| Operating income | $84,293 million | $112,390 million | $129,039 million |\n| Net income | $73,795 million | $100,118 million | $132,170 million |\n| Diluted EPS | $5.80 | $8.04 | $10.81 |\n| Operating cash flow | $101,746 million | $125,299 million | $164,713 million |\n| Capital expenditures | $32,251 million | $52,535 million | $91,447 million |\n| Total assets | $402,392 million | $450,256 million | $595,281 million |\n| Total liabilities | $119,013 million | $125,172 million | $180,016 million |\n| Stockholders' equity | $283,379 million | $325,084 million | $415,265 million |\n| Cash and cash equivalents | $24,048 million | $23,466 million | $30,708 million |\n| Long-term debt | $14,862 million | $10,883 million | $46,547 million |\n| Diluted weighted-average shares | 12,722 million shares | 12,447 million shares | 12,230 million shares |\n| Free cash flow (operating cash flow − capex) | $69,495 million | $72,764 million | $73,266 million |"
+              ]
+            },
+            {
+              "n": 5,
+              "chunk_id": "0001652044-26-000018-0143",
+              "company": "Alphabet Inc.",
+              "ticker": "GOOGL",
+              "fiscal_year": 2025,
+              "section_name": "Item 7. Management's Discussion and Analysis",
+              "table_name": "Executive Overview",
+              "chunk_type": "table",
+              "source_url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000018/goog-20251231.htm",
+              "period_end": "2025-12-31",
+              "quotes": [
+                "Management's Discussion and Analysis · Executive Overview · in millions\n|  |  |  |  | Year Ended December 31, |\n|---|---|---|---|---|\n|  | 2024 | 2025 | $ Change | % Change |\n| Consolidated revenues | $350,018 | $402,836 | $52,818 | 15% |\n| Cost of revenues | $146,306 | $162,535 | $16,229 | 11% |\n| Operating expenses | $91,322 | $111,262 | $19,940 | 22% |\n| Operating income | $112,390 | $129,039 | $16,649 | 15% |\n| Operating margin | 32% | 32% | 0% |  |\n| Other income (expense), net | $7,425 | $29,787 | $22,362 | 301% |\n| Net income | $100,118 | $132,170 | $32,052 | 32% |\n| Diluted net income per share(1) | $8.04 | $10.81 | $2.77 | 34% |"
+              ]
+            },
+            {
+              "n": 6,
+              "chunk_id": "0001652044-26-000018-0175",
+              "company": "Alphabet Inc.",
+              "ticker": "GOOGL",
+              "fiscal_year": 2025,
+              "section_name": "Item 7. Management's Discussion and Analysis",
+              "table_name": "",
+              "chunk_type": "prose",
+              "source_url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000018/goog-20251231.htm",
+              "period_end": "2025-12-31",
+              "quotes": [
+                "Google Cloud operating income increased $7.8 billion from 2024 to 2025."
+              ]
+            }
+          ],
+          "computations": [
+            {
+              "operation": "difference",
+              "inputs": [
+                {
+                  "label": "Microsoft FY2026 operating income ($M, ended 2026-06-30)",
+                  "value": 155237,
+                  "source": "0001193125-26-323660-0150"
+                },
+                {
+                  "label": "Alphabet FY2025 operating income ($M, ended 2025-12-31)",
+                  "value": 129039,
+                  "source": "0001652044-26-000018-0143"
+                }
+              ],
+              "result": 26198,
+              "result_label": null,
+              "display": "difference = 26,198.0",
+              "inputs_verified": true
+            },
+            {
+              "operation": "margin",
+              "inputs": [
+                {
+                  "label": "Microsoft FY2026 revenue ($M)",
+                  "value": 331839,
+                  "source": "0001193125-26-323660-0150"
+                },
+                {
+                  "label": "Microsoft FY2026 cost of revenue ($M)",
+                  "value": 106374,
+                  "source": "0001193125-26-323660-0150"
+                }
+              ],
+              "result": 67.94,
+              "result_label": null,
+              "display": "margin = 67.94%",
+              "inputs_verified": true
+            },
+            {
+              "operation": "ratio",
+              "inputs": [
+                {
+                  "label": "Microsoft FY2026 operating income ($M)",
+                  "value": 155237,
+                  "source": "0001193125-26-323660-0150"
+                },
+                {
+                  "label": "Alphabet FY2025 operating income ($M)",
+                  "value": 129039,
+                  "source": "0001652044-26-000018-0143"
+                }
+              ],
+              "result": 1.203,
+              "result_label": null,
+              "display": "ratio = 1.2030",
+              "inputs_verified": true
+            },
+            {
+              "operation": "percentage",
+              "inputs": [
+                {
+                  "label": "Microsoft FY2026 operating income ($M)",
+                  "value": 155237,
+                  "source": "0001193125-26-323660-0150"
+                },
+                {
+                  "label": "Microsoft FY2026 revenue ($M)",
+                  "value": 331839,
+                  "source": "0001193125-26-323660-0150"
+                }
+              ],
+              "result": 46.78,
+              "result_label": null,
+              "display": "percentage = 46.78%",
+              "inputs_verified": true
+            },
+            {
+              "operation": "percentage",
+              "inputs": [
+                {
+                  "label": "Alphabet FY2025 operating income ($M)",
+                  "value": 129039,
+                  "source": "0001652044-26-000018-0143"
+                },
+                {
+                  "label": "Alphabet FY2025 revenue ($M)",
+                  "value": 402836,
+                  "source": "0001652044-26-000018-0143"
+                }
+              ],
+              "result": 32.03,
+              "result_label": null,
+              "display": "percentage = 32.03%",
+              "inputs_verified": true
+            }
+          ],
+          "verification": {
+            "status": "verified",
+            "total": 27,
+            "verified": 24,
+            "computed": 3,
+            "unverified": 0,
+            "figures": [
+              {
+                "text": "$155,237 million",
+                "kind": "amount",
+                "value": 155237000000,
+                "status": "verified",
+                "source": "xbrl-MSFT-2024-2026"
+              },
+              {
+                "text": "$129,039 million",
+                "kind": "amount",
+                "value": 129039000000,
+                "status": "verified",
+                "source": "xbrl-GOOGL-2023-2025"
+              },
+              {
+                "text": "$26,198 million",
+                "kind": "amount",
+                "value": 26198000000,
+                "status": "computed",
+                "source": "compute:0"
+              },
+              {
+                "text": "$331,839 million",
+                "kind": "amount",
+                "value": 331839000000,
+                "status": "verified",
+                "source": "xbrl-MSFT-2024-2026"
+              },
+              {
+                "text": "$402,836 million",
+                "kind": "amount",
+                "value": 402836000000,
+                "status": "verified",
+                "source": "xbrl-GOOGL-2023-2025"
+              },
+              {
+                "text": "$155,237 million",
+                "kind": "amount",
+                "value": 155237000000,
+                "status": "verified",
+                "source": "xbrl-MSFT-2024-2026"
+              },
+              {
+                "text": "$155.2 billion",
+                "kind": "amount",
+                "value": 155200000000,
+                "status": "verified",
+                "source": "xbrl-MSFT-2024-2026"
+              },
+              {
+                "text": "$129,039 million",
+                "kind": "amount",
+                "value": 129039000000,
+                "status": "verified",
+                "source": "xbrl-GOOGL-2023-2025"
+              },
+              {
+                "text": "$129.0 billion",
+                "kind": "amount",
+                "value": 129000000000,
+                "status": "verified",
+                "source": "xbrl-GOOGL-2023-2025"
+              },
+              {
+                "text": "46.78%",
+                "kind": "percent",
+                "value": 46.78,
+                "status": "computed",
+                "source": "compute:3"
+              },
+              {
+                "text": "32.03%",
+                "kind": "percent",
+                "value": 32.03,
+                "status": "computed",
+                "source": "compute:4"
+              },
+              {
+                "text": "$155,237 million",
+                "kind": "amount",
+                "value": 155237000000,
+                "status": "verified",
+                "source": "xbrl-MSFT-2024-2026"
+              },
+              {
+                "text": "$26.7 billion",
+                "kind": "amount",
+                "value": 26700000000,
+                "status": "verified",
+                "source": "0001193125-26-323660-0149"
+              },
+              {
+                "text": "21%",
+                "kind": "percent",
+                "value": 21,
+                "status": "verified",
+                "source": "0001193125-26-323660-0149"
+              },
+              {
+                "text": "$56,972 million",
+                "kind": "amount",
+                "value": 56972000000,
+                "status": "verified",
+                "source": "0001193125-26-323660-0150"
+              },
+              {
+                "text": "28%",
+                "kind": "percent",
+                "value": 28,
+                "status": "verified",
+                "source": "0001193125-26-323660-0150"
+              },
+              {
+                "text": "$83,879 million",
+                "kind": "amount",
+                "value": 83879000000,
+                "status": "verified",
+                "source": "0001193125-26-323660-0150"
+              },
+              {
+                "text": "20%",
+                "kind": "percent",
+                "value": 20,
+                "status": "verified",
+                "source": "0001193125-26-323660-0150"
+              },
+              {
+                "text": "$129,039 million",
+                "kind": "amount",
+                "value": 129039000000,
+                "status": "verified",
+                "source": "xbrl-GOOGL-2023-2025"
+              },
+              {
+                "text": "$16,649 million",
+                "kind": "amount",
+                "value": 16649000000,
+                "status": "verified",
+                "source": "0001652044-26-000018-0143"
+              },
+              {
+                "text": "15%",
+                "kind": "percent",
+                "value": 15,
+                "status": "verified",
+                "source": "0001652044-26-000018-0143"
+              },
+              {
+                "text": "$7.8 billion",
+                "kind": "amount",
+                "value": 7800000000,
+                "status": "verified",
+                "source": "0001652044-26-000018-0247"
+              },
+              {
+                "text": "$4.9 billion",
+                "kind": "amount",
+                "value": 4900000000,
+                "status": "verified",
+                "source": "0001193125-26-323660-0149"
+              },
+              {
+                "text": "7%",
+                "kind": "percent",
+                "value": 7,
+                "status": "verified",
+                "source": "0001193125-26-323660-0149"
+              },
+              {
+                "text": "32%",
+                "kind": "percent",
+                "value": 32,
+                "status": "verified",
+                "source": "0001652044-26-000018-0143"
+              },
+              {
+                "text": "$5.0 billion",
+                "kind": "amount",
+                "value": 5000000000,
+                "status": "verified",
+                "source": "0001193125-26-323660-0149"
+              },
+              {
+                "text": "$0.67",
+                "kind": "amount",
+                "value": 0.67,
+                "status": "verified",
+                "source": "0001193125-26-323660-0149"
+              }
+            ]
+          },
+          "confidence": "high",
+          "chunk_sources": [
+            {
+              "chunk_id": "xbrl-MSFT-2024-2026",
+              "company": "Microsoft Corporation",
+              "ticker": "MSFT",
+              "fiscal_year": 2026,
+              "section_name": "SEC XBRL financial data",
+              "item_number": "",
+              "chunk_type": "xbrl",
+              "table_name": "Financial data (XBRL)",
+              "rerank_score": null,
+              "source_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=MSFT&type=10-K",
+              "period_end": "2026-06-30",
+              "document_id": null
+            },
+            {
+              "chunk_id": "0001193125-26-323660-0149",
+              "company": "Microsoft Corporation",
+              "ticker": "MSFT",
+              "fiscal_year": 2026,
+              "section_name": "Item 7. Management's Discussion and Analysis",
+              "item_number": "7",
+              "chunk_type": "prose",
+              "table_name": "",
+              "rerank_score": 0.20115090906620026,
+              "source_url": "https://www.sec.gov/Archives/edgar/data/789019/000119312526323660/msft-20260630.htm",
+              "period_end": "2026-06-30",
+              "document_id": 4
+            },
+            {
+              "chunk_id": "0001193125-26-323660-0150",
+              "company": "Microsoft Corporation",
+              "ticker": "MSFT",
+              "fiscal_year": 2026,
+              "section_name": "Item 7. Management's Discussion and Analysis",
+              "item_number": "7",
+              "chunk_type": "table",
+              "table_name": "SEGMENT RESULTS OF OPERATIONS",
+              "rerank_score": -0.8527487516403198,
+              "source_url": "https://www.sec.gov/Archives/edgar/data/789019/000119312526323660/msft-20260630.htm",
+              "period_end": "2026-06-30",
+              "document_id": 4
+            },
+            {
+              "chunk_id": "xbrl-GOOGL-2023-2025",
+              "company": "Alphabet Inc.",
+              "ticker": "GOOGL",
+              "fiscal_year": 2025,
+              "section_name": "SEC XBRL financial data",
+              "item_number": "",
+              "chunk_type": "xbrl",
+              "table_name": "Financial data (XBRL)",
+              "rerank_score": null,
+              "source_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=GOOGL&type=10-K",
+              "period_end": "2025-12-31",
+              "document_id": null
+            },
+            {
+              "chunk_id": "0001652044-26-000018-0143",
+              "company": "Alphabet Inc.",
+              "ticker": "GOOGL",
+              "fiscal_year": 2025,
+              "section_name": "Item 7. Management's Discussion and Analysis",
+              "item_number": "7",
+              "chunk_type": "table",
+              "table_name": "Executive Overview",
+              "rerank_score": 0.13647963106632233,
+              "source_url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000018/goog-20251231.htm",
+              "period_end": "2025-12-31",
+              "document_id": 19
+            },
+            {
+              "chunk_id": "0001652044-26-000018-0175",
+              "company": "Alphabet Inc.",
+              "ticker": "GOOGL",
+              "fiscal_year": 2025,
+              "section_name": "Item 7. Management's Discussion and Analysis",
+              "item_number": "7",
+              "chunk_type": "prose",
+              "table_name": "",
+              "rerank_score": 0.7867544889450073,
+              "source_url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000018/goog-20251231.htm",
+              "period_end": "2025-12-31",
+              "document_id": 19
+            },
+            {
+              "chunk_id": "0001193125-26-323660-0207",
+              "company": "Microsoft Corporation",
+              "ticker": "MSFT",
+              "fiscal_year": 2026,
+              "section_name": "Item 8. Financial Statements and Supplementary Data",
+              "item_number": "8",
+              "chunk_type": "table",
+              "table_name": "CASH FLOWS STATEMENTS",
+              "rerank_score": -1.687451958656311,
+              "source_url": "https://www.sec.gov/Archives/edgar/data/789019/000119312526323660/msft-20260630.htm",
+              "period_end": "2026-06-30",
+              "document_id": 4
+            },
+            {
+              "chunk_id": "0001193125-26-323660-0366",
+              "company": "Microsoft Corporation",
+              "ticker": "MSFT",
+              "fiscal_year": 2026,
+              "section_name": "Item 8. Financial Statements and Supplementary Data",
+              "item_number": "8",
+              "chunk_type": "prose",
+              "table_name": "",
+              "rerank_score": -3.391167402267456,
+              "source_url": "https://www.sec.gov/Archives/edgar/data/789019/000119312526323660/msft-20260630.htm",
+              "period_end": "2026-06-30",
+              "document_id": 4
+            },
+            {
+              "chunk_id": "0001193125-26-323660-0370",
+              "company": "Microsoft Corporation",
+              "ticker": "MSFT",
+              "fiscal_year": 2026,
+              "section_name": "Item 8. Financial Statements and Supplementary Data",
+              "item_number": "8",
+              "chunk_type": "table",
+              "table_name": "Intelligent Cloud",
+              "rerank_score": -0.5304096341133118,
+              "source_url": "https://www.sec.gov/Archives/edgar/data/789019/000119312526323660/msft-20260630.htm",
+              "period_end": "2026-06-30",
+              "document_id": 4
+            },
+            {
+              "chunk_id": "0001652044-26-000018-0247",
+              "company": "Alphabet Inc.",
+              "ticker": "GOOGL",
+              "fiscal_year": 2025,
+              "section_name": "Item 8. Financial Statements and Supplementary Data",
+              "item_number": "8",
+              "chunk_type": "table",
+              "table_name": "CONSOLIDATED STATEMENTS OF CASH FLOWS",
+              "rerank_score": -2.7879209518432617,
+              "source_url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000018/goog-20251231.htm",
+              "period_end": "2025-12-31",
+              "document_id": 19
+            },
+            {
+              "chunk_id": "0001652044-26-000018-0237",
+              "company": "Alphabet Inc.",
+              "ticker": "GOOGL",
+              "fiscal_year": 2025,
+              "section_name": "Item 8. Financial Statements and Supplementary Data",
+              "item_number": "8",
+              "chunk_type": "table",
+              "table_name": "CONSOLIDATED STATEMENTS OF INCOME",
+              "rerank_score": -3.201045274734497,
+              "source_url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000018/goog-20251231.htm",
+              "period_end": "2025-12-31",
+              "document_id": 19
+            },
+            {
+              "chunk_id": "0001652044-26-000018-0178",
+              "company": "Alphabet Inc.",
+              "ticker": "GOOGL",
+              "fiscal_year": 2025,
+              "section_name": "Item 7. Management's Discussion and Analysis",
+              "item_number": "7",
+              "chunk_type": "table",
+              "table_name": "Other Income (Expense), Net",
+              "rerank_score": -3.6325504779815674,
+              "source_url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000018/goog-20251231.htm",
+              "period_end": "2025-12-31",
+              "document_id": 19
+            }
+          ],
+          "cache_hit": false,
+          "replayed": false,
+          "chart": {
+            "title": "Operating income",
+            "metric": "operating_income",
+            "unit": "USD",
+            "series": [
+              {
+                "name": "MSFT",
+                "points": [
+                  {
+                    "x": "FY2022",
+                    "y": 83383000000
+                  },
+                  {
+                    "x": "FY2023",
+                    "y": 88523000000
+                  },
+                  {
+                    "x": "FY2024",
+                    "y": 109433000000
+                  },
+                  {
+                    "x": "FY2025",
+                    "y": 128528000000
+                  },
+                  {
+                    "x": "FY2026",
+                    "y": 155237000000
+                  }
+                ]
+              },
+              {
+                "name": "GOOGL",
+                "points": [
+                  {
+                    "x": "FY2021",
+                    "y": 78714000000
+                  },
+                  {
+                    "x": "FY2022",
+                    "y": 74842000000
+                  },
+                  {
+                    "x": "FY2023",
+                    "y": 84293000000
+                  },
+                  {
+                    "x": "FY2024",
+                    "y": 112390000000
+                  },
+                  {
+                    "x": "FY2025",
+                    "y": 129039000000
+                  }
+                ]
+              }
+            ]
+          },
+          "suggested_tickers": [],
+          "usage": {
+            "llm_calls": 4,
+            "input_tokens": 33604,
+            "output_tokens": 2183,
+            "cost_usd": 0.004452,
+            "llm_latency_ms": 12627,
+            "latency_ms": 21404,
+            "by_node": [
+              {
+                "node": "plan",
+                "effort": "low",
+                "latency_ms": 1589,
+                "input_tokens": 2016,
+                "output_tokens": 102
+              },
+              {
+                "node": "answer",
+                "effort": "medium",
+                "latency_ms": 3383,
+                "input_tokens": 9874,
+                "output_tokens": 682
+              },
+              {
+                "node": "answer",
+                "effort": "medium",
+                "latency_ms": 2905,
+                "input_tokens": 10660,
+                "output_tokens": 322
+              },
+              {
+                "node": "answer",
+                "effort": "medium",
+                "latency_ms": 4750,
+                "input_tokens": 11054,
+                "output_tokens": 1077
+              }
+            ]
+          }
+        },
+        "created_at": "2026-12-05T01:13:44.756176+05:30"
+      }
+    },
+    {
+      "name": "e2b-q2",
+      "answerText": "How did NVIDIA's revenue grow from fiscal 2023 to fiscal 2024?\n\nNVIDIA's revenue grew about 126%, from $26,974 million in fiscal 2023 to $60,922 million in fiscal 2024, an increase of about $33,948 million (computed from the XBRL figures). Both years are NVIDIA's own fiscal years, so no calendar alignment is needed. FY2023 ended 2023-01-29 and FY2024 ended 2024-01-281.\n\nRevenue summary\n\nFiscal year\tPeriod end\tRevenue\tChange\nFY2023\tJan 29, 2023\t$26,974 million ($27.0 billion)\t—\nFY2024\tJan 28, 2024\t$60,922 million ($60.9 billion)\t+125.9% (+$33,948 million)\n\nThe 10-K describes the same result: revenue for fiscal year 2024 was $60.9 billion, up 126% from a year ago.2\n\nWhat drove the growth\n\nData Center was the main driver. Data Center revenue for fiscal year 2024 was up 217%.2 Compute grew 266% due to higher shipments of the NVIDIA Hopper GPU computing platform for the training and inference of LLMs, recommendation engines and generative AI applications.3 Networking was up 133% due to higher shipments of InfiniBand.3\nGaming revenue for fiscal year 2024 was $10.4 billion, up 15% from fiscal year 2023.4\nAutomotive revenue for fiscal year 2024 was $1.1 billion, up 21% from fiscal year 2023.4\nProfessional Visualization revenue for fiscal year 2024 was $1.6 billion, up 1% from fiscal year 2023.4\n\nThe documents give Data Center's growth rate but not its dollar revenue, so I can't state its share of the total increase.\n\nConcentration: Sales to one customer represented 13% of total revenue for fiscal year 2024, which was attributable to the Compute & Networking segment.5\n\nRevenue\n\nFrom SEC XBRL financial data · NVDA\n\nPNG\nFY2022\nFY2023\nFY2024\n$0\n$20.0B\n$40.0B\n$60.0B\n$80.0B\n\nSOURCES\n\n1\nNVDA · SEC XBRL financial data\n2\nNVDA FY2024 · Item 7. Management's Discussion and Analysis\n3\nNVDA FY2024 · Item 7. Management's Discussion and Analysis\n4\nNVDA FY2024 · Item 7. Management's Discussion and Analysis\n5\nNVDA FY2024 · Item 8. Financial Statements and Supplementary Data\n22/22 figures verified\n20.8 s · $0.0027\nHow has NVDA's revenue changed over the last three years?\nWhat was NVDA's operating margin, and why did it change?\nWhat are the main risk factors NVDA highlights?",
+      "shot": "docs/qa/phase-e/shots/e2b-q2-answer.png",
+      "chips": [
+        {
+          "label": "Source 1: NVDA · SEC XBRL financial data",
+          "sentence": "NVIDIA's revenue grew about 126%, from $26,974 million in fiscal 2023 to $60,922 million in fiscal 2024, an increase of about $33,948 million (computed from the XBRL figures). Both years are NVIDIA's own fiscal years, so no calendar alignment is needed. FY2023 ended 2023-01-29 and FY2024 ended 2024-01-281.",
+          "loadMs": 1,
+          "text": "Evidence\nSource 1 of 5\nSEC XBRL financial data\n\nThis source is the structured financial data the company filed with the SEC alongside its 10-K (XBRL “Company Facts”): exact reported values for each fiscal year, not text.\n\nVALUES CITED\n\nNVIDIA Corporation (NVDA) · SEC XBRL financial data · as reported in 10-K filings | Metric | FY2022 (ended 2022-01-30) | FY2023 (ended 2023-01-29) | FY2024 (ended 2024-01-28) | |---|---|---|---| | Revenue | $26,914 million | $26,974 million | $60,922 million | | Cost of revenue | $9,439 million | $11,618 million | $16,621 million | | Gross profit | $17,475 million | $15,356 million | $44,301 million | | Research and development | $5,268 million | $7,339 million | $8,675 million | | Selling, general and administrative | $2,166 million | $2,440 million | $2,654 million | | Operating income | $10,041 million | $4,224 million | $32,972 million | | Net income | $9,752 million | $4,368 million | $29,760 million | | Diluted EPS | $3.85 | $1.74 | $11.93 | | Operating cash flow | $9,108 million | $5,641 million | $28,090 million | | Capital expenditures | $976 million | $1,833 million | $1,069 million | | Total assets | $44,187 million | $41,182 million | $65,728 million | | Total liabilities | $17,575 million | $19,081 million | $22,750 million | | Stockholders' equity | $26,612 million | $22,101 million | $42,978 million | | Cash and cash equivalents | $1,990 million | $3,389 million | $7,280 million | | Long-term debt | $10,946 million | $9,703 milli",
+          "marks": [],
+          "links": [
+            "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=NVDA&type=10-K"
+          ],
+          "xbrl": true,
+          "linkStatus": {
+            "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=NVDA&type=10-K": 200
+          },
+          "shot": "docs/qa/phase-e/shots/e2b-q2-chip1.png"
+        },
+        {
+          "label": "Source 2: NVDA FY2024 · Item 7. Management's Discussion and Analysis",
+          "sentence": "The 10-K describes the same result: revenue for fiscal year 2024 was $60.9 billion, up 126% from a year ago.2",
+          "loadMs": 3970,
+          "text": "Evidence\nSource 2 of 5\n\nNVIDIA Corporation\n\nForm 10-K · FY2024 · period ended Jan 28, 2024\n\nItem 7. Management's Discussion and Analysis\n\nOpen the filing on SEC.gov\n(0001045810-24-000029)\n\nWe are monitoring the impact of the geopolitical conflict in and around Israel on our operations, including the health and safety of our approximately 3,700 employees in the region who primarily support the research and development, operations, and sales and marketing of our networking products. Our operating expenses in fiscal year 2024 include expenses for financial support to impacted employees and charitable activity. We believe our global supply chain for our networking products has not experienced any significant impact. Further, in connection with the conflict, a substantial number of our employees in the region have been called-up for active military duty in Israel. Accordingly, some of our employees in Israel have been absent for an extended period and they or others may continue to be absent, which may cause disruption to our product development or operations. We did not experience any significant impact or expense to our business; however, if the conflict is further extended, it could impact future product development, operations, and revenue or create other uncertainty for our business.\n\n\t\t\tYear Ended\n\tJan 28, 2024\tJan 29, 2023\tChange\n\t\t\t($ in millions, except per share data)\nRevenue\t$60,922\t$26,974\tUp 126%\nGross margin\t72.7%\t56.9%\tUp 15.8 pts\nOperating expenses\t$11,329\t$11,132\t",
+          "marks": [
+            "Revenue for fiscal year 2024 was $60.9 billion, up 126% from a year ago.",
+            "Data Center revenue for fiscal year 2024 was up 217%."
+          ],
+          "links": [
+            "https://www.sec.gov/Archives/edgar/data/1045810/000104581024000029/nvda-20240128.htm"
+          ],
+          "xbrl": false,
+          "linkStatus": {
+            "https://www.sec.gov/Archives/edgar/data/1045810/000104581024000029/nvda-20240128.htm": 200
+          },
+          "shot": "docs/qa/phase-e/shots/e2b-q2-chip2.png"
+        },
+        {
+          "label": "Source 2: NVDA FY2024 · Item 7. Management's Discussion and Analysis",
+          "sentence": "Data Center was the main driver. Data Center revenue for fiscal year 2024 was up 217%.2 Compute grew 266% due to higher shipments of the NVIDIA Hopper GPU computing platform for the training and inference of LLMs, recommendation engines and generative AI applications.3 Networking was up 133% due to higher shipments of InfiniBand.3",
+          "loadMs": 0,
+          "text": "Evidence\nSource 2 of 5\n\nNVIDIA Corporation\n\nForm 10-K · FY2024 · period ended Jan 28, 2024\n\nItem 7. Management's Discussion and Analysis\n\nOpen the filing on SEC.gov\n(0001045810-24-000029)\n\nWe are monitoring the impact of the geopolitical conflict in and around Israel on our operations, including the health and safety of our approximately 3,700 employees in the region who primarily support the research and development, operations, and sales and marketing of our networking products. Our operating expenses in fiscal year 2024 include expenses for financial support to impacted employees and charitable activity. We believe our global supply chain for our networking products has not experienced any significant impact. Further, in connection with the conflict, a substantial number of our employees in the region have been called-up for active military duty in Israel. Accordingly, some of our employees in Israel have been absent for an extended period and they or others may continue to be absent, which may cause disruption to our product development or operations. We did not experience any significant impact or expense to our business; however, if the conflict is further extended, it could impact future product development, operations, and revenue or create other uncertainty for our business.\n\n\t\t\tYear Ended\n\tJan 28, 2024\tJan 29, 2023\tChange\n\t\t\t($ in millions, except per share data)\nRevenue\t$60,922\t$26,974\tUp 126%\nGross margin\t72.7%\t56.9%\tUp 15.8 pts\nOperating expenses\t$11,329\t$11,132\t",
+          "marks": [
+            "Revenue for fiscal year 2024 was $60.9 billion, up 126% from a year ago.",
+            "Data Center revenue for fiscal year 2024 was up 217%."
+          ],
+          "links": [
+            "https://www.sec.gov/Archives/edgar/data/1045810/000104581024000029/nvda-20240128.htm"
+          ],
+          "xbrl": false,
+          "linkStatus": {
+            "https://www.sec.gov/Archives/edgar/data/1045810/000104581024000029/nvda-20240128.htm": 200
+          },
+          "shot": "docs/qa/phase-e/shots/e2b-q2-chip3.png"
+        },
+        {
+          "label": "Source 3: NVDA FY2024 · Item 7. Management's Discussion and Analysis",
+          "sentence": "Data Center was the main driver. Data Center revenue for fiscal year 2024 was up 217%.2 Compute grew 266% due to higher shipments of the NVIDIA Hopper GPU computing platform for the training and inference of LLMs, recommendation engines and generative AI applications.3 Networking was up 133% due to higher shipments of InfiniBand.3",
+          "loadMs": 25,
+          "text": "Evidence\nSource 3 of 5\n\nNVIDIA Corporation\n\nForm 10-K · FY2024 · period ended Jan 28, 2024\n\nItem 7. Management's Discussion and Analysis\n\nOpen the filing on SEC.gov\n(0001045810-24-000029)\n\t\t\t\tYear Ended\n\tJan 28, 2024\tJan 29, 2023\t$ Change\t% Change\n\t\t\t\t($ in millions)\nCompute & Networking\t$47,405\t$15,068\t$32,337\t215%\nGraphics\t13,517\t11,906\t1,611\t14%\nTotal\t$60,922\t$26,974\t$33,948\t126%\n\t\t\t\tYear Ended\n\tJan 28, 2024\tJan 29, 2023\t$ Change\t% Change\n\t\t\t\t($ in millions)\nCompute & Networking\t$32,016\t$5,083\t$26,933\t530%\nGraphics\t5,846\t4,552\t1,294\t28%\nAll Other\t(4,890)\t(5,411)\t521\t(10)%\nTotal\t$32,972\t$4,224\t$28,748\t681%\n\nCompute & Networking revenue – The year-on-year increase was due to higher Data Center revenue. Compute grew 266% due to higher shipments of the NVIDIA Hopper GPU computing platform for the training and inference of LLMs, recommendation engines and generative AI applications. Networking was up 133% due to higher shipments of InfiniBand.\n\nGraphics revenue – The year-on-year increase was led by growth in Gaming of 15% driven by higher sell-in to partners following the normalization of channel inventory levels.\n\nReportable segment operating income – The year-on-year increase in Compute & Networking and Graphics operating income was driven by higher revenue.\n\nAll Other operating loss - The year-on-year decrease was due to the $1.4 billion Arm acquisition termination cost in fiscal year 2023, partially offset by a $839 million increase in stock-based compensation expense in f",
+          "marks": [
+            "Compute grew 266% due to higher shipments of the NVIDIA Hopper GPU computing platform for the training and inference of LLMs, recommendation engines and generative AI applications.",
+            "Networking was up 133% due to higher shipments of InfiniBand."
+          ],
+          "links": [
+            "https://www.sec.gov/Archives/edgar/data/1045810/000104581024000029/nvda-20240128.htm"
+          ],
+          "xbrl": false,
+          "linkStatus": {
+            "https://www.sec.gov/Archives/edgar/data/1045810/000104581024000029/nvda-20240128.htm": 200
+          }
+        },
+        {
+          "label": "Source 3: NVDA FY2024 · Item 7. Management's Discussion and Analysis",
+          "sentence": "Data Center was the main driver. Data Center revenue for fiscal year 2024 was up 217%.2 Compute grew 266% due to higher shipments of the NVIDIA Hopper GPU computing platform for the training and inference of LLMs, recommendation engines and generative AI applications.3 Networking was up 133% due to higher shipments of InfiniBand.3",
+          "loadMs": 1,
+          "text": "Evidence\nSource 3 of 5\n\nNVIDIA Corporation\n\nForm 10-K · FY2024 · period ended Jan 28, 2024\n\nItem 7. Management's Discussion and Analysis\n\nOpen the filing on SEC.gov\n(0001045810-24-000029)\n\t\t\t\tYear Ended\n\tJan 28, 2024\tJan 29, 2023\t$ Change\t% Change\n\t\t\t\t($ in millions)\nCompute & Networking\t$47,405\t$15,068\t$32,337\t215%\nGraphics\t13,517\t11,906\t1,611\t14%\nTotal\t$60,922\t$26,974\t$33,948\t126%\n\t\t\t\tYear Ended\n\tJan 28, 2024\tJan 29, 2023\t$ Change\t% Change\n\t\t\t\t($ in millions)\nCompute & Networking\t$32,016\t$5,083\t$26,933\t530%\nGraphics\t5,846\t4,552\t1,294\t28%\nAll Other\t(4,890)\t(5,411)\t521\t(10)%\nTotal\t$32,972\t$4,224\t$28,748\t681%\n\nCompute & Networking revenue – The year-on-year increase was due to higher Data Center revenue. Compute grew 266% due to higher shipments of the NVIDIA Hopper GPU computing platform for the training and inference of LLMs, recommendation engines and generative AI applications. Networking was up 133% due to higher shipments of InfiniBand.\n\nGraphics revenue – The year-on-year increase was led by growth in Gaming of 15% driven by higher sell-in to partners following the normalization of channel inventory levels.\n\nReportable segment operating income – The year-on-year increase in Compute & Networking and Graphics operating income was driven by higher revenue.\n\nAll Other operating loss - The year-on-year decrease was due to the $1.4 billion Arm acquisition termination cost in fiscal year 2023, partially offset by a $839 million increase in stock-based compensation expense in f",
+          "marks": [
+            "Compute grew 266% due to higher shipments of the NVIDIA Hopper GPU computing platform for the training and inference of LLMs, recommendation engines and generative AI applications.",
+            "Networking was up 133% due to higher shipments of InfiniBand."
+          ],
+          "links": [
+            "https://www.sec.gov/Archives/edgar/data/1045810/000104581024000029/nvda-20240128.htm"
+          ],
+          "xbrl": false,
+          "linkStatus": {
+            "https://www.sec.gov/Archives/edgar/data/1045810/000104581024000029/nvda-20240128.htm": 200
+          }
+        },
+        {
+          "label": "Source 4: NVDA FY2024 · Item 7. Management's Discussion and Analysis",
+          "sentence": "Gaming revenue for fiscal year 2024 was $10.4 billion, up 15% from fiscal year 2023.4",
+          "loadMs": 19,
+          "text": "Evidence\nSource 4 of 5\n\nNVIDIA Corporation\n\nForm 10-K · FY2024 · period ended Jan 28, 2024\n\nItem 7. Management's Discussion and Analysis\n\nOpen the filing on SEC.gov\n(0001045810-24-000029)\n\nGross margin increased in fiscal year 2024, primarily driven by Data Center revenue growth and lower net inventory provisions as a percentage of revenue.\n\nOperating expenses increased for fiscal year 2024, driven by growth in employees and compensation increases. Fiscal year 2023 also included a $1.4 billion acquisition termination charge related to the proposed Arm transaction.\n\nData Center revenue for fiscal year 2024 was $47.5 billion, up 217% from fiscal year 2023. In Data Center, we launched AI inference platforms that combine our full-stack inference software with NVIDIA Ada, NVIDIA Hopper and NVIDIA Grace Hopper processors optimized for generative AI, LLMs and other AI workloads. We introduced NVIDIA DGX Cloud and AI Foundations to help businesses create and operate custom large language models and generative AI models. As AV algorithms move to video transformers, and more cars are equipped with cameras, we expect NVIDIA's automotive data center processing demand to grow significantly. We estimate that in fiscal year 2024, approximately 40% of Data Center revenue was for AI inference. In the fourth quarter of fiscal year 2024, large cloud providers represented more than half of our Data Center revenue, supporting both internal workloads and external customers. We announced NVIDIA Spe",
+          "marks": [
+            "Professional Visualization revenue for fiscal year 2024 was $1.6 billion, up 1% from fiscal year 2023.",
+            "Automotive revenue for fiscal year 2024 was $1.1 billion, up 21% from fiscal year 2023."
+          ],
+          "links": [
+            "https://www.sec.gov/Archives/edgar/data/1045810/000104581024000029/nvda-20240128.htm"
+          ],
+          "xbrl": false,
+          "linkStatus": {
+            "https://www.sec.gov/Archives/edgar/data/1045810/000104581024000029/nvda-20240128.htm": 200
+          }
+        },
+        {
+          "label": "Source 4: NVDA FY2024 · Item 7. Management's Discussion and Analysis",
+          "sentence": "Automotive revenue for fiscal year 2024 was $1.1 billion, up 21% from fiscal year 2023.4",
+          "loadMs": 1,
+          "text": "Evidence\nSource 4 of 5\n\nNVIDIA Corporation\n\nForm 10-K · FY2024 · period ended Jan 28, 2024\n\nItem 7. Management's Discussion and Analysis\n\nOpen the filing on SEC.gov\n(0001045810-24-000029)\n\nGross margin increased in fiscal year 2024, primarily driven by Data Center revenue growth and lower net inventory provisions as a percentage of revenue.\n\nOperating expenses increased for fiscal year 2024, driven by growth in employees and compensation increases. Fiscal year 2023 also included a $1.4 billion acquisition termination charge related to the proposed Arm transaction.\n\nData Center revenue for fiscal year 2024 was $47.5 billion, up 217% from fiscal year 2023. In Data Center, we launched AI inference platforms that combine our full-stack inference software with NVIDIA Ada, NVIDIA Hopper and NVIDIA Grace Hopper processors optimized for generative AI, LLMs and other AI workloads. We introduced NVIDIA DGX Cloud and AI Foundations to help businesses create and operate custom large language models and generative AI models. As AV algorithms move to video transformers, and more cars are equipped with cameras, we expect NVIDIA's automotive data center processing demand to grow significantly. We estimate that in fiscal year 2024, approximately 40% of Data Center revenue was for AI inference. In the fourth quarter of fiscal year 2024, large cloud providers represented more than half of our Data Center revenue, supporting both internal workloads and external customers. We announced NVIDIA Spe",
+          "marks": [
+            "Professional Visualization revenue for fiscal year 2024 was $1.6 billion, up 1% from fiscal year 2023.",
+            "Automotive revenue for fiscal year 2024 was $1.1 billion, up 21% from fiscal year 2023."
+          ],
+          "links": [
+            "https://www.sec.gov/Archives/edgar/data/1045810/000104581024000029/nvda-20240128.htm"
+          ],
+          "xbrl": false,
+          "linkStatus": {
+            "https://www.sec.gov/Archives/edgar/data/1045810/000104581024000029/nvda-20240128.htm": 200
+          }
+        },
+        {
+          "label": "Source 4: NVDA FY2024 · Item 7. Management's Discussion and Analysis",
+          "sentence": "Professional Visualization revenue for fiscal year 2024 was $1.6 billion, up 1% from fiscal year 2023.4",
+          "loadMs": 1,
+          "text": "Evidence\nSource 4 of 5\n\nNVIDIA Corporation\n\nForm 10-K · FY2024 · period ended Jan 28, 2024\n\nItem 7. Management's Discussion and Analysis\n\nOpen the filing on SEC.gov\n(0001045810-24-000029)\n\nGross margin increased in fiscal year 2024, primarily driven by Data Center revenue growth and lower net inventory provisions as a percentage of revenue.\n\nOperating expenses increased for fiscal year 2024, driven by growth in employees and compensation increases. Fiscal year 2023 also included a $1.4 billion acquisition termination charge related to the proposed Arm transaction.\n\nData Center revenue for fiscal year 2024 was $47.5 billion, up 217% from fiscal year 2023. In Data Center, we launched AI inference platforms that combine our full-stack inference software with NVIDIA Ada, NVIDIA Hopper and NVIDIA Grace Hopper processors optimized for generative AI, LLMs and other AI workloads. We introduced NVIDIA DGX Cloud and AI Foundations to help businesses create and operate custom large language models and generative AI models. As AV algorithms move to video transformers, and more cars are equipped with cameras, we expect NVIDIA's automotive data center processing demand to grow significantly. We estimate that in fiscal year 2024, approximately 40% of Data Center revenue was for AI inference. In the fourth quarter of fiscal year 2024, large cloud providers represented more than half of our Data Center revenue, supporting both internal workloads and external customers. We announced NVIDIA Spe",
+          "marks": [
+            "Professional Visualization revenue for fiscal year 2024 was $1.6 billion, up 1% from fiscal year 2023.",
+            "Automotive revenue for fiscal year 2024 was $1.1 billion, up 21% from fiscal year 2023."
+          ],
+          "links": [
+            "https://www.sec.gov/Archives/edgar/data/1045810/000104581024000029/nvda-20240128.htm"
+          ],
+          "xbrl": false,
+          "linkStatus": {
+            "https://www.sec.gov/Archives/edgar/data/1045810/000104581024000029/nvda-20240128.htm": 200
+          }
+        },
+        {
+          "label": "Source 5: NVDA FY2024 · Item 8. Financial Statements and Supplementary Data",
+          "sentence": "Concentration: Sales to one customer represented 13% of total revenue for fiscal year 2024, which was attributable to the Compute & Networking segment.5",
+          "loadMs": 2772,
+          "text": "Evidence\nSource 5 of 5\n\nNVIDIA Corporation\n\nForm 10-K · FY2024 · period ended Jan 28, 2024\n\nItem 8. Financial Statements and Supplementary Data\n\nOpen the filing on SEC.gov\n(0001045810-24-000029)\n\nRevenue by geographic areas is designated based upon the billing location of the customer. End customer location may be different than our customer's billing location. Revenue by geographic areas was as follows:\n\n\t\t\tYear Ended\n\tJan 28, 2024\tJan 29, 2023\tJan 30, 2022\nRevenue:\t(In millions)\t\t\nUnited States\t$26,966\t$8,292\t$4,349\nTaiwan\t13,405\t6,986\t8,544\nChina (including Hong Kong)\t10,306\t5,785\t7,111\nOther countries\t10,245\t5,911\t6,910\nTotal revenue\t$60,922\t$26,974\t$26,914\n\nRevenue from sales to customers outside of the United States accounted for 56%, 69%, and 84% of total revenue for fiscal years 2024, 2023, and 2022, respectively. The increase in revenue to the United States for fiscal year 2024 was primarily due to higher U.S.-based Compute & Networking segment demand.\n\nSales to one customer represented 13% of total revenue for fiscal year 2024, which was attributable to the Compute & Networking segment. No customer represented 10% or more of total revenue for fiscal years 2023 and 2022.\n\nThe following table summarizes information pertaining to our revenue by each of the specialized markets we serve:\n\n\t\t\tYear Ended\n\tJan 28, 2024\tJan 29, 2023\tJan 30, 2022\nRevenue:\t(In millions)\t\t\nData Center\t$47,525\t$15,005\t$10,613\nGaming\t10,447\t9,067\t12,462\nProfessional Visualization\t1,553\t1,544\t2,11",
+          "marks": [
+            "Sales to one customer represented 13% of total revenue for fiscal year 2024, which was attributable to the Compute & Networking segment."
+          ],
+          "links": [
+            "https://www.sec.gov/Archives/edgar/data/1045810/000104581024000029/nvda-20240128.htm"
+          ],
+          "xbrl": false,
+          "linkStatus": {
+            "https://www.sec.gov/Archives/edgar/data/1045810/000104581024000029/nvda-20240128.htm": 200
+          }
+        }
+      ],
+      "panelClosedByEscape": true,
+      "badge": "22/22 figures verified",
+      "figures": [
+        [],
+        [
+          "FY2023",
+          "Jan 29, 2023",
+          "$26,974 million ($27.0 billion)",
+          "—"
+        ],
+        [
+          "FY2024",
+          "Jan 28, 2024",
+          "$60,922 million ($60.9 billion)",
+          "+125.9% (+$33,948 million)"
+        ],
+        [
+          "126%",
+          "In source",
+          "Source [2]"
+        ],
+        [
+          "$26,974 million",
+          "In source",
+          "Source [1]"
+        ],
+        [
+          "$60,922 million",
+          "In source",
+          "Source [1]"
+        ],
+        [
+          "$33,948 million",
+          "Calculated",
+          "Calculation 2"
+        ],
+        [
+          "$26,974 million",
+          "In source",
+          "Source [1]"
+        ],
+        [
+          "$27.0 billion",
+          "In source",
+          "Source [1]"
+        ],
+        [
+          "$60,922 million",
+          "In source",
+          "Source [1]"
+        ],
+        [
+          "$60.9 billion",
+          "In source",
+          "Source [1]"
+        ],
+        [
+          "125.9%",
+          "Calculated",
+          "Calculation 1"
+        ],
+        [
+          "$33,948 million",
+          "Calculated",
+          "Calculation 2"
+        ],
+        [
+          "$60.9 billion",
+          "In source",
+          "Source [1]"
+        ],
+        [
+          "126%",
+          "In source",
+          "Source [2]"
+        ],
+        [
+          "217%",
+          "In source",
+          "Source [2]"
+        ],
+        [
+          "266%",
+          "In source",
+          "Source [3]"
+        ],
+        [
+          "133%",
+          "In source",
+          "Source [2]"
+        ],
+        [
+          "$10.4 billion",
+          "In source",
+          "Source [4]"
+        ],
+        [
+          "15%",
+          "In source",
+          "Source [2]"
+        ],
+        [
+          "$1.1 billion",
+          "In source",
+          "Source [1]"
+        ],
+        [
+          "21%",
+          "In source",
+          "Source [2]"
+        ],
+        [
+          "$1.6 billion",
+          "In source",
+          "Source [4]"
+        ],
+        [
+          "1%",
+          "In source",
+          "Source [1]"
+        ],
+        [
+          "13%",
+          "In source",
+          "Source [5]"
+        ]
+      ],
+      "computations": [
+        "percent_change = 125.85%\n\nNVIDIA FY2023 revenue ($M, ended 2023-01-29) · NVIDIA FY2024 revenue ($M, ended 2024-01-28)inputs not all found in sources",
+        "difference = 33,948.0\n\nNVIDIA FY2024 revenue ($M) · NVIDIA FY2023 revenue ($M)inputs not all found in sources"
+      ],
+      "verifShot": "docs/qa/phase-e/shots/e2b-q2-verification.png",
+      "q": "How did NVIDIA's revenue grow from fiscal 2023 to fiscal 2024?",
+      "ms": 21962,
+      "sessionId": "e2463604-3f4c-425e-adf1-e4f4897d073b",
+      "turn": {
+        "turn_id": 146,
+        "turn_number": 1,
+        "raw_question": "How did NVIDIA's revenue grow from fiscal 2023 to fiscal 2024?",
+        "resolved_question": "How did NVIDIA's revenue grow from fiscal 2023 to fiscal 2024?",
+        "route": "calculate",
+        "companies": [
+          "NVDA"
+        ],
+        "final_answer": "NVIDIA's revenue grew about 126%, from $26,974 million in fiscal 2023 to $60,922 million in fiscal 2024, an increase of about $33,948 million (computed from the XBRL figures). Both years are NVIDIA's own fiscal years, so no calendar alignment is needed. FY2023 ended 2023-01-29 and FY2024 ended 2024-01-28[1].\n\n**Revenue summary**\n\n| Fiscal year | Period end | Revenue | Change |\n|---|---|---|---|\n| FY2023 | Jan 29, 2023 | $26,974 million ($27.0 billion) | — |\n| FY2024 | Jan 28, 2024 | $60,922 million ($60.9 billion) | +125.9% (+$33,948 million) |\n\nThe 10-K describes the same result: revenue for fiscal year 2024 was $60.9 billion, up 126% from a year ago.[2]\n\n**What drove the growth**\n\n- **Data Center** was the main driver. Data Center revenue for fiscal year 2024 was up 217%.[2] Compute grew 266% due to higher shipments of the NVIDIA Hopper GPU computing platform for the training and inference of LLMs, recommendation engines and generative AI applications.[3] Networking was up 133% due to higher shipments of InfiniBand.[3]\n- **Gaming** revenue for fiscal year 2024 was $10.4 billion, up 15% from fiscal year 2023.[4]\n- **Automotive** revenue for fiscal year 2024 was $1.1 billion, up 21% from fiscal year 2023.[4]\n- **Professional Visualization** revenue for fiscal year 2024 was $1.6 billion, up 1% from fiscal year 2023.[4]\n\nThe documents give Data Center's growth rate but not its dollar revenue, so I can't state its share of the total increase.\n\n**Concentration:** Sales to one customer represented 13% of total revenue for fiscal year 2024, which was attributable to the Compute & Networking segment.[5]",
+        "error_message": null,
+        "details": {
+          "answer_source": "generated",
+          "citations": [
+            {
+              "n": 1,
+              "chunk_id": "xbrl-NVDA-2022-2024",
+              "company": "NVIDIA Corporation",
+              "ticker": "NVDA",
+              "fiscal_year": 2024,
+              "section_name": "SEC XBRL financial data",
+              "table_name": "Financial data (XBRL)",
+              "chunk_type": "xbrl",
+              "source_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=NVDA&type=10-K",
+              "period_end": "2024-01-28",
+              "quotes": [
+                "NVIDIA Corporation (NVDA) · SEC XBRL financial data · as reported in 10-K filings\n| Metric | FY2022 (ended 2022-01-30) | FY2023 (ended 2023-01-29) | FY2024 (ended 2024-01-28) |\n|---|---|---|---|\n| Revenue | $26,914 million | $26,974 million | $60,922 million |\n| Cost of revenue | $9,439 million | $11,618 million | $16,621 million |\n| Gross profit | $17,475 million | $15,356 million | $44,301 million |\n| Research and development | $5,268 million | $7,339 million | $8,675 million |\n| Selling, general and administrative | $2,166 million | $2,440 million | $2,654 million |\n| Operating income | $10,041 million | $4,224 million | $32,972 million |\n| Net income | $9,752 million | $4,368 million | $29,760 million |\n| Diluted EPS | $3.85 | $1.74 | $11.93 |\n| Operating cash flow | $9,108 million | $5,641 million | $28,090 million |\n| Capital expenditures | $976 million | $1,833 million | $1,069 million |\n| Total assets | $44,187 million | $41,182 million | $65,728 million |\n| Total liabilities | $17,575 million | $19,081 million | $22,750 million |\n| Stockholders' equity | $26,612 million | $22,101 million | $42,978 million |\n| Cash and cash equivalents | $1,990 million | $3,389 million | $7,280 million |\n| Long-term debt | $10,946 million | $9,703 million | $8,459 million |\n| Diluted weighted-average shares | 2,535 million shares | 2,507 million shares | 2,494 million shares |\n| Free cash flow (operating cash flow − capex) | $8,132 million | $3,808 million | $27,021 million |"
+              ]
+            },
+            {
+              "n": 2,
+              "chunk_id": "0001045810-24-000029-0177",
+              "company": "NVIDIA Corporation",
+              "ticker": "NVDA",
+              "fiscal_year": 2024,
+              "section_name": "Item 7. Management's Discussion and Analysis",
+              "table_name": "",
+              "chunk_type": "prose",
+              "source_url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581024000029/nvda-20240128.htm",
+              "period_end": "2024-01-28",
+              "quotes": [
+                "Revenue for fiscal year 2024 was $60.9 billion, up 126% from a year ago.",
+                "Data Center revenue for fiscal year 2024 was up 217%."
+              ]
+            },
+            {
+              "n": 3,
+              "chunk_id": "0001045810-24-000029-0195",
+              "company": "NVIDIA Corporation",
+              "ticker": "NVDA",
+              "fiscal_year": 2024,
+              "section_name": "Item 7. Management's Discussion and Analysis",
+              "table_name": "",
+              "chunk_type": "prose",
+              "source_url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581024000029/nvda-20240128.htm",
+              "period_end": "2024-01-28",
+              "quotes": [
+                "Compute grew 266% due to higher shipments of the NVIDIA Hopper GPU computing platform for the training and inference of LLMs, recommendation engines and generative AI applications.",
+                "Networking was up 133% due to higher shipments of InfiniBand."
+              ]
+            },
+            {
+              "n": 4,
+              "chunk_id": "0001045810-24-000029-0180",
+              "company": "NVIDIA Corporation",
+              "ticker": "NVDA",
+              "fiscal_year": 2024,
+              "section_name": "Item 7. Management's Discussion and Analysis",
+              "table_name": "",
+              "chunk_type": "prose",
+              "source_url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581024000029/nvda-20240128.htm",
+              "period_end": "2024-01-28",
+              "quotes": [
+                "Management's Discussion and Analysis · Market Platform Highlights\nGaming revenue for fiscal year 2024 was $10.4 billion, up 15% from fiscal year 2023.",
+                "Automotive revenue for fiscal year 2024 was $1.1 billion, up 21% from fiscal year 2023.",
+                "Professional Visualization revenue for fiscal year 2024 was $1.6 billion, up 1% from fiscal year 2023."
+              ]
+            },
+            {
+              "n": 5,
+              "chunk_id": "0001045810-24-000029-0386",
+              "company": "NVIDIA Corporation",
+              "ticker": "NVDA",
+              "fiscal_year": 2024,
+              "section_name": "Item 8. Financial Statements and Supplementary Data",
+              "table_name": "",
+              "chunk_type": "prose",
+              "source_url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581024000029/nvda-20240128.htm",
+              "period_end": "2024-01-28",
+              "quotes": [
+                "Sales to one customer represented 13% of total revenue for fiscal year 2024, which was attributable to the Compute & Networking segment."
+              ]
+            }
+          ],
+          "computations": [
+            {
+              "operation": "percent_change",
+              "inputs": [
+                {
+                  "label": "NVIDIA FY2023 revenue ($M, ended 2023-01-29)",
+                  "value": 26974,
+                  "source": null
+                },
+                {
+                  "label": "NVIDIA FY2024 revenue ($M, ended 2024-01-28)",
+                  "value": 60922,
+                  "source": null
+                }
+              ],
+              "result": 125.85,
+              "result_label": null,
+              "display": "percent_change = 125.85%",
+              "inputs_verified": false
+            },
+            {
+              "operation": "difference",
+              "inputs": [
+                {
+                  "label": "NVIDIA FY2024 revenue ($M)",
+                  "value": 60922,
+                  "source": null
+                },
+                {
+                  "label": "NVIDIA FY2023 revenue ($M)",
+                  "value": 26974,
+                  "source": null
+                }
+              ],
+              "result": 33948,
+              "result_label": null,
+              "display": "difference = 33,948.0",
+              "inputs_verified": false
+            }
+          ],
+          "verification": {
+            "status": "verified",
+            "total": 22,
+            "verified": 19,
+            "computed": 3,
+            "unverified": 0,
+            "figures": [
+              {
+                "text": "126%",
+                "kind": "percent",
+                "value": 126,
+                "status": "verified",
+                "source": "0001045810-24-000029-0177"
+              },
+              {
+                "text": "$26,974 million",
+                "kind": "amount",
+                "value": 26974000000,
+                "status": "verified",
+                "source": "xbrl-NVDA-2022-2024"
+              },
+              {
+                "text": "$60,922 million",
+                "kind": "amount",
+                "value": 60922000000,
+                "status": "verified",
+                "source": "xbrl-NVDA-2022-2024"
+              },
+              {
+                "text": "$33,948 million",
+                "kind": "amount",
+                "value": 33948000000,
+                "status": "computed",
+                "source": "compute:1"
+              },
+              {
+                "text": "$26,974 million",
+                "kind": "amount",
+                "value": 26974000000,
+                "status": "verified",
+                "source": "xbrl-NVDA-2022-2024"
+              },
+              {
+                "text": "$27.0 billion",
+                "kind": "amount",
+                "value": 27000000000,
+                "status": "verified",
+                "source": "xbrl-NVDA-2022-2024"
+              },
+              {
+                "text": "$60,922 million",
+                "kind": "amount",
+                "value": 60922000000,
+                "status": "verified",
+                "source": "xbrl-NVDA-2022-2024"
+              },
+              {
+                "text": "$60.9 billion",
+                "kind": "amount",
+                "value": 60900000000,
+                "status": "verified",
+                "source": "xbrl-NVDA-2022-2024"
+              },
+              {
+                "text": "125.9%",
+                "kind": "percent",
+                "value": 125.9,
+                "status": "computed",
+                "source": "compute:0"
+              },
+              {
+                "text": "$33,948 million",
+                "kind": "amount",
+                "value": 33948000000,
+                "status": "computed",
+                "source": "compute:1"
+              },
+              {
+                "text": "$60.9 billion",
+                "kind": "amount",
+                "value": 60900000000,
+                "status": "verified",
+                "source": "xbrl-NVDA-2022-2024"
+              },
+              {
+                "text": "126%",
+                "kind": "percent",
+                "value": 126,
+                "status": "verified",
+                "source": "0001045810-24-000029-0177"
+              },
+              {
+                "text": "217%",
+                "kind": "percent",
+                "value": 217,
+                "status": "verified",
+                "source": "0001045810-24-000029-0177"
+              },
+              {
+                "text": "266%",
+                "kind": "percent",
+                "value": 266,
+                "status": "verified",
+                "source": "0001045810-24-000029-0195"
+              },
+              {
+                "text": "133%",
+                "kind": "percent",
+                "value": 133,
+                "status": "verified",
+                "source": "0001045810-24-000029-0177"
+              },
+              {
+                "text": "$10.4 billion",
+                "kind": "amount",
+                "value": 10400000000,
+                "status": "verified",
+                "source": "0001045810-24-000029-0180"
+              },
+              {
+                "text": "15%",
+                "kind": "percent",
+                "value": 15,
+                "status": "verified",
+                "source": "0001045810-24-000029-0177"
+              },
+              {
+                "text": "$1.1 billion",
+                "kind": "amount",
+                "value": 1100000000,
+                "status": "verified",
+                "source": "xbrl-NVDA-2022-2024"
+              },
+              {
+                "text": "21%",
+                "kind": "percent",
+                "value": 21,
+                "status": "verified",
+                "source": "0001045810-24-000029-0177"
+              },
+              {
+                "text": "$1.6 billion",
+                "kind": "amount",
+                "value": 1600000000,
+                "status": "verified",
+                "source": "0001045810-24-000029-0180"
+              },
+              {
+                "text": "1%",
+                "kind": "percent",
+                "value": 1,
+                "status": "verified",
+                "source": "xbrl-NVDA-2022-2024"
+              },
+              {
+                "text": "13%",
+                "kind": "percent",
+                "value": 13,
+                "status": "verified",
+                "source": "0001045810-24-000029-0386"
+              }
+            ]
+          },
+          "confidence": "high",
+          "chunk_sources": [
+            {
+              "chunk_id": "xbrl-NVDA-2022-2024",
+              "company": "NVIDIA Corporation",
+              "ticker": "NVDA",
+              "fiscal_year": 2024,
+              "section_name": "SEC XBRL financial data",
+              "item_number": "",
+              "chunk_type": "xbrl",
+              "table_name": "Financial data (XBRL)",
+              "rerank_score": null,
+              "source_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=NVDA&type=10-K",
+              "period_end": "2024-01-28",
+              "document_id": null
+            },
+            {
+              "chunk_id": "0001045810-24-000029-0177",
+              "company": "NVIDIA Corporation",
+              "ticker": "NVDA",
+              "fiscal_year": 2024,
+              "section_name": "Item 7. Management's Discussion and Analysis",
+              "item_number": "7",
+              "chunk_type": "prose",
+              "table_name": "",
+              "rerank_score": 6.677513122558594,
+              "source_url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581024000029/nvda-20240128.htm",
+              "period_end": "2024-01-28",
+              "document_id": 12
+            },
+            {
+              "chunk_id": "0001045810-24-000029-0386",
+              "company": "NVIDIA Corporation",
+              "ticker": "NVDA",
+              "fiscal_year": 2024,
+              "section_name": "Item 8. Financial Statements and Supplementary Data",
+              "item_number": "8",
+              "chunk_type": "prose",
+              "table_name": "",
+              "rerank_score": 7.433429718017578,
+              "source_url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581024000029/nvda-20240128.htm",
+              "period_end": "2024-01-28",
+              "document_id": 12
+            },
+            {
+              "chunk_id": "0001045810-24-000029-0195",
+              "company": "NVIDIA Corporation",
+              "ticker": "NVDA",
+              "fiscal_year": 2024,
+              "section_name": "Item 7. Management's Discussion and Analysis",
+              "item_number": "7",
+              "chunk_type": "prose",
+              "table_name": "",
+              "rerank_score": 4.083986282348633,
+              "source_url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581024000029/nvda-20240128.htm",
+              "period_end": "2024-01-28",
+              "document_id": 12
+            },
+            {
+              "chunk_id": "0001045810-24-000029-0180",
+              "company": "NVIDIA Corporation",
+              "ticker": "NVDA",
+              "fiscal_year": 2024,
+              "section_name": "Item 7. Management's Discussion and Analysis",
+              "item_number": "7",
+              "chunk_type": "prose",
+              "table_name": "",
+              "rerank_score": 6.809872627258301,
+              "source_url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581024000029/nvda-20240128.htm",
+              "period_end": "2024-01-28",
+              "document_id": 12
+            },
+            {
+              "chunk_id": "0001045810-24-000029-0344",
+              "company": "NVIDIA Corporation",
+              "ticker": "NVDA",
+              "fiscal_year": 2024,
+              "section_name": "Item 8. Financial Statements and Supplementary Data",
+              "item_number": "8",
+              "chunk_type": "prose",
+              "table_name": "",
+              "rerank_score": 6.778017997741699,
+              "source_url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581024000029/nvda-20240128.htm",
+              "period_end": "2024-01-28",
+              "document_id": 12
+            },
+            {
+              "chunk_id": "0001045810-24-000029-0197",
+              "company": "NVIDIA Corporation",
+              "ticker": "NVDA",
+              "fiscal_year": 2024,
+              "section_name": "Item 7. Management's Discussion and Analysis",
+              "item_number": "7",
+              "chunk_type": "prose",
+              "table_name": "",
+              "rerank_score": 5.262874126434326,
+              "source_url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581024000029/nvda-20240128.htm",
+              "period_end": "2024-01-28",
+              "document_id": 12
+            },
+            {
+              "chunk_id": "0001045810-24-000029-0196",
+              "company": "NVIDIA Corporation",
+              "ticker": "NVDA",
+              "fiscal_year": 2024,
+              "section_name": "Item 7. Management's Discussion and Analysis",
+              "item_number": "7",
+              "chunk_type": "prose",
+              "table_name": "",
+              "rerank_score": 5.422041416168213,
+              "source_url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581024000029/nvda-20240128.htm",
+              "period_end": "2024-01-28",
+              "document_id": 12
+            },
+            {
+              "chunk_id": "0001045810-24-000029-0192",
+              "company": "NVIDIA Corporation",
+              "ticker": "NVDA",
+              "fiscal_year": 2024,
+              "section_name": "Item 7. Management's Discussion and Analysis",
+              "item_number": "7",
+              "chunk_type": "table",
+              "table_name": "Results of Operations",
+              "rerank_score": 1.4657351970672607,
+              "source_url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581024000029/nvda-20240128.htm",
+              "period_end": "2024-01-28",
+              "document_id": 12
+            }
+          ],
+          "cache_hit": false,
+          "replayed": false,
+          "chart": {
+            "title": "Revenue",
+            "metric": "revenue",
+            "unit": "USD",
+            "series": [
+              {
+                "name": "NVDA",
+                "points": [
+                  {
+                    "x": "FY2022",
+                    "y": 26914000000
+                  },
+                  {
+                    "x": "FY2023",
+                    "y": 26974000000
+                  },
+                  {
+                    "x": "FY2024",
+                    "y": 60922000000
+                  }
+                ]
+              }
+            ]
+          },
+          "suggested_tickers": [],
+          "usage": {
+            "llm_calls": 3,
+            "input_tokens": 18304,
+            "output_tokens": 1703,
+            "cost_usd": 0.002682,
+            "llm_latency_ms": 12057,
+            "latency_ms": 20802,
+            "by_node": [
+              {
+                "node": "plan",
+                "effort": "low",
+                "latency_ms": 4879,
+                "input_tokens": 2022,
+                "output_tokens": 234
+              },
+              {
+                "node": "answer",
+                "effort": "medium",
+                "latency_ms": 2725,
+                "input_tokens": 7873,
+                "output_tokens": 463
+              },
+              {
+                "node": "answer",
+                "effort": "medium",
+                "latency_ms": 4453,
+                "input_tokens": 8409,
+                "output_tokens": 1006
+              }
+            ]
+          }
+        },
+        "created_at": "2026-12-05T01:14:24.198266+05:30"
+      }
+    }
+  ],
+  "consoleLog": []
+}

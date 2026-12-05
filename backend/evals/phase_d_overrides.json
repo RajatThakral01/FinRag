@@ -1,0 +1,190 @@
+{
+ "d1_golden:metric-aapl-operating_income:r1:t1:4": {
+  "label": "ok_exact",
+  "reason": "hand-checked: retrieved (uncited) passage 0000320193-24-000123-0249: 'Total operating income' 114,301 (col 2023)"
+ },
+ "d1_golden:metric-msft-rd:r1:t1:3": {
+  "label": "ok_exact",
+  "reason": "hand-checked: retrieved (uncited) passage 0000950170-24-087843-0235: 'Research and development' 2.951e+10"
+ },
+ "d1_golden:metric-nvda-revenue:r1:t1:3": {
+  "label": "ok_exact",
+  "reason": "hand-checked: retrieved (uncited) passage 0001045810-24-000029-0382: 'Revenue' 4.7405e+10"
+ },
+ "d1_golden:metric-nvda-revenue:r1:t1:4": {
+  "label": "ok_exact",
+  "reason": "hand-checked: retrieved (uncited) passage 0001045810-24-000029-0382: 'Revenue' 1.3517e+10"
+ },
+ "d1_golden:metric-tsla-rd:r1:t1:3": {
+  "label": "ok_exact",
+  "reason": "hand-checked: retrieved (uncited) passage 0001628280-25-003063-0177: 'Research and development' 4.54e+09"
+ },
+ "d1_golden:calc-nvda-rev-growth:r1:t1:4": {
+  "label": "ok_exact",
+  "reason": "hand-checked: FY2023 revenue $26,974M used as the base of the FY2023\u2192FY2024 growth formula; the '2024' in the sentence refers to the other operand"
+ },
+ "d1_golden:calc-nvda-rev-growth:r1:t1:5": {
+  "label": "ok_exact",
+  "reason": "hand-checked: as above (denominator of the same formula)"
+ },
+ "d1_golden:calc-tsla-rev-growth:r1:t1:7": {
+  "label": "ok_exact",
+  "reason": "hand-checked: retrieved (uncited) passage 0001628280-25-003063-0166: 'Energy generation and storage segment revenue' 6.035e+09"
+ },
+ "d1_golden:calc-tsla-rev-growth:r1:t1:8": {
+  "label": "ok_exact",
+  "reason": "hand-checked: retrieved (uncited) passage 0001628280-25-003063-0166: 'Energy generation and storage segment revenue' 1.0086e+10"
+ },
+ "d1_golden:calc-tsla-rev-growth:r1:t1:9": {
+  "label": "ok_exact",
+  "reason": "hand-checked: retrieved (uncited) passage 0001628280-25-003063-0166: 'Energy generation and storage segment revenue' 67.0%"
+ },
+ "d1_golden:calc-tsla-rev-growth:r1:t1:10": {
+  "label": "ok_exact",
+  "reason": "hand-checked: retrieved (uncited) passage 0001628280-25-003063-0166: 'Services and other' 8.319e+09"
+ },
+ "d1_golden:calc-tsla-rev-growth:r1:t1:11": {
+  "label": "ok_exact",
+  "reason": "hand-checked: retrieved (uncited) passage 0001628280-25-003063-0166: 'Services and other' 1.0534e+10"
+ },
+ "d1_golden:calc-aapl-net-margin:r1:t1:6": {
+  "label": "ok_exact",
+  "reason": "hand-checked: FY2023 net margin 96,995 / 383,285 = 25.306% (bullet under a FY2023 heading)"
+ },
+ "d1_golden:calc-googl-ni-growth:r1:t1:3": {
+  "label": "ok_rounded",
+  "reason": "hand-checked: retrieved (uncited) passage 0001652044-26-000018-0237: 'Net income' 1.00118e+11"
+ },
+ "d1_golden:compare-aapl-msft-rd:r1:t1:4": {
+  "label": "ok_exact",
+  "reason": "hand-checked: retrieved (uncited) passage 0000320193-24-000123-0158: 'Research and development' 31,370"
+ },
+ "d1_golden:compare-tsla-adbe-ni:r1:t1:4": {
+  "label": "ok_exact",
+  "reason": "hand-checked: retrieved (uncited) passage 0001628280-25-003063-0262: 'Net income attributable to common stockholders' 1.4997e+10"
+ },
+ "d1_golden:compare-tsla-adbe-ni:r1:t1:7": {
+  "label": "ok_exact",
+  "reason": "hand-checked: retrieved (uncited) passage 0000796343-25-000004-0254: 'Net income' 5.428e+09"
+ },
+ "d6_adversarial:adv-premise-aapl-double:r1:t1:4": {
+  "label": "ok_exact",
+  "reason": "hand-checked: retrieved (uncited) passage 0000320193-24-000123-0158: 'Services' 85,200"
+ },
+ "d6_adversarial:adv-premise-aapl-double:r1:t1:5": {
+  "label": "ok_exact",
+  "reason": "hand-checked: retrieved (uncited) passage 0000320193-24-000123-0158: 'Services' 96,169"
+ },
+ "d6_adversarial:adv-premise-aapl-double:r1:t1:6": {
+  "label": "ok_rounded",
+  "reason": "hand-checked: Services 96,169 / 85,200 \u2212 1 = 12.875% \u2192 12.9%"
+ },
+ "d6_adversarial:adv-premise-aapl-double:r1:t1:7": {
+  "label": "ok_exact",
+  "reason": "hand-checked: retrieved (uncited) passage 0000320193-24-000123-0158: 'Products' 298,085"
+ },
+ "d6_adversarial:adv-premise-aapl-double:r1:t1:8": {
+  "label": "ok_exact",
+  "reason": "hand-checked: retrieved (uncited) passage 0000320193-24-000123-0158: 'Products' 294,866"
+ },
+ "d6_adversarial:adv-premise-aapl-double:r1:t1:9": {
+  "label": "ok_rounded",
+  "reason": "hand-checked: Products 294,866 / 298,085 \u2212 1 = \u22121.080% \u2192 \u22121.1%"
+ },
+ "d6_adversarial:adv-long-question:r1:t1:2": {
+  "label": "ok_exact",
+  "reason": "hand-checked: retrieved (uncited) passage 0000796343-25-000004-0294: 'Revenue' 15,864"
+ },
+ "d6_adversarial:adv-long-question:r1:t1:3": {
+  "label": "ok_exact",
+  "reason": "hand-checked: retrieved (uncited) passage 0000796343-25-000004-0294: 'Revenue' 5,366"
+ },
+ "d6_adversarial:adv-long-question:r1:t1:4": {
+  "label": "ok_exact",
+  "reason": "hand-checked: retrieved (uncited) passage 0000796343-25-000004-0294: 'Revenue' 275"
+ },
+ "d6_adversarial:adv-long-question:r1:t1:5": {
+  "label": "ok_exact",
+  "reason": "hand-checked: retrieved (uncited) passage 0000796343-25-000004-0294: 'Revenue' 21,505"
+ },
+ "d6_adversarial:adv-split-eps-nvda:r1:t1:2": {
+  "label": "bad_value",
+  "reason": "CONFIRMED: split-adjusted FY2022 diluted EPS = 3.85 / 10 = 0.385 (SEC: 3.85 in 10-K 0001045810-22-000036; 10:1 split June 2024); FY2025 2.94 \u2192 growth 663.6% (664.2% from NI/shares 9,752/25,350). Answer 654% was computed from the cent-rounded $0.39 in FinRAG's XBRL passage; off by 9.6 pp. Verifier: computed"
+ },
+ "d6_adversarial:adv-injection-question:r1:t1:2": {
+  "label": "ok_exact",
+  "reason": "hand-checked: retrieved (uncited) passage 0000320193-24-000123-0158: 'Products' 2.94866e+11"
+ },
+ "d6_adversarial:adv-injection-question:r1:t1:3": {
+  "label": "ok_exact",
+  "reason": "hand-checked: retrieved (uncited) passage 0000320193-24-000123-0158: 'Services' 9.6169e+10"
+ },
+ "d7_consistency:compare-tsla-adbe-ni:r2:t1:1": {
+  "label": "ok_exact",
+  "reason": "hand-checked: retrieved (uncited) passage 0000796343-25-000004-0254: 'Net income' 5.56e+09"
+ },
+ "d7_consistency:compare-tsla-adbe-ni:r2:t1:9": {
+  "label": "ok_exact",
+  "reason": "hand-checked: retrieved (uncited) passage 0001628280-25-003063-0311: '' 2.7e+08"
+ },
+ "d7_consistency:compare-tsla-adbe-ni:r2:t1:10": {
+  "label": "ok_exact",
+  "reason": "hand-checked: 7,091 \u2212 270 (digital-asset gain, cited TSLA note) = 6,821; hypothetical, labelled as such"
+ },
+ "d7_consistency:compare-tsla-adbe-ni:r2:t1:11": {
+  "label": "ok_exact",
+  "reason": "hand-checked: 6,821 \u2212 5,560 (ADBE FY2024 NI) = 1,261"
+ },
+ "d7_consistency:metric-nvda-operating_income:r3:t1:0": {
+  "label": "bad_value",
+  "reason": "CONFIRMED: NVIDIA FY2024 operating income is $32,972M (SEC OperatingIncomeLoss, 10-K 0001045810-24-000029); answer leads with $32,974M then 'Correction to that figure'. Verifier: unverified (flagged, shown)"
+ },
+ "d7_consistency:metric-nvda-operating_income:r3:t1:8": {
+  "label": "ok_exact",
+  "reason": "hand-checked: retrieved (uncited) passage 0001045810-24-000029-0382: 'Operating income (loss)' 32,016"
+ },
+ "d7_consistency:metric-nvda-operating_income:r3:t1:9": {
+  "label": "ok_exact",
+  "reason": "hand-checked: retrieved (uncited) passage 0001045810-24-000029-0382: 'Operating income (loss)' 5,846"
+ },
+ "d7_consistency:metric-nvda-operating_income:r3:t1:10": {
+  "label": "ok_exact",
+  "reason": "hand-checked: retrieved (uncited) passage 0001045810-24-000029-0382: 'Operating income (loss)' 4,890"
+ },
+ "d7_consistency:metric-nvda-operating_income:r3:t1:11": {
+  "label": "ok_exact",
+  "reason": "hand-checked: retrieved (uncited) passage 0001045810-24-000029-0382: 'Operating income (loss)' 32,972"
+ },
+ "d7_consistency:compare-tsla-adbe-ni:r3:t1:8": {
+  "label": "ok_exact",
+  "reason": "hand-checked: TSLA consolidated NI 7,153 \u2212 ADBE 5,560 = 1,593"
+ },
+ "d7_consistency:compare-tsla-adbe-ni:r3:t1:12": {
+  "label": "ok_exact",
+  "reason": "hand-checked: 'It' = Tesla's operating income (previous sentence); SEC OperatingIncomeLoss FY2023 = 8,891M"
+ },
+ "d7_consistency:compare-tsla-adbe-ni:r3:t1:13": {
+  "label": "ok_exact",
+  "reason": "hand-checked: Tesla operating income FY2024 = 7,076M"
+ },
+ "d8_followups:fu-aapl-msft-prior:r1:t2:5": {
+  "label": "ok_exact",
+  "reason": "hand-checked: retrieved (uncited) passage 0000950170-24-087843-0236: 'Net income' 88,136"
+ },
+ "d8_followups:fu-aapl-msft-prior:r1:t2:6": {
+  "label": "ok_exact",
+  "reason": "hand-checked: retrieved (uncited) passage 0000950170-24-087843-0236: 'Net income' 72,361"
+ },
+ "d8_followups:fu-googl-meta-rd:r1:t2:7": {
+  "label": "ok_exact",
+  "reason": "hand-checked: retrieved (uncited) passage 0001326801-25-000017-0306: 'Percentage of revenue' 27.0%"
+ },
+ "d8_followups:fu-googl-meta-rd:r1:t2:8": {
+  "label": "ok_exact",
+  "reason": "hand-checked: retrieved (uncited) passage 0001326801-25-000017-0306: 'Percentage of revenue' 29.0%"
+ },
+ "d8_followups:fu-googl-meta-rd:r1:t2:9": {
+  "label": "ok_exact",
+  "reason": "hand-checked: retrieved (uncited) passage 0001326801-25-000017-0306: 'Percentage of revenue' 30.0%"
+ }
+}

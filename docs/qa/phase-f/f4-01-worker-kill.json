@@ -1,0 +1,117 @@
+{
+  "timeline": [
+    {
+      "t": 0.1,
+      "event": "uploaded",
+      "status": 202,
+      "doc_id": 97,
+      "job_id": 14
+    },
+    {
+      "t": 1.8,
+      "event": "job before kill",
+      "status": "running",
+      "stage": "embed",
+      "attempts": 1,
+      "message": "Embedding 570 passages"
+    },
+    {
+      "t": 3.8,
+      "event": "SIGKILL worker",
+      "pid": 95231
+    },
+    {
+      "t": 6.2,
+      "event": "db after kill",
+      "chunks": "0",
+      "doc": "processing",
+      "upload_bytes": "1"
+    },
+    {
+      "t": 6.5,
+      "event": "started worker 2",
+      "wrapper": 95420,
+      "python": 95422
+    },
+    {
+      "t": 21.6,
+      "event": "job 15 s after restart (stale rule not yet due)",
+      "status": "running",
+      "stage": "embed",
+      "attempts": 1,
+      "doc_status": "processing"
+    },
+    {
+      "t": 22.9,
+      "event": "back-dated started_at by 31 min (scratch DB only)"
+    },
+    {
+      "t": 78.6,
+      "event": "job after re-claim",
+      "status": "succeeded",
+      "attempts": 2,
+      "result": {
+        "chunks": 570,
+        "document_id": 97
+      },
+      "error": ""
+    },
+    {
+      "t": 81.7,
+      "event": "integrity",
+      "doc_status": "ready",
+      "chunk_count": 570,
+      "chunk_rows": 570,
+      "distinct_ids": 570,
+      "distinct_positions": 570,
+      "null_embeddings": 0,
+      "upload_bytes_left": 0
+    },
+    {
+      "t": 82.3,
+      "event": "second job before SIGTERM",
+      "status": "running",
+      "stage": "embed"
+    },
+    {
+      "t": 82.3,
+      "event": "SIGTERM worker 2",
+      "pid": 95422
+    },
+    {
+      "t": 114.6,
+      "event": "worker 2 exited",
+      "code": 0
+    },
+    {
+      "t": 116.0,
+      "event": "second job after worker exit",
+      "status": "succeeded",
+      "attempts": 1,
+      "doc_status": "ready"
+    },
+    {
+      "t": 116.1,
+      "event": "cleanup DELETE /me",
+      "status": 200,
+      "body": {
+        "threads": 0,
+        "documents": 2
+      }
+    },
+    {
+      "t": 117.7,
+      "event": "chunks left for both docs",
+      "n": "0"
+    }
+  ],
+  "integrity": {
+    "doc_status": "ready",
+    "chunk_count": 570,
+    "chunk_rows": 570,
+    "distinct_ids": 570,
+    "distinct_positions": 570,
+    "null_embeddings": 0,
+    "upload_bytes_left": 0
+  }
+}

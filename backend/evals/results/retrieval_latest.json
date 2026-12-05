@@ -1,0 +1,84 @@
+{
+  "store": "postgres",
+  "absent": [],
+  "results": [
+    {
+      "config": "vector + full-text, RRF",
+      "k": 5,
+      "hits": 41,
+      "total": 50,
+      "ms_per_case": 89,
+      "failures": [
+        "metric-nvda-rd",
+        "metric-meta-revenue",
+        "metric-meta-rd",
+        "metric-googl-revenue",
+        "metric-adbe-rd",
+        "calc-msft-rev-growth",
+        "calc-nvda-rev-growth",
+        "calc-meta-rev-growth",
+        "calc-meta-op-margin"
+      ]
+    },
+    {
+      "config": "vector + full-text, RRF",
+      "k": 8,
+      "hits": 45,
+      "total": 50,
+      "ms_per_case": 34,
+      "failures": [
+        "metric-meta-revenue",
+        "metric-googl-revenue",
+        "metric-adbe-rd",
+        "calc-nvda-rev-growth",
+        "calc-meta-rev-growth"
+      ]
+    },
+    {
+      "config": "vector + full-text, RRF + rerank",
+      "k": 5,
+      "hits": 43,
+      "total": 50,
+      "ms_per_case": 1110,
+      "failures": [
+        "metric-nvda-revenue",
+        "metric-meta-revenue",
+        "metric-googl-revenue",
+        "calc-msft-rev-growth",
+        "calc-nvda-rev-growth",
+        "calc-meta-rev-growth",
+        "compare-rd-three"
+      ]
+    },
+    {
+      "config": "vector + full-text, RRF + rerank",
+      "k": 8,
+      "hits": 45,
+      "total": 50,
+      "ms_per_case": 1063,
+      "failures": [
+        "metric-meta-revenue",
+        "metric-googl-revenue",
+        "calc-msft-rev-growth",
+        "calc-nvda-rev-growth",
+        "calc-meta-rev-growth"
+      ]
+    },
+    {
+      "config": "pipeline view (+ XBRL facts doc)",
+      "k": 5,
+      "hits": 50,
+      "total": 50,
+      "ms_per_case": 1067,
+      "failures": []
+    },
+    {
+      "config": "pipeline view (+ XBRL facts doc)",
+      "k": 8,
+      "hits": 50,
+      "total": 50,
+      "ms_per_case": 1070,
+      "failures": []
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+[
+  {
+    "usage_before": {
+      "questions_today": 0,
+      "quota": 1,
+      "remaining": 1,
+      "cost_today_usd": 0.0,
+      "resets_at": "2026-12-05T00:00:00+00:00"
+    }
+  },
+  {
+    "q1": 200,
+    "cost": 0.002201
+  },
+  {
+    "q2": 429,
+    "body": {
+      "error": {
+        "code": "quota_exceeded",
+        "message": "You've used today's 1 questions. Create a free account for a higher limit.",
+        "request_id": "d94c7f6d92c1"
+      }
+    },
+    "retry_after": "10485"
+  },
+  {
+    "q3_stream_status": 429,
+    "body": "{\"error\":{\"code\":\"quota_exceeded\",\"message\":\"You've used today's 1 questions. Create a free account for a higher limit.\",\"request_id\":\"b85c8dde745b\"}}"
+  },
+  {
+    "usage_after": {
+      "questions_today": 1,
+      "quota": 1,
+      "remaining": 0,
+      "cost_today_usd": 0.0022,
+      "resets_at": "2026-12-05T00:00:00+00:00"
+    }
+  },
+  {
+    "cleanup": {
+      "threads": 1,
+      "documents": 0
+    }
+  }
+]

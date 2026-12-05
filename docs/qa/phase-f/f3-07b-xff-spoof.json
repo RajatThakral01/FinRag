@@ -1,0 +1,21 @@
+{
+  "no_header_5_questions": [
+    "llm_not_configured",
+    "llm_not_configured",
+    "llm_not_configured",
+    "rate_limited",
+    "rate_limited"
+  ],
+  "spoofed_xff_6_questions": [
+    "llm_not_configured",
+    "llm_not_configured",
+    "llm_not_configured",
+    "llm_not_configured",
+    "llm_not_configured",
+    "llm_not_configured"
+  ],
+  "cleanup": {
+    "threads": 1,
+    "documents": 0
+  }
+}

@@ -1,0 +1,242 @@
+@import 'tailwindcss';
+@import '@fontsource-variable/inter';
+@import '@fontsource-variable/jetbrains-mono';
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+/*
+ * Design tokens. Re-brand by changing --accent (and the font families) here.
+ * Semantic colours carry meaning: verified = good, partial = warn, unverified = bad.
+ */
+:root {
+  --bg: #f7f8fa;
+  --surface: #ffffff;
+  --surface-2: #f1f3f6;
+  --surface-3: #e7eaef;
+  --border: #e2e5eb;
+  --border-strong: #cfd4dc;
+  --fg: #0f1320;
+  --fg-muted: #4e5668;
+  --fg-subtle: #646c7e; /* ≥4.5:1 on bg, surface and surface-2 (WCAG AA) */
+  --accent: #4f5bd5;
+  --accent-hover: #3f4bc4;
+  --accent-fg: #ffffff;
+  --accent-soft: #eceefc;
+  --good: #0f8a5f;
+  --good-soft: #e3f5ed;
+  --warn: #a15c00;
+  --warn-soft: #fdf1dc;
+  --bad: #c0362c;
+  --bad-soft: #fce8e6;
+  --highlight: #fff1a8;
+  --ring: #4f5bd5;
+  --chart-1: #4f5bd5;
+  --chart-2: #0f9d8a;
+  --chart-3: #e0782f;
+  --chart-4: #b2479c;
+  --shadow: 0 1px 2px rgb(15 19 32 / 0.06), 0 4px 16px rgb(15 19 32 / 0.06);
+}
+
+.dark {
+  --bg: #0b0d12;
+  --surface: #12151c;
+  --surface-2: #181c25;
+  --surface-3: #212633;
+  --border: #242a36;
+  --border-strong: #333a49;
+  --fg: #eef0f5;
+  --fg-muted: #a6adbd;
+  --fg-subtle: #878fa0; /* ≥4.5:1 up to surface-3 */
+  --accent: #7b86f2;
+  --accent-hover: #929bf5;
+  --accent-fg: #0b0d12;
+  --accent-soft: #1d2140;
+  --good: #3ccf91;
+  --good-soft: #10291f;
+  --warn: #f0b350;
+  --warn-soft: #2d2210;
+  --bad: #f2776c;
+  --bad-soft: #321615;
+  --highlight: #5c4d0b;
+  --ring: #7b86f2;
+  --chart-1: #8d97f5;
+  --chart-2: #3cc7b4;
+  --chart-3: #f39a55;
+  --chart-4: #e07ccc;
+  --shadow: 0 1px 2px rgb(0 0 0 / 0.4), 0 8px 24px rgb(0 0 0 / 0.35);
+}
+
+@theme inline {
+  --color-bg: var(--bg);
+  --color-surface: var(--surface);
+  --color-surface-2: var(--surface-2);
+  --color-surface-3: var(--surface-3);
+  --color-border: var(--border);
+  --color-border-strong: var(--border-strong);
+  --color-fg: var(--fg);
+  --color-fg-muted: var(--fg-muted);
+  --color-fg-subtle: var(--fg-subtle);
+  --color-accent: var(--accent);
+  --color-accent-hover: var(--accent-hover);
+  --color-accent-fg: var(--accent-fg);
+  --color-accent-soft: var(--accent-soft);
+  --color-good: var(--good);
+  --color-good-soft: var(--good-soft);
+  --color-warn: var(--warn);
+  --color-warn-soft: var(--warn-soft);
+  --color-bad: var(--bad);
+  --color-bad-soft: var(--bad-soft);
+  --color-highlight: var(--highlight);
+  --color-ring: var(--ring);
+  --font-sans: 'Inter Variable', ui-sans-serif, system-ui, sans-serif;
+  --font-mono: 'JetBrains Mono Variable', ui-monospace, monospace;
+  --shadow-card: var(--shadow);
+  --animate-fade-in: fade-in 0.25s ease-out both;
+  --animate-pulse-dot: pulse-dot 1.2s ease-in-out infinite;
+}
+
+@keyframes fade-in {
+  from {
+    opacity: 0;
+    transform: translateY(4px);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+@keyframes pulse-dot {
+  0%,
+  100% {
+    opacity: 0.35;
+  }
+  50% {
+    opacity: 1;
+  }
+}
+
+@layer base {
+  html {
+    color-scheme: light;
+  }
+  html.dark {
+    color-scheme: dark;
+  }
+  body {
+    @apply bg-bg text-fg font-sans antialiased;
+    font-feature-settings: 'cv11', 'ss01';
+  }
+  :focus-visible {
+    @apply outline-2 outline-offset-2 outline-ring;
+  }
+  ::selection {
+    background: var(--accent-soft);
+  }
+}
+
+@utility tabular {
+  font-variant-numeric: tabular-nums;
+}
+@utility scrollbar-thin {
+  scrollbar-width: thin;
+  scrollbar-color: var(--border-strong) transparent;
+}
+
+/* Answer prose (markdown) */
+.prose-answer {
+  @apply text-[15px] leading-7 text-fg;
+}
+.prose-answer p {
+  @apply my-3 first:mt-0 last:mb-0;
+}
+.prose-answer strong {
+  @apply font-semibold;
+}
+.prose-answer ul {
+  @apply my-3 list-disc pl-5 space-y-1;
+}
+.prose-answer ol {
+  @apply my-3 list-decimal pl-5 space-y-1;
+}
+.prose-answer h1,
+.prose-answer h2,
+.prose-answer h3 {
+  @apply mt-5 mb-2 font-semibold text-base;
+}
+.prose-answer table {
+  @apply my-4 w-full text-sm tabular-nums border-collapse;
+}
+.prose-answer th {
+  @apply border-b border-border-strong px-3 py-2 text-left font-medium text-fg-muted;
+}
+.prose-answer td {
+  @apply border-b border-border px-3 py-2;
+}
+.prose-answer code {
+  @apply rounded bg-surface-2 px-1 py-0.5 font-mono text-[13px];
+}
+.prose-answer a {
+  @apply text-accent underline underline-offset-2;
+}
+
+/* Source passages (evidence panel): markdown tables from filings */
+.prose-source {
+  @apply text-sm leading-6 text-fg;
+}
+.prose-source p {
+  @apply my-2;
+}
+.prose-source table {
+  @apply my-3 w-full text-xs tabular-nums border-collapse;
+}
+.prose-source th,
+.prose-source td {
+  @apply border border-border px-2 py-1 text-right align-top;
+}
+.prose-source th:first-child,
+.prose-source td:first-child {
+  @apply text-left;
+}
+.prose-source mark {
+  @apply rounded-sm bg-highlight px-0.5 text-fg;
+}
+
+/* skip links: hidden until focused (D-17) */
+.skip-link {
+  @apply sr-only;
+}
+.skip-link:focus {
+  @apply not-sr-only fixed top-3 left-3 z-[100] rounded-lg bg-accent px-3 py-2 text-sm font-medium text-accent-fg shadow-card;
+}
+
+@media print {
+  .no-print {
+    display: none !important;
+  }
+  body {
+    background: white;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+/* legal pages */
+.prose-legal a {
+  color: var(--accent);
+  text-underline-offset: 3px;
+  text-decoration: underline;
+}
+.prose-legal code {
+  font-family: var(--font-mono, ui-monospace, monospace);
+  font-size: 0.875em;
+  background: var(--surface-2);
+  border-radius: 4px;
+  padding: 0.1em 0.35em;
+}

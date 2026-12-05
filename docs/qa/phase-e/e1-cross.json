@@ -1,0 +1,746 @@
+{
+  "out": {
+    "wk": {
+      "q": "What was Tesla's total revenue and net income in fiscal 2025?",
+      "ms": 8412,
+      "answerText": "What was Tesla's total revenue and net income in fiscal 2025?\n\nTesla's fiscal 2025 total revenue was $94,827 million ($94.8 billion), and net income was $3,855 million ($3.9 billion), for the year ended December 31, 2025. The documents do not include the XBRL financial data table, so these figures come from the 10-K income statement.\n\nTotal revenues: Total revenues | 94,827 | 97,690 | 96,7731 (2025, 2024, 2023).\nNet income: Net income | 3,855 | 7,153 | 14,9741.\nNet income attributable to common stockholders: $3,7941 million for 2025, after Net income (loss) attributable to noncontrolling interests and redeemable noncontrolling interests in subsidiaries | 611.\n\nRevenue fell from $97,690 million in 2024, and net income fell from $7,153 million. Tesla's fiscal year ends December 31, so no fiscal-year alignment adjustment is needed for this comparison.\n\nSOURCES\n\n1\nTSLA FY2025 · Consolidated Statements of Operations\n13/13 figures verified\n7.3 s · $0.0014\nHow has TSLA's revenue changed over the last three years?\nWhat was TSLA's operating margin, and why did it change?\nCompare TSLA and AAPL on net income and free cash flow.",
+      "overflowX": 0,
+      "shot": "docs/qa/phase-e/shots/e1-wk-answer.png",
+      "panelVisible": true,
+      "panelBox": {
+        "x": 821,
+        "y": 0,
+        "width": 459,
+        "height": 720
+      },
+      "panelShot": "docs/qa/phase-e/shots/e1-wk-evidence.png",
+      "panelClosed": true,
+      "badge": "13/13 figures verified",
+      "figures": [
+        [
+          "$94,827 million",
+          "In source",
+          "Source [1]"
+        ],
+        [
+          "$94.8 billion",
+          "In source",
+          "Source [1]"
+        ],
+        [
+          "$3,855 million",
+          "In source",
+          ""
+        ],
+        [
+          "$3.9 billion",
+          "In source",
+          ""
+        ],
+        [
+          "94,827",
+          "In source",
+          "Source [1]"
+        ],
+        [
+          "97,690",
+          "In source",
+          "Source [1]"
+        ],
+        [
+          "96,773",
+          "In source",
+          "Source [1]"
+        ],
+        [
+          "3,855",
+          "In source",
+          ""
+        ],
+        [
+          "7,153",
+          "In source",
+          ""
+        ],
+        [
+          "14,974",
+          "In source",
+          ""
+        ],
+        [
+          "$3,794",
+          "In source",
+          "Source [1]"
+        ],
+        [
+          "$97,690 million",
+          "In source",
+          "Source [1]"
+        ],
+        [
+          "$7,153 million",
+          "In source",
+          ""
+        ]
+      ],
+      "turn": {
+        "turn_id": 153,
+        "turn_number": 1,
+        "raw_question": "What was Tesla's total revenue and net income in fiscal 2025?",
+        "resolved_question": "What was Tesla's total revenue and net income in fiscal 2025?",
+        "route": "retrieve",
+        "companies": [
+          "TSLA"
+        ],
+        "final_answer": "**Tesla's fiscal 2025 total revenue was $94,827 million ($94.8 billion), and net income was $3,855 million ($3.9 billion)**, for the year ended December 31, 2025. The documents do not include the XBRL financial data table, so these figures come from the 10-K income statement.\n\n- **Total revenues:** Total revenues | 94,827 | 97,690 | 96,773[1] (2025, 2024, 2023).\n- **Net income:** Net income | 3,855 | 7,153 | 14,974[1].\n- **Net income attributable to common stockholders:** $3,794[1] million for 2025, after Net income (loss) attributable to noncontrolling interests and redeemable noncontrolling interests in subsidiaries | 61[1].\n\nRevenue fell from $97,690 million in 2024, and net income fell from $7,153 million. Tesla's fiscal year ends December 31, so no fiscal-year alignment adjustment is needed for this comparison.",
+        "error_message": null,
+        "details": {
+          "answer_source": "generated",
+          "citations": [
+            {
+              "n": 1,
+              "chunk_id": "0001628280-26-003952-0217",
+              "company": "Tesla Inc.",
+              "ticker": "TSLA",
+              "fiscal_year": 2025,
+              "section_name": "Item 8. Financial Statements and Supplementary Data",
+              "table_name": "Consolidated Statements of Operations",
+              "chunk_type": "table",
+              "source_url": "https://www.sec.gov/Archives/edgar/data/1318605/000162828026003952/tsla-20251231.htm",
+              "period_end": "2025-12-31",
+              "quotes": [
+                "Financial Statements and Supplementary Data · Consolidated Statements of Operations · in millions\n|  |  |  | Year Ended December 31, |\n|---|---|---|---|\n|  | 2025 | 2024 | 2023 |\n| Revenues |  |  |  |\n| Automotive sales | $65,821 | $72,480 | $78,509 |\n| Automotive regulatory credits | 1,993 | 2,763 | 1,790 |\n| Automotive leasing | 1,712 | 1,827 | 2,120 |\n| Total automotive revenues | 69,526 | 77,070 | 82,419 |\n| Energy generation and storage | 12,771 | 10,086 | 6,035 |\n| Services and other | 12,530 | 10,534 | 8,319 |\n| Total revenues | 94,827 | 97,690 | 96,773 |\n| Cost of revenues |  |  |  |\n| Automotive sales | 56,267 | 61,870 | 65,121 |\n| Automotive leasing | 898 | 1,003 | 1,268 |\n| Total automotive cost of revenues | 57,165 | 62,873 | 66,389 |\n| Energy generation and storage | 8,969 | 7,446 | 4,894 |\n| Services and other | 11,599 | 9,921 | 7,830 |\n| Total cost of revenues | 77,733 | 80,240 | 79,113 |\n| Gross profit | 17,094 | 17,450 | 17,660 |\n| Operating expenses |  |  |  |\n| Research and development | 6,411 | 4,540 | 3,969 |\n| Selling, general and administrative | 5,834 | 5,150 | 4,800 |\n| Restructuring and other | 494 | 684 | — |\n| Total operating expenses | 12,739 | 10,374 | 8,769 |\n| Income from operations | 4,355 | 7,076 | 8,891 |\n| Interest income | 1,680 | 1,569 | 1,066 |\n| Interest expense | (338) | (350) | (156) |\n| Other (expense) income, net | (419) | 695 | 172 |\n| Income before income taxes | 5,278 | 8,990 | 9,973 |\n| Provision for (benefit from) income taxes | 1,423 | 1,837 | (5,001) |\n| Net income | 3,855 | 7,153 | 14,974 |\n| Net income (loss) attributable to noncontrolling interests and redeemable noncontrolling interests in subsidiaries | 61 | 62 | (23) |\n| Net income attributable to common stockholders | $3,794 | $7,091 | $14,997 |\n| Net income per share of common stock attributable to common stockholders |  |  |  |\n| Basic | $1.18 | $2.23 | $4.73 |\n| Diluted | $1.08 | $2.04 | $4.30 |\n| Weighted average shares used in computing net income per share of common stock |  |  |  |"
+              ]
+            }
+          ],
+          "computations": [],
+          "verification": {
+            "status": "verified",
+            "total": 13,
+            "verified": 13,
+            "computed": 0,
+            "unverified": 0,
+            "figures": [
+              {
+                "text": "$94,827 million",
+                "kind": "amount",
+                "value": 94827000000,
+                "status": "verified",
+                "source": "0001628280-26-003952-0217"
+              },
+              {
+                "text": "$94.8 billion",
+                "kind": "amount",
+                "value": 94800000000,
+                "status": "verified",
+                "source": "0001628280-26-003952-0217"
+              },
+              {
+                "text": "$3,855 million",
+                "kind": "amount",
+                "value": 3855000000,
+                "status": "verified",
+                "source": "0001628280-26-003952-0220"
+              },
+              {
+                "text": "$3.9 billion",
+                "kind": "amount",
+                "value": 3900000000,
+                "status": "verified",
+                "source": "0001628280-26-003952-0220"
+              },
+              {
+                "text": "94,827",
+                "kind": "amount",
+                "value": 94827,
+                "status": "verified",
+                "source": "0001628280-26-003952-0217"
+              },
+              {
+                "text": "97,690",
+                "kind": "amount",
+                "value": 97690,
+                "status": "verified",
+                "source": "0001628280-26-003952-0217"
+              },
+              {
+                "text": "96,773",
+                "kind": "amount",
+                "value": 96773,
+                "status": "verified",
+                "source": "0001628280-26-003952-0217"
+              },
+              {
+                "text": "3,855",
+                "kind": "amount",
+                "value": 3855,
+                "status": "verified",
+                "source": "0001628280-26-003952-0220"
+              },
+              {
+                "text": "7,153",
+                "kind": "amount",
+                "value": 7153,
+                "status": "verified",
+                "source": "0001628280-26-003952-0220"
+              },
+              {
+                "text": "14,974",
+                "kind": "amount",
+                "value": 14974,
+                "status": "verified",
+                "source": "0001628280-26-003952-0220"
+              },
+              {
+                "text": "$3,794",
+                "kind": "amount",
+                "value": 3794,
+                "status": "verified",
+                "source": "0001628280-26-003952-0217"
+              },
+              {
+                "text": "$97,690 million",
+                "kind": "amount",
+                "value": 97690000000,
+                "status": "verified",
+                "source": "0001628280-26-003952-0217"
+              },
+              {
+                "text": "$7,153 million",
+                "kind": "amount",
+                "value": 7153000000,
+                "status": "verified",
+                "source": "0001628280-26-003952-0220"
+              }
+            ]
+          },
+          "confidence": "high",
+          "chunk_sources": [
+            {
+              "chunk_id": "0001628280-26-003952-0217",
+              "company": "Tesla Inc.",
+              "ticker": "TSLA",
+              "fiscal_year": 2025,
+              "section_name": "Item 8. Financial Statements and Supplementary Data",
+              "item_number": "8",
+              "chunk_type": "table",
+              "table_name": "Consolidated Statements of Operations",
+              "rerank_score": 4.5876336097717285,
+              "source_url": "https://www.sec.gov/Archives/edgar/data/1318605/000162828026003952/tsla-20251231.htm",
+              "period_end": "2025-12-31",
+              "document_id": 13
+            },
+            {
+              "chunk_id": "0001628280-26-003952-0220",
+              "company": "Tesla Inc.",
+              "ticker": "TSLA",
+              "fiscal_year": 2025,
+              "section_name": "Item 8. Financial Statements and Supplementary Data",
+              "item_number": "8",
+              "chunk_type": "table",
+              "table_name": "Consolidated Statements of Comprehensive Income",
+              "rerank_score": 4.621786117553711,
+              "source_url": "https://www.sec.gov/Archives/edgar/data/1318605/000162828026003952/tsla-20251231.htm",
+              "period_end": "2025-12-31",
+              "document_id": 13
+            },
+            {
+              "chunk_id": "0001628280-26-003952-0239",
+              "company": "Tesla Inc.",
+              "ticker": "TSLA",
+              "fiscal_year": 2025,
+              "section_name": "Item 8. Financial Statements and Supplementary Data",
+              "item_number": "8",
+              "chunk_type": "prose",
+              "table_name": "",
+              "rerank_score": 4.885281562805176,
+              "source_url": "https://www.sec.gov/Archives/edgar/data/1318605/000162828026003952/tsla-20251231.htm",
+              "period_end": "2025-12-31",
+              "document_id": 13
+            },
+            {
+              "chunk_id": "0001628280-26-003952-0225",
+              "company": "Tesla Inc.",
+              "ticker": "TSLA",
+              "fiscal_year": 2025,
+              "section_name": "Item 8. Financial Statements and Supplementary Data",
+              "item_number": "8",
+              "chunk_type": "table",
+              "table_name": "Consolidated Statements of Cash Flows",
+              "rerank_score": 2.712398052215576,
+              "source_url": "https://www.sec.gov/Archives/edgar/data/1318605/000162828026003952/tsla-20251231.htm",
+              "period_end": "2025-12-31",
+              "document_id": 13
+            },
+            {
+              "chunk_id": "0001628280-26-003952-0425",
+              "company": "Tesla Inc.",
+              "ticker": "TSLA",
+              "fiscal_year": 2025,
+              "section_name": "Item 8. Financial Statements and Supplementary Data",
+              "item_number": "8",
+              "chunk_type": "table",
+              "table_name": "Note 14 – Variable Interest Entity Arrangements",
+              "rerank_score": 2.637153148651123,
+              "source_url": "https://www.sec.gov/Archives/edgar/data/1318605/000162828026003952/tsla-20251231.htm",
+              "period_end": "2025-12-31",
+              "document_id": 13
+            },
+            {
+              "chunk_id": "0001628280-26-003952-0215",
+              "company": "Tesla Inc.",
+              "ticker": "TSLA",
+              "fiscal_year": 2025,
+              "section_name": "Item 8. Financial Statements and Supplementary Data",
+              "item_number": "8",
+              "chunk_type": "table",
+              "table_name": "Consolidated Balance Sheets",
+              "rerank_score": 2.205671787261963,
+              "source_url": "https://www.sec.gov/Archives/edgar/data/1318605/000162828026003952/tsla-20251231.htm",
+              "period_end": "2025-12-31",
+              "document_id": 13
+            },
+            {
+              "chunk_id": "0001628280-26-003952-0266",
+              "company": "Tesla Inc.",
+              "ticker": "TSLA",
+              "fiscal_year": 2025,
+              "section_name": "Item 8. Financial Statements and Supplementary Data",
+              "item_number": "8",
+              "chunk_type": "table",
+              "table_name": "Net Income per Share of Common Stock Attributable to Common Stockholders",
+              "rerank_score": 3.8614742755889893,
+              "source_url": "https://www.sec.gov/Archives/edgar/data/1318605/000162828026003952/tsla-20251231.htm",
+              "period_end": "2025-12-31",
+              "document_id": 13
+            },
+            {
+              "chunk_id": "0001628280-26-003952-0398",
+              "company": "Tesla Inc.",
+              "ticker": "TSLA",
+              "fiscal_year": 2025,
+              "section_name": "Item 8. Financial Statements and Supplementary Data",
+              "item_number": "8",
+              "chunk_type": "table",
+              "table_name": "Note 12 – Income Taxes",
+              "rerank_score": 3.093153476715088,
+              "source_url": "https://www.sec.gov/Archives/edgar/data/1318605/000162828026003952/tsla-20251231.htm",
+              "period_end": "2025-12-31",
+              "document_id": 13
+            }
+          ],
+          "cache_hit": false,
+          "replayed": false,
+          "chart": null,
+          "suggested_tickers": [],
+          "usage": {
+            "llm_calls": 2,
+            "input_tokens": 10063,
+            "output_tokens": 790,
+            "cost_usd": 0.001401,
+            "llm_latency_ms": 5669,
+            "latency_ms": 7278,
+            "by_node": [
+              {
+                "node": "plan",
+                "effort": "low",
+                "latency_ms": 1385,
+                "input_tokens": 2013,
+                "output_tokens": 115
+              },
+              {
+                "node": "answer",
+                "effort": "medium",
+                "latency_ms": 4284,
+                "input_tokens": 8050,
+                "output_tokens": 675
+              }
+            ]
+          }
+        },
+        "created_at": "2026-12-05T01:27:16.887319+05:30"
+      },
+      "cleanup": {
+        "threadsBefore": 1,
+        "threadsAfter": 0,
+        "disabledBefore": true,
+        "dialogText": "Delete all your data?\n\nType “delete” to confirm. Shared links to your threads stop working.\n\n\nCancel\nDelete permanently",
+        "url": "http://localhost:3000/",
+        "toasts": [
+          "Your data was deleted\n\n1 thread and 0 documents removed."
+        ],
+        "shot": "docs/qa/phase-e/shots/e1-wk-after-delete.png"
+      }
+    },
+    "pixel7": {
+      "q": "What was Meta's capital expenditure in its latest fiscal year?",
+      "ms": 9424,
+      "answerText": "What was Meta's capital expenditure in its latest fiscal year?\n\nMeta's capital expenditure in its latest fiscal year, FY2025 (ended December 31, 2025), was $69,691 million (about $69.7 billion). The XBRL summary reports Capital expenditures $69,691 million1 for FY2025, which matches the cash flow statement's Purchases of property and equipment (69,691)2.\n\nMeta also reports a broader capex figure in its MD&A. That figure is $72.22 billion of capital expenditures, which includes purchases of property and equipment and principal payments on finance leases3. The difference is the finance lease principal payments of (2,524)4 in FY2025.\n\nFor FY2024 (ended December 31, 2024), the comparable XBRL figure is $37,256 million1.\n\nSOURCES\n\n1\nMETA · SEC XBRL financial data\n2\nMETA FY2025 · CONSOLIDATED STATEMENTS OF CASH FLOWS\n3\nMETA FY2025 · Item 7. Management's Discussion and Analysis\n4\nMETA FY2025 · Free Cash Flow\n7/7 figures verified\n8.3 s · $0.0013\nHow has META's revenue changed over the last three years?\nWhat was META's operating margin, and why did it change?\nCompare META and GOOGL on net income and free cash flow.",
+      "overflowX": 0,
+      "shot": "docs/qa/phase-e/shots/e1-pixel7-answer.png",
+      "panelVisible": true,
+      "panelBox": {
+        "x": 0,
+        "y": 164.03125,
+        "width": 412,
+        "height": 686.96875
+      },
+      "panelShot": "docs/qa/phase-e/shots/e1-pixel7-evidence.png",
+      "panelClosed": true,
+      "badge": "7/7 figures verified",
+      "figures": [
+        [
+          "$69,691 million",
+          "In source",
+          "Source [1]"
+        ],
+        [
+          "$69.7 billion",
+          "In source",
+          "Source [1]"
+        ],
+        [
+          "$69,691 million",
+          "In source",
+          "Source [1]"
+        ],
+        [
+          "69,691",
+          "In source",
+          "Source [2]"
+        ],
+        [
+          "$72.22 billion",
+          "In source",
+          "Source [3]"
+        ],
+        [
+          "2,524",
+          "In source",
+          "Source [4]"
+        ],
+        [
+          "$37,256 million",
+          "In source",
+          "Source [1]"
+        ]
+      ],
+      "turn": {
+        "turn_id": 154,
+        "turn_number": 1,
+        "raw_question": "What was Meta's capital expenditure in its latest fiscal year?",
+        "resolved_question": "What was Meta's capital expenditure in its latest fiscal year?",
+        "route": "retrieve",
+        "companies": [
+          "META"
+        ],
+        "final_answer": "Meta's capital expenditure in its latest fiscal year, FY2025 (ended December 31, 2025), was **$69,691 million (about $69.7 billion)**. The XBRL summary reports Capital expenditures $69,691 million[1] for FY2025, which matches the cash flow statement's Purchases of property and equipment (69,691)[2].\n\nMeta also reports a broader capex figure in its MD&A. That figure is $72.22 billion of capital expenditures, which includes purchases of property and equipment and principal payments on finance leases[3]. The difference is the finance lease principal payments of (2,524)[4] in FY2025.\n\nFor FY2024 (ended December 31, 2024), the comparable XBRL figure is $37,256 million[1].",
+        "error_message": null,
+        "details": {
+          "answer_source": "generated",
+          "citations": [
+            {
+              "n": 1,
+              "chunk_id": "xbrl-META-2024-2025",
+              "company": "Meta Platforms Inc.",
+              "ticker": "META",
+              "fiscal_year": 2025,
+              "section_name": "SEC XBRL financial data",
+              "table_name": "Financial data (XBRL)",
+              "chunk_type": "xbrl",
+              "source_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=META&type=10-K",
+              "period_end": "2025-12-31",
+              "quotes": [
+                "Meta Platforms Inc. (META) · SEC XBRL financial data · as reported in 10-K filings\n| Metric | FY2024 (ended 2024-12-31) | FY2025 (ended 2025-12-31) |\n|---|---|---|\n| Revenue | $164,501 million | $200,966 million |\n| Cost of revenue | $30,161 million | $36,175 million |\n| Research and development | $43,873 million | $57,372 million |\n| Selling, general and administrative | $9,740 million | $12,152 million |\n| Operating income | $69,380 million | $83,276 million |\n| Net income | $62,360 million | $60,458 million |\n| Diluted EPS | $23.86 | $23.49 |\n| Operating cash flow | $91,328 million | $115,800 million |\n| Capital expenditures | $37,256 million | $69,691 million |\n| Total assets | $276,054 million | $366,021 million |\n| Total liabilities | $93,417 million | $148,778 million |\n| Stockholders' equity | $182,637 million | $217,243 million |\n| Cash and cash equivalents | $43,889 million | $35,873 million |\n| Long-term debt | $28,826 million | $58,744 million |\n| Diluted weighted-average shares | 2,614 million shares | 2,574 million shares |\n| Free cash flow (operating cash flow − capex) | $54,072 million | $46,109 million |"
+              ]
+            },
+            {
+              "n": 2,
+              "chunk_id": "0001628280-26-003942-0364",
+              "company": "Meta Platforms Inc.",
+              "ticker": "META",
+              "fiscal_year": 2025,
+              "section_name": "Item 8. Financial Statements and Supplementary Data",
+              "table_name": "CONSOLIDATED STATEMENTS OF CASH FLOWS",
+              "chunk_type": "table",
+              "source_url": "https://www.sec.gov/Archives/edgar/data/1326801/000162828026003942/meta-20251231.htm",
+              "period_end": "2025-12-31",
+              "quotes": [
+                "Financial Statements and Supplementary Data · CONSOLIDATED STATEMENTS OF CASH FLOWS · in millions\n|  |  |  | Year Ended December 31, |\n|---|---|---|---|\n|  | 2025 | 2024 | 2023 |\n| Cash flows from operating activities |  |  |  |\n| Net income | $60,458 | $62,360 | $39,098 |\n| Adjustments to reconcile net income to net cash provided by operating activities: |  |  |  |\n| Depreciation and amortization | 18,616 | 15,498 | 11,178 |\n| Share-based compensation | 20,427 | 16,690 | 14,027 |\n| Deferred income taxes | 18,738 | (4,738) | 131 |\n| Unrealized (gain) loss on equity investments | (1,138) | (53) | 102 |\n| Impairment charges for facilities consolidation | — | 383 | 2,432 |\n| Other | (416) | 140 | 309 |\n| Changes in assets and liabilities: |  |  |  |\n| Accounts receivable | (1,815) | (1,485) | (2,399) |\n| Prepaid expenses and other current assets | (89) | (698) | 559 |\n| Other assets | (481) | (270) | (80) |\n| Accounts payable | (14) | 373 | 51 |\n| Accrued expenses and other current liabilities | 1,077 | 323 | 5,081 |\n| Other liabilities | 437 | 2,805 | 624 |\n| Net cash provided by operating activities | 115,800 | 91,328 | 71,113 |\n| Cash flows from investing activities |  |  |  |\n| Purchases of property and equipment | (69,691) | (37,256) | (27,045) |\n| Purchases of marketable securities | (36,929) | (25,542) | (2,982) |\n| Sales and maturities of marketable securities | 26,874 | 15,789 | 6,184 |\n| Payments for held-for-sale assets | (2,432) | — | — |\n| Proceeds from Venture distribution | 2,554 | — | — |\n| Purchases of non-marketable equity investments | (18,330) | (11) | (1) |\n| Acquisitions of businesses and intangible assets | (4,231) | (270) | (629) |\n| Other investing activities | 182 | 140 | (22) |\n| Net cash used in investing activities | (102,003) | (47,150) | (24,495) |\n| Cash flows from financing activities |  |  |  |\n| Taxes paid related to net share settlement of equity awards | (18,400) | (13,770) | (7,012) |\n| Repurchases of Class A common stock | (26,248) | (30,125) | (19,774) |\n| Payments for dividends and dividend equivalents | (5,324) | (5,072) | — |\n| Proceeds from issuance of long-term debt, net | 29,906 | 10,432 | 8,455 |"
+              ]
+            },
+            {
+              "n": 3,
+              "chunk_id": "0001628280-26-003942-0317",
+              "company": "Meta Platforms Inc.",
+              "ticker": "META",
+              "fiscal_year": 2025,
+              "section_name": "Item 7. Management's Discussion and Analysis",
+              "table_name": "",
+              "chunk_type": "prose",
+              "source_url": "https://www.sec.gov/Archives/edgar/data/1326801/000162828026003942/meta-20251231.htm",
+              "period_end": "2025-12-31",
+              "quotes": [
+                "These increases were partially offset by $72.22 billion of capital expenditures, which includes purchases of property and equipment and principal payments on finance leases; $31.57 billion of capital returns for repurchases of our Class A common stock and payments of dividends and dividend equivalents; $18.40 billion of taxes paid related to net share settlement of employee restricted stock unit (RSU) awards; and $18.33 billion of purchases of non-marketable equity investments."
+              ]
+            },
+            {
+              "n": 4,
+              "chunk_id": "0001628280-26-003942-0324",
+              "company": "Meta Platforms Inc.",
+              "ticker": "META",
+              "fiscal_year": 2025,
+              "section_name": "Item 7. Management's Discussion and Analysis",
+              "table_name": "Free Cash Flow",
+              "chunk_type": "table",
+              "source_url": "https://www.sec.gov/Archives/edgar/data/1326801/000162828026003942/meta-20251231.htm",
+              "period_end": "2025-12-31",
+              "quotes": [
+                "Management's Discussion and Analysis · Free Cash Flow · in millions\n|  |  |  | Year Ended December 31, |\n|---|---|---|---|\n|  | 2025 | 2024 | 2023 |\n| Net cash provided by operating activities | $115,800 | $91,328 | $71,113 |\n| Purchases of property and equipment | (69,691) | (37,256) | (27,045) |\n| Principal payments on finance leases | (2,524) | (1,969) | (1,058) |\n| Free cash flow | $43,585 | $52,103 | $43,010 |"
+              ]
+            }
+          ],
+          "computations": [],
+          "verification": {
+            "status": "verified",
+            "total": 7,
+            "verified": 7,
+            "computed": 0,
+            "unverified": 0,
+            "figures": [
+              {
+                "text": "$69,691 million",
+                "kind": "amount",
+                "value": 69691000000,
+                "status": "verified",
+                "source": "xbrl-META-2024-2025"
+              },
+              {
+                "text": "$69.7 billion",
+                "kind": "amount",
+                "value": 69700000000,
+                "status": "verified",
+                "source": "xbrl-META-2024-2025"
+              },
+              {
+                "text": "$69,691 million",
+                "kind": "amount",
+                "value": 69691000000,
+                "status": "verified",
+                "source": "xbrl-META-2024-2025"
+              },
+              {
+                "text": "69,691",
+                "kind": "amount",
+                "value": 69691,
+                "status": "verified",
+                "source": "0001628280-26-003942-0364"
+              },
+              {
+                "text": "$72.22 billion",
+                "kind": "amount",
+                "value": 72220000000,
+                "status": "verified",
+                "source": "0001628280-26-003942-0317"
+              },
+              {
+                "text": "2,524",
+                "kind": "amount",
+                "value": 2524,
+                "status": "verified",
+                "source": "0001628280-26-003942-0324"
+              },
+              {
+                "text": "$37,256 million",
+                "kind": "amount",
+                "value": 37256000000,
+                "status": "verified",
+                "source": "xbrl-META-2024-2025"
+              }
+            ]
+          },
+          "confidence": "high",
+          "chunk_sources": [
+            {
+              "chunk_id": "xbrl-META-2024-2025",
+              "company": "Meta Platforms Inc.",
+              "ticker": "META",
+              "fiscal_year": 2025,
+              "section_name": "SEC XBRL financial data",
+              "item_number": "",
+              "chunk_type": "xbrl",
+              "table_name": "Financial data (XBRL)",
+              "rerank_score": null,
+              "source_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=META&type=10-K",
+              "period_end": "2025-12-31",
+              "document_id": null
+            },
+            {
+              "chunk_id": "0001628280-26-003942-0317",
+              "company": "Meta Platforms Inc.",
+              "ticker": "META",
+              "fiscal_year": 2025,
+              "section_name": "Item 7. Management's Discussion and Analysis",
+              "item_number": "7",
+              "chunk_type": "prose",
+              "table_name": "",
+              "rerank_score": -5.186557292938232,
+              "source_url": "https://www.sec.gov/Archives/edgar/data/1326801/000162828026003942/meta-20251231.htm",
+              "period_end": "2025-12-31",
+              "document_id": 16
+            },
+            {
+              "chunk_id": "0001628280-26-003942-0364",
+              "company": "Meta Platforms Inc.",
+              "ticker": "META",
+              "fiscal_year": 2025,
+              "section_name": "Item 8. Financial Statements and Supplementary Data",
+              "item_number": "8",
+              "chunk_type": "table",
+              "table_name": "CONSOLIDATED STATEMENTS OF CASH FLOWS",
+              "rerank_score": -5.364580154418945,
+              "source_url": "https://www.sec.gov/Archives/edgar/data/1326801/000162828026003942/meta-20251231.htm",
+              "period_end": "2025-12-31",
+              "document_id": 16
+            },
+            {
+              "chunk_id": "0001628280-26-003942-0324",
+              "company": "Meta Platforms Inc.",
+              "ticker": "META",
+              "fiscal_year": 2025,
+              "section_name": "Item 7. Management's Discussion and Analysis",
+              "item_number": "7",
+              "chunk_type": "table",
+              "table_name": "Free Cash Flow",
+              "rerank_score": -5.90777587890625,
+              "source_url": "https://www.sec.gov/Archives/edgar/data/1326801/000162828026003942/meta-20251231.htm",
+              "period_end": "2025-12-31",
+              "document_id": 16
+            },
+            {
+              "chunk_id": "0001628280-26-003942-0320",
+              "company": "Meta Platforms Inc.",
+              "ticker": "META",
+              "fiscal_year": 2025,
+              "section_name": "Item 7. Management's Discussion and Analysis",
+              "item_number": "7",
+              "chunk_type": "prose",
+              "table_name": "",
+              "rerank_score": -0.7500017285346985,
+              "source_url": "https://www.sec.gov/Archives/edgar/data/1326801/000162828026003942/meta-20251231.htm",
+              "period_end": "2025-12-31",
+              "document_id": 16
+            },
+            {
+              "chunk_id": "0001628280-26-003942-0367",
+              "company": "Meta Platforms Inc.",
+              "ticker": "META",
+              "fiscal_year": 2025,
+              "section_name": "Item 8. Financial Statements and Supplementary Data",
+              "item_number": "8",
+              "chunk_type": "table",
+              "table_name": "CONSOLIDATED STATEMENTS OF CASH FLOWS",
+              "rerank_score": -3.3327646255493164,
+              "source_url": "https://www.sec.gov/Archives/edgar/data/1326801/000162828026003942/meta-20251231.htm",
+              "period_end": "2025-12-31",
+              "document_id": 16
+            },
+            {
+              "chunk_id": "0001628280-26-003942-0318",
+              "company": "Meta Platforms Inc.",
+              "ticker": "META",
+              "fiscal_year": 2025,
+              "section_name": "Item 7. Management's Discussion and Analysis",
+              "item_number": "7",
+              "chunk_type": "table",
+              "table_name": "Liquidity and Capital Resources",
+              "rerank_score": -2.5055346488952637,
+              "source_url": "https://www.sec.gov/Archives/edgar/data/1326801/000162828026003942/meta-20251231.htm",
+              "period_end": "2025-12-31",
+              "document_id": 16
+            },
+            {
+              "chunk_id": "0001628280-26-003942-0507",
+              "company": "Meta Platforms Inc.",
+              "ticker": "META",
+              "fiscal_year": 2025,
+              "section_name": "Item 8. Financial Statements and Supplementary Data",
+              "item_number": "8",
+              "chunk_type": "table",
+              "table_name": "Note 13. Interest and Other Income, Net",
+              "rerank_score": -4.355420112609863,
+              "source_url": "https://www.sec.gov/Archives/edgar/data/1326801/000162828026003942/meta-20251231.htm",
+              "period_end": "2025-12-31",
+              "document_id": 16
+            },
+            {
+              "chunk_id": "0001628280-26-003942-0358",
+              "company": "Meta Platforms Inc.",
+              "ticker": "META",
+              "fiscal_year": 2025,
+              "section_name": "Item 8. Financial Statements and Supplementary Data",
+              "item_number": "8",
+              "chunk_type": "table",
+              "table_name": "CONSOLIDATED STATEMENTS OF COMPREHENSIVE INCOME",
+              "rerank_score": -4.3295793533325195,
+              "source_url": "https://www.sec.gov/Archives/edgar/data/1326801/000162828026003942/meta-20251231.htm",
+              "period_end": "2025-12-31",
+              "document_id": 16
+            }
+          ],
+          "cache_hit": false,
+          "replayed": false,
+          "chart": null,
+          "suggested_tickers": [],
+          "usage": {
+            "llm_calls": 2,
+            "input_tokens": 8699,
+            "output_tokens": 842,
+            "cost_usd": 0.001291,
+            "llm_latency_ms": 6209,
+            "latency_ms": 8269,
+            "by_node": [
+              {
+                "node": "plan",
+                "effort": "low",
+                "latency_ms": 1464,
+                "input_tokens": 2012,
+                "output_tokens": 110
+              },
+              {
+                "node": "answer",
+                "effort": "medium",
+                "latency_ms": 4745,
+                "input_tokens": 6687,
+                "output_tokens": 732
+              }
+            ]
+          }
+        },
+        "created_at": "2026-12-05T01:27:35.844736+05:30"
+      },
+      "cleanup": {
+        "threadsBefore": 1,
+        "threadsAfter": 0,
+        "disabledBefore": true,
+        "dialogText": "Delete all your data?\n\nType “delete” to confirm. Shared links to your threads stop working.\n\nCancel\nDelete permanently",
+        "url": "http://localhost:3000/",
+        "toasts": [
+          "Your data was deleted\n\n1 thread and 0 documents removed."
+        ],
+        "shot": "docs/qa/phase-e/shots/e1-pixel7-after-delete.png"
+      }
+    },
+    "iphone13": {
+      "overflowX": 0,
+      "shot": "docs/qa/phase-e/shots/e1-iphone13-shared.png",
+      "panelVisible": true,
+      "panelShot": "docs/qa/phase-e/shots/e1-iphone13-evidence.png",
+      "companyOverflowX": 0,
+      "companyShot": "docs/qa/phase-e/shots/e1-iphone13-company.png",
+      "compareOverflowX": 0,
+      "compareShot": "docs/qa/phase-e/shots/e1-iphone13-compare.png"
+    }
+  },
+  "consoleLog": []
+}

@@ -1,0 +1,83 @@
+{
+  "events": [
+    [
+      0.06,
+      "event: stage"
+    ],
+    [
+      1.39,
+      "event: stage"
+    ],
+    [
+      4.12,
+      "event: stage"
+    ],
+    [
+      14.86,
+      "event: stage"
+    ],
+    [
+      14.86,
+      "event: stage"
+    ],
+    [
+      25.35,
+      "event: stage"
+    ],
+    [
+      25.35,
+      "event: stage"
+    ],
+    [
+      25.36,
+      "event: chart"
+    ],
+    [
+      25.36,
+      "event: answer"
+    ],
+    [
+      25.36,
+      "event: done"
+    ]
+  ],
+  "sigterm_at": 2.39,
+  "new_request_during_shutdown": {
+    "t": 2.92,
+    "error": "ConnectError"
+  },
+  "blocking_result": {
+    "t": 8.85,
+    "status": 200,
+    "code": null
+  },
+  "stream_result": {
+    "t": 25.36,
+    "status": 200,
+    "last_event": [
+      25.36,
+      "event: done"
+    ]
+  },
+  "old_process_exited_at": 25.86,
+  "restarted_wrapper_pid": 94830,
+  "ready_again_at": 31.96,
+  "next_request": {
+    "status": 200,
+    "verification": "partial"
+  },
+  "turns_after": {
+    "stream_thread": 2,
+    "blocking_thread": 1
+  },
+  "cleanup": [
+    {
+      "threads": 1,
+      "documents": 0
+    },
+    {
+      "threads": 1,
+      "documents": 0
+    }
+  ]
+}

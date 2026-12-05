@@ -1,0 +1,580 @@
+{
+  "results": [
+    {
+      "name": "e2d-q1",
+      "answerText": "What was Netflix's net income and operating margin in its latest fiscal year?\n\nIn FY2025 (fiscal year ended December 31, 2025), Netflix reported net income of $10,981 million1 ($10.98 billion) and an operating margin of 29.5%.\n\nNet income: The 10-K shows $10,981,2012 thousand for 2025, up from $8,711,6312 thousand in 2024.\nOperating margin: The segment note reports 29.5%3 for 2025, versus 26.7%3 in 2024. My check using the reported operating income of 13,326,6032 thousand and revenues of $45,183,0363 thousand gives 29.49%, which matches.\nDrivers: Operating margin for the year ended December 31, 2025 increased by approximately three percentage points as compared to the prior comparative period, primarily driven by the growth in revenues outpacing the growth in cost of revenues, sales and marketing, and general and administrative expenses.4\n\nNote: the XBRL summary table lists FY2024 diluted EPS as $19.83 and diluted shares as 439 million. These conflict with the 10-K income statement, which reports FY2024 diluted EPS of $1.98 and about 4,392.6 million diluted shares. I did not rely on those XBRL FY2024 figures here.\n\nSOURCES\n\n1\nNFLX · SEC XBRL financial data\n2\nNFLX FY2025 · CONSOLIDATED STATEMENTS OF OPERATIONS\n3\nNFLX FY2025 · 13. Segment and Geographic Information\n4\nNFLX FY2025 · Item 7. Management's Discussion and Analysis\n14/14 figures verified\n10.4 s · $0.0027\nHow has NFLX's revenue changed over the last three years?\nCompare NFLX and META on net income and free cash flow.\nWhat are the main risk factors NFLX highlights?",
+      "shot": "docs/qa/phase-e/shots/e2d-q1-answer.png",
+      "chips": [
+        {
+          "label": "Source 1: NFLX · SEC XBRL financial data",
+          "sentence": "In FY2025 (fiscal year ended December 31, 2025), Netflix reported net income of $10,981 million1 ($10.98 billion) and an operating margin of 29.5%.",
+          "loadMs": 2,
+          "text": "Evidence\nSource 1 of 4\nSEC XBRL financial data\n\nThis source is the structured financial data the company filed with the SEC alongside its 10-K (XBRL “Company Facts”): exact reported values for each fiscal year, not text.\n\nVALUES CITED\n\nNetflix Inc. (NFLX) · SEC XBRL financial data · as reported in 10-K filings | Metric | FY2024 (ended 2024-12-31) | FY2025 (ended 2025-12-31) | |---|---|---| | Revenue | $39,001 million | $45,183 million | | Cost of revenue | $21,038 million | $23,275 million | | Research and development | $2,925 million | $3,391 million | | Selling, general and administrative | $1,702 million | $1,888 million | | Operating income | $10,418 million | $13,327 million | | Net income | $8,712 million | $10,981 million | | Diluted EPS | $19.83 | $2.53 | | Operating cash flow | $7,361 million | $10,149 million | | Capital expenditures | $440 million | $688 million | | Total assets | $53,630 million | $55,597 million | | Total liabilities | $28,887 million | $28,982 million | | Stockholders' equity | $24,744 million | $26,615 million | | Cash and cash equivalents | $7,805 million | $9,034 million | | Long-term debt | $13,798 million | $13,464 million | | Diluted weighted-average shares | 439 million shares | 4,344 million shares | | Free cash flow (operating cash flow − capex) | $6,922 million | $9,461 million |\n\nOpen the filing on SEC.gov",
+          "marks": [],
+          "links": [
+            "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=NFLX&type=10-K"
+          ],
+          "xbrl": true,
+          "linkStatus": {
+            "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=NFLX&type=10-K": 200
+          },
+          "shot": "docs/qa/phase-e/shots/e2d-q1-chip1.png"
+        },
+        {
+          "label": "Source 2: NFLX FY2025 · CONSOLIDATED STATEMENTS OF OPERATIONS",
+          "sentence": "Net income: The 10-K shows $10,981,2012 thousand for 2025, up from $8,711,6312 thousand in 2024.",
+          "loadMs": 58,
+          "text": "Evidence\nSource 2 of 4\n\nNetflix Inc.\n\nForm 10-K · FY2025 · period ended Dec 31, 2025\n\nItem 8. Financial Statements and Supplementary Data › CONSOLIDATED STATEMENTS OF OPERATIONS\n\nOpen the filing on SEC.gov\n(0001065280-26-000034)\n\nWe have served as the Company's auditor since 2012.\n\n(in thousands, except per share data)\n\n“Financial Statements and Supplementary Data · CONSOLIDATED STATEMENTS OF OPERATIONS · in thousands | | | | Year ended December 31, | |---|---|---|---| | | 2025 | 2024 | 2023 | | Revenues | $45,183,036 | $39,000,966 | $33,723,297 | | Cost of revenues | 23,275,329 | 21,038,464 | 19,715,368 | | Sales and marketing | 3,301,306 | 2,917,554 | 2,657,883 | | Technology and development | 3,391,390 | 2,925,295 | 2,675,758 | | General and administrative | 1,888,408 | 1,702,039 | 1,720,285 | | Operating income | 13,326,603 | 10,417,614 | 6,954,003 | | Other income (expense): | | | | | Interest expense | (776,510) | (718,733) | (699,826) | | Interest and other income (expense) | 172,459 | 266,776 | (48,772) | | Income before income taxes | 12,722,552 | 9,965,657 | 6,205,405 | | Provision for income taxes | (1,741,351) | (1,254,026) | (797,415) | | Net income | $10,981,201 | $8,711,631 | $5,407,990 | | Earnings per share: | | | | | Basic | $2.58 | $2.03 | $1.22 | | Diluted | $2.53 | $1.98 | $1.20 | | Weighted-average shares of common stock outstanding: | | | | | Basic | 4,249,512 | 4,295,191 | 4,415,712 | | Diluted | 4,343,863 | 4,392,608 | 4,494,966 |”\n\t\t\tYear ended Decem",
+          "marks": [],
+          "links": [
+            "https://www.sec.gov/Archives/edgar/data/1065280/000106528026000034/nflx-20251231.htm"
+          ],
+          "xbrl": false,
+          "linkStatus": {
+            "https://www.sec.gov/Archives/edgar/data/1065280/000106528026000034/nflx-20251231.htm": 200
+          },
+          "shot": "docs/qa/phase-e/shots/e2d-q1-chip2.png"
+        },
+        {
+          "label": "Source 2: NFLX FY2025 · CONSOLIDATED STATEMENTS OF OPERATIONS",
+          "sentence": "Net income: The 10-K shows $10,981,2012 thousand for 2025, up from $8,711,6312 thousand in 2024.",
+          "loadMs": 0,
+          "text": "Evidence\nSource 2 of 4\n\nNetflix Inc.\n\nForm 10-K · FY2025 · period ended Dec 31, 2025\n\nItem 8. Financial Statements and Supplementary Data › CONSOLIDATED STATEMENTS OF OPERATIONS\n\nOpen the filing on SEC.gov\n(0001065280-26-000034)\n\nWe have served as the Company's auditor since 2012.\n\n(in thousands, except per share data)\n\n“Financial Statements and Supplementary Data · CONSOLIDATED STATEMENTS OF OPERATIONS · in thousands | | | | Year ended December 31, | |---|---|---|---| | | 2025 | 2024 | 2023 | | Revenues | $45,183,036 | $39,000,966 | $33,723,297 | | Cost of revenues | 23,275,329 | 21,038,464 | 19,715,368 | | Sales and marketing | 3,301,306 | 2,917,554 | 2,657,883 | | Technology and development | 3,391,390 | 2,925,295 | 2,675,758 | | General and administrative | 1,888,408 | 1,702,039 | 1,720,285 | | Operating income | 13,326,603 | 10,417,614 | 6,954,003 | | Other income (expense): | | | | | Interest expense | (776,510) | (718,733) | (699,826) | | Interest and other income (expense) | 172,459 | 266,776 | (48,772) | | Income before income taxes | 12,722,552 | 9,965,657 | 6,205,405 | | Provision for income taxes | (1,741,351) | (1,254,026) | (797,415) | | Net income | $10,981,201 | $8,711,631 | $5,407,990 | | Earnings per share: | | | | | Basic | $2.58 | $2.03 | $1.22 | | Diluted | $2.53 | $1.98 | $1.20 | | Weighted-average shares of common stock outstanding: | | | | | Basic | 4,249,512 | 4,295,191 | 4,415,712 | | Diluted | 4,343,863 | 4,392,608 | 4,494,966 |”\n\t\t\tYear ended Decem",
+          "marks": [],
+          "links": [
+            "https://www.sec.gov/Archives/edgar/data/1065280/000106528026000034/nflx-20251231.htm"
+          ],
+          "xbrl": false,
+          "linkStatus": {
+            "https://www.sec.gov/Archives/edgar/data/1065280/000106528026000034/nflx-20251231.htm": 200
+          },
+          "shot": "docs/qa/phase-e/shots/e2d-q1-chip3.png"
+        },
+        {
+          "label": "Source 3: NFLX FY2025 · 13. Segment and Geographic Information",
+          "sentence": "Operating margin: The segment note reports 29.5%3 for 2025, versus 26.7%3 in 2024. My check using the reported operating income of 13,326,6032 thousand and revenues of $45,183,0363 thousand gives 29.49%, which matches.",
+          "loadMs": 15476,
+          "text": "Evidence\nSource 3 of 4\n\nNetflix Inc.\n\nForm 10-K · FY2025 · period ended Dec 31, 2025\n\nItem 8. Financial Statements and Supplementary Data › 13. Segment and Geographic Information\n\nOpen the filing on SEC.gov\n(0001065280-26-000034)\n\t\t\tYear Ended December 31,\n\t2025\t2024\t2023\n(in thousands)\t\t\t\nPension benefits\t$92,643\t$89,707\t$57,285\nHealth benefits\t127,671\t134,079\t85,157\nTotal contributions\t$220,314\t$223,786\t$142,442\n\nThe Company operates as one operating segment. The Company's chief operating decision maker (“CODM”) is its co-chief executive officers, who review financial information presented on a consolidated basis. The CODM uses consolidated operating margin and net income to assess financial performance and allocate resources. These financial metrics are used by the CODM to make key operating decisions, such as the determination of the rate at which the Company seeks to grow global operating margin and the allocation of budget between cost of revenues, sales and marketing, technology and development, and general and administrative expenses.\n\nThe following table presents selected financial information with respect to the Company's single operating segment for the years ended December 31, 2025, 2024 and 2023:\n\n“Segment and Geographic Information · in thousands | | | | Year Ended December 31, | |---|---|---|---| | | 2025 | 2024 | 2023 | | (in thousands) | | | | | Revenues | $45,183,036 | $39,000,966 | $33,723,297 | | Less: | | | | | Content amortization | 16,422,166 | 15,301,5",
+          "marks": [],
+          "links": [
+            "https://www.sec.gov/Archives/edgar/data/1065280/000106528026000034/nflx-20251231.htm"
+          ],
+          "xbrl": false,
+          "linkStatus": {
+            "https://www.sec.gov/Archives/edgar/data/1065280/000106528026000034/nflx-20251231.htm": 200
+          }
+        },
+        {
+          "label": "Source 3: NFLX FY2025 · 13. Segment and Geographic Information",
+          "sentence": "Operating margin: The segment note reports 29.5%3 for 2025, versus 26.7%3 in 2024. My check using the reported operating income of 13,326,6032 thousand and revenues of $45,183,0363 thousand gives 29.49%, which matches.",
+          "loadMs": 1,
+          "text": "Evidence\nSource 3 of 4\n\nNetflix Inc.\n\nForm 10-K · FY2025 · period ended Dec 31, 2025\n\nItem 8. Financial Statements and Supplementary Data › 13. Segment and Geographic Information\n\nOpen the filing on SEC.gov\n(0001065280-26-000034)\n\t\t\tYear Ended December 31,\n\t2025\t2024\t2023\n(in thousands)\t\t\t\nPension benefits\t$92,643\t$89,707\t$57,285\nHealth benefits\t127,671\t134,079\t85,157\nTotal contributions\t$220,314\t$223,786\t$142,442\n\nThe Company operates as one operating segment. The Company's chief operating decision maker (“CODM”) is its co-chief executive officers, who review financial information presented on a consolidated basis. The CODM uses consolidated operating margin and net income to assess financial performance and allocate resources. These financial metrics are used by the CODM to make key operating decisions, such as the determination of the rate at which the Company seeks to grow global operating margin and the allocation of budget between cost of revenues, sales and marketing, technology and development, and general and administrative expenses.\n\nThe following table presents selected financial information with respect to the Company's single operating segment for the years ended December 31, 2025, 2024 and 2023:\n\n“Segment and Geographic Information · in thousands | | | | Year Ended December 31, | |---|---|---|---| | | 2025 | 2024 | 2023 | | (in thousands) | | | | | Revenues | $45,183,036 | $39,000,966 | $33,723,297 | | Less: | | | | | Content amortization | 16,422,166 | 15,301,5",
+          "marks": [],
+          "links": [
+            "https://www.sec.gov/Archives/edgar/data/1065280/000106528026000034/nflx-20251231.htm"
+          ],
+          "xbrl": false,
+          "linkStatus": {
+            "https://www.sec.gov/Archives/edgar/data/1065280/000106528026000034/nflx-20251231.htm": 200
+          }
+        },
+        {
+          "label": "Source 2: NFLX FY2025 · CONSOLIDATED STATEMENTS OF OPERATIONS",
+          "sentence": "Operating margin: The segment note reports 29.5%3 for 2025, versus 26.7%3 in 2024. My check using the reported operating income of 13,326,6032 thousand and revenues of $45,183,0363 thousand gives 29.49%, which matches.",
+          "loadMs": 1,
+          "text": "Evidence\nSource 2 of 4\n\nNetflix Inc.\n\nForm 10-K · FY2025 · period ended Dec 31, 2025\n\nItem 8. Financial Statements and Supplementary Data › CONSOLIDATED STATEMENTS OF OPERATIONS\n\nOpen the filing on SEC.gov\n(0001065280-26-000034)\n\nWe have served as the Company's auditor since 2012.\n\n(in thousands, except per share data)\n\n“Financial Statements and Supplementary Data · CONSOLIDATED STATEMENTS OF OPERATIONS · in thousands | | | | Year ended December 31, | |---|---|---|---| | | 2025 | 2024 | 2023 | | Revenues | $45,183,036 | $39,000,966 | $33,723,297 | | Cost of revenues | 23,275,329 | 21,038,464 | 19,715,368 | | Sales and marketing | 3,301,306 | 2,917,554 | 2,657,883 | | Technology and development | 3,391,390 | 2,925,295 | 2,675,758 | | General and administrative | 1,888,408 | 1,702,039 | 1,720,285 | | Operating income | 13,326,603 | 10,417,614 | 6,954,003 | | Other income (expense): | | | | | Interest expense | (776,510) | (718,733) | (699,826) | | Interest and other income (expense) | 172,459 | 266,776 | (48,772) | | Income before income taxes | 12,722,552 | 9,965,657 | 6,205,405 | | Provision for income taxes | (1,741,351) | (1,254,026) | (797,415) | | Net income | $10,981,201 | $8,711,631 | $5,407,990 | | Earnings per share: | | | | | Basic | $2.58 | $2.03 | $1.22 | | Diluted | $2.53 | $1.98 | $1.20 | | Weighted-average shares of common stock outstanding: | | | | | Basic | 4,249,512 | 4,295,191 | 4,415,712 | | Diluted | 4,343,863 | 4,392,608 | 4,494,966 |”\n\t\t\tYear ended Decem",
+          "marks": [],
+          "links": [
+            "https://www.sec.gov/Archives/edgar/data/1065280/000106528026000034/nflx-20251231.htm"
+          ],
+          "xbrl": false,
+          "linkStatus": {
+            "https://www.sec.gov/Archives/edgar/data/1065280/000106528026000034/nflx-20251231.htm": 200
+          }
+        },
+        {
+          "label": "Source 3: NFLX FY2025 · 13. Segment and Geographic Information",
+          "sentence": "Operating margin: The segment note reports 29.5%3 for 2025, versus 26.7%3 in 2024. My check using the reported operating income of 13,326,6032 thousand and revenues of $45,183,0363 thousand gives 29.49%, which matches.",
+          "loadMs": 1,
+          "text": "Evidence\nSource 3 of 4\n\nNetflix Inc.\n\nForm 10-K · FY2025 · period ended Dec 31, 2025\n\nItem 8. Financial Statements and Supplementary Data › 13. Segment and Geographic Information\n\nOpen the filing on SEC.gov\n(0001065280-26-000034)\n\t\t\tYear Ended December 31,\n\t2025\t2024\t2023\n(in thousands)\t\t\t\nPension benefits\t$92,643\t$89,707\t$57,285\nHealth benefits\t127,671\t134,079\t85,157\nTotal contributions\t$220,314\t$223,786\t$142,442\n\nThe Company operates as one operating segment. The Company's chief operating decision maker (“CODM”) is its co-chief executive officers, who review financial information presented on a consolidated basis. The CODM uses consolidated operating margin and net income to assess financial performance and allocate resources. These financial metrics are used by the CODM to make key operating decisions, such as the determination of the rate at which the Company seeks to grow global operating margin and the allocation of budget between cost of revenues, sales and marketing, technology and development, and general and administrative expenses.\n\nThe following table presents selected financial information with respect to the Company's single operating segment for the years ended December 31, 2025, 2024 and 2023:\n\n“Segment and Geographic Information · in thousands | | | | Year Ended December 31, | |---|---|---|---| | | 2025 | 2024 | 2023 | | (in thousands) | | | | | Revenues | $45,183,036 | $39,000,966 | $33,723,297 | | Less: | | | | | Content amortization | 16,422,166 | 15,301,5",
+          "marks": [],
+          "links": [
+            "https://www.sec.gov/Archives/edgar/data/1065280/000106528026000034/nflx-20251231.htm"
+          ],
+          "xbrl": false,
+          "linkStatus": {
+            "https://www.sec.gov/Archives/edgar/data/1065280/000106528026000034/nflx-20251231.htm": 200
+          }
+        },
+        {
+          "label": "Source 4: NFLX FY2025 · Item 7. Management's Discussion and Analysis",
+          "sentence": "Drivers: Operating margin for the year ended December 31, 2025 increased by approximately three percentage points as compared to the prior comparative period, primarily driven by the growth in revenues outpacing the growth in cost of revenues, sales and marketing, and general and administrative expenses.4",
+          "loadMs": 25,
+          "text": "Evidence\nSource 4 of 4\n\nNetflix Inc.\n\nForm 10-K · FY2025 · period ended Dec 31, 2025\n\nItem 7. Management's Discussion and Analysis\n\nOpen the filing on SEC.gov\n(0001065280-26-000034)\n\nThe following represents our consolidated performance highlights(1):\n\n\t\t\t\tYear Ended December 31,\tChange\n\t\t2025\t2024\t2023\t2025 vs. 2024\n(in thousands, except percentages)\t\t\t\t\t\nFinancial Results:\t\t\t\t\t\nStreaming revenues\t$45,183,036\t$39,000,966\t$33,640,458\t$6,182,070\t16%\nDVD revenues(2)\t$—\t$—\t$82,839\t$—\t—%\nTotal revenues\t$45,183,036\t$39,000,966\t$33,723,297\t$6,182,070\t16%\nConstant currency change in revenues(3)\t17%\t\t\t\t\nOperating income\t$13,326,603\t$10,417,614\t$6,954,003\t$2,908,989\t28%\nOperating margin\t29.5%\t26.7%\t20.6%\t2.8%\t\nNet income\t$10,981,201\t$8,711,631\t$5,407,990\t$2,269,570\t26%\n\n(1) During the year ended December 31, 2025, we discontinued the reporting of membership numbers, including average paying memberships and average monthly revenue per paying membership, focusing instead on revenue and operating margin as the primary financial metrics that we believe best represent our business performance.\n\n(2) We discontinued our DVD-by-mail service in the year ended December 31, 2023. The discontinuance of our DVD business had an immaterial impact on our operations and financial results.\n\n(3) See the “Non-GAAP Constant Currency Information” section below for additional details on our use of constant currency revenue.\n\nOperating margin for the year ended December 31, 2025 increased by approximately th",
+          "marks": [
+            "Operating margin for the year ended December 31, 2025 increased by approximately three percentage points as compared to the prior comparative period, primarily driven by the growth in revenues outpaci"
+          ],
+          "links": [
+            "https://www.sec.gov/Archives/edgar/data/1065280/000106528026000034/nflx-20251231.htm"
+          ],
+          "xbrl": false,
+          "linkStatus": {
+            "https://www.sec.gov/Archives/edgar/data/1065280/000106528026000034/nflx-20251231.htm": 200
+          }
+        }
+      ],
+      "panelClosedByEscape": true,
+      "badge": "14/14 figures verified",
+      "figures": [
+        [
+          "$10,981 million",
+          "In source",
+          "Source [1]"
+        ],
+        [
+          "$10.98 billion",
+          "In source",
+          "Source [1]"
+        ],
+        [
+          "29.5%",
+          "In source",
+          "Source [3]"
+        ],
+        [
+          "$10,981,201",
+          "In source",
+          ""
+        ],
+        [
+          "$8,711,631",
+          "In source",
+          ""
+        ],
+        [
+          "29.5%",
+          "In source",
+          "Source [3]"
+        ],
+        [
+          "26.7%",
+          "In source",
+          "Source [3]"
+        ],
+        [
+          "13,326,603",
+          "In source",
+          "Source [3]"
+        ],
+        [
+          "$45,183,036",
+          "In source",
+          "Source [3]"
+        ],
+        [
+          "29.49%",
+          "Calculated",
+          "Calculation 1"
+        ],
+        [
+          "$19.83",
+          "In source",
+          "Source [1]"
+        ],
+        [
+          "439 million",
+          "In source",
+          "Source [1]"
+        ],
+        [
+          "$1.98",
+          "In source",
+          "Source [2]"
+        ],
+        [
+          "4,392.6 million",
+          "In source",
+          "Source [2]"
+        ]
+      ],
+      "computations": [
+        "percentage = 29.49%\n\nFY2025 operating income ($ thousands, 10-K segment note) · FY2025 revenues ($ thousands, 10-K segment note)"
+      ],
+      "verifShot": "docs/qa/phase-e/shots/e2d-q1-verification.png",
+      "q": "What was Netflix's net income and operating margin in its latest fiscal year?",
+      "ms": 11431,
+      "sessionId": "ffa6777c-56ea-4395-a87c-4368671a257a",
+      "turn": {
+        "turn_id": 148,
+        "turn_number": 1,
+        "raw_question": "What was Netflix's net income and operating margin in its latest fiscal year?",
+        "resolved_question": "What was Netflix's net income and operating margin in its latest fiscal year?",
+        "route": "calculate",
+        "companies": [
+          "NFLX"
+        ],
+        "final_answer": "In FY2025 (fiscal year ended December 31, 2025), Netflix reported net income of $10,981 million[1] ($10.98 billion) and an operating margin of 29.5%.\n\n- **Net income:** The 10-K shows $10,981,201[2] thousand for 2025, up from $8,711,631[2] thousand in 2024.\n- **Operating margin:** The segment note reports 29.5%[3] for 2025, versus 26.7%[3] in 2024. My check using the reported operating income of 13,326,603[2] thousand and revenues of $45,183,036[3] thousand gives 29.49%, which matches.\n- **Drivers:** Operating margin for the year ended December 31, 2025 increased by approximately three percentage points as compared to the prior comparative period, primarily driven by the growth in revenues outpacing the growth in cost of revenues, sales and marketing, and general and administrative expenses.[4]\n\nNote: the XBRL summary table lists FY2024 diluted EPS as $19.83 and diluted shares as 439 million. These conflict with the 10-K income statement, which reports FY2024 diluted EPS of $1.98 and about 4,392.6 million diluted shares. I did not rely on those XBRL FY2024 figures here.",
+        "error_message": null,
+        "details": {
+          "answer_source": "generated",
+          "citations": [
+            {
+              "n": 1,
+              "chunk_id": "xbrl-NFLX-2024-2025",
+              "company": "Netflix Inc.",
+              "ticker": "NFLX",
+              "fiscal_year": 2025,
+              "section_name": "SEC XBRL financial data",
+              "table_name": "Financial data (XBRL)",
+              "chunk_type": "xbrl",
+              "source_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=NFLX&type=10-K",
+              "period_end": "2025-12-31",
+              "quotes": [
+                "Netflix Inc. (NFLX) · SEC XBRL financial data · as reported in 10-K filings\n| Metric | FY2024 (ended 2024-12-31) | FY2025 (ended 2025-12-31) |\n|---|---|---|\n| Revenue | $39,001 million | $45,183 million |\n| Cost of revenue | $21,038 million | $23,275 million |\n| Research and development | $2,925 million | $3,391 million |\n| Selling, general and administrative | $1,702 million | $1,888 million |\n| Operating income | $10,418 million | $13,327 million |\n| Net income | $8,712 million | $10,981 million |\n| Diluted EPS | $19.83 | $2.53 |\n| Operating cash flow | $7,361 million | $10,149 million |\n| Capital expenditures | $440 million | $688 million |\n| Total assets | $53,630 million | $55,597 million |\n| Total liabilities | $28,887 million | $28,982 million |\n| Stockholders' equity | $24,744 million | $26,615 million |\n| Cash and cash equivalents | $7,805 million | $9,034 million |\n| Long-term debt | $13,798 million | $13,464 million |\n| Diluted weighted-average shares | 439 million shares | 4,344 million shares |\n| Free cash flow (operating cash flow − capex) | $6,922 million | $9,461 million |"
+              ]
+            },
+            {
+              "n": 2,
+              "chunk_id": "0001065280-26-000034-0194",
+              "company": "Netflix Inc.",
+              "ticker": "NFLX",
+              "fiscal_year": 2025,
+              "section_name": "Item 8. Financial Statements and Supplementary Data",
+              "table_name": "CONSOLIDATED STATEMENTS OF OPERATIONS",
+              "chunk_type": "table",
+              "source_url": "https://www.sec.gov/Archives/edgar/data/1065280/000106528026000034/nflx-20251231.htm",
+              "period_end": "2025-12-31",
+              "quotes": [
+                "Financial Statements and Supplementary Data · CONSOLIDATED STATEMENTS OF OPERATIONS · in thousands\n|  |  |  | Year ended December 31, |\n|---|---|---|---|\n|  | 2025 | 2024 | 2023 |\n| Revenues | $45,183,036 | $39,000,966 | $33,723,297 |\n| Cost of revenues | 23,275,329 | 21,038,464 | 19,715,368 |\n| Sales and marketing | 3,301,306 | 2,917,554 | 2,657,883 |\n| Technology and development | 3,391,390 | 2,925,295 | 2,675,758 |\n| General and administrative | 1,888,408 | 1,702,039 | 1,720,285 |\n| Operating income | 13,326,603 | 10,417,614 | 6,954,003 |\n| Other income (expense): |  |  |  |\n| Interest expense | (776,510) | (718,733) | (699,826) |\n| Interest and other income (expense) | 172,459 | 266,776 | (48,772) |\n| Income before income taxes | 12,722,552 | 9,965,657 | 6,205,405 |\n| Provision for income taxes | (1,741,351) | (1,254,026) | (797,415) |\n| Net income | $10,981,201 | $8,711,631 | $5,407,990 |\n| Earnings per share: |  |  |  |\n| Basic | $2.58 | $2.03 | $1.22 |\n| Diluted | $2.53 | $1.98 | $1.20 |\n| Weighted-average shares of common stock outstanding: |  |  |  |\n| Basic | 4,249,512 | 4,295,191 | 4,415,712 |\n| Diluted | 4,343,863 | 4,392,608 | 4,494,966 |"
+              ]
+            },
+            {
+              "n": 3,
+              "chunk_id": "0001065280-26-000034-0346",
+              "company": "Netflix Inc.",
+              "ticker": "NFLX",
+              "fiscal_year": 2025,
+              "section_name": "Item 8. Financial Statements and Supplementary Data",
+              "table_name": "13. Segment and Geographic Information",
+              "chunk_type": "table",
+              "source_url": "https://www.sec.gov/Archives/edgar/data/1065280/000106528026000034/nflx-20251231.htm",
+              "period_end": "2025-12-31",
+              "quotes": [
+                "Segment and Geographic Information · in thousands\n|  |  |  | Year Ended December 31, |\n|---|---|---|---|\n|  | 2025 | 2024 | 2023 |\n| (in thousands) |  |  |  |\n| Revenues | $45,183,036 | $39,000,966 | $33,723,297 |\n| Less: |  |  |  |\n| Content amortization | 16,422,166 | 15,301,517 | 14,197,437 |\n| Other cost of revenues | 6,853,163 | 5,736,947 | 5,517,931 |\n| Sales and marketing | 3,301,306 | 2,917,554 | 2,657,883 |\n| Technology and development | 3,391,390 | 2,925,295 | 2,675,758 |\n| General and administrative | 1,888,408 | 1,702,039 | 1,720,285 |\n| Operating income | 13,326,603 | 10,417,614 | 6,954,003 |\n| Operating margin | 29.5% | 26.7% | 20.6% |\n| Other income (expense) |  |  |  |\n| Interest expense | (776,510) | (718,733) | (699,826) |\n| Interest and other income (expense)(1) | 172,459 | 266,776 | (48,772) |\n| Income before income taxes | 12,722,552 | 9,965,657 | 6,205,405 |\n| Provision for income taxes | (1,741,351) | (1,254,026) | (797,415) |\n| Net income | $10,981,201 | $8,711,631 | $5,407,990 |"
+              ]
+            },
+            {
+              "n": 4,
+              "chunk_id": "0001065280-26-000034-0102",
+              "company": "Netflix Inc.",
+              "ticker": "NFLX",
+              "fiscal_year": 2025,
+              "section_name": "Item 7. Management's Discussion and Analysis",
+              "table_name": "",
+              "chunk_type": "prose",
+              "source_url": "https://www.sec.gov/Archives/edgar/data/1065280/000106528026000034/nflx-20251231.htm",
+              "period_end": "2025-12-31",
+              "quotes": [
+                "Operating margin for the year ended December 31, 2025 increased by approximately three percentage points as compared to the prior comparative period, primarily driven by the growth in revenues outpacing the growth in cost of revenues, sales and marketing, and general and administrative expenses."
+              ]
+            }
+          ],
+          "computations": [
+            {
+              "operation": "percentage",
+              "inputs": [
+                {
+                  "label": "FY2025 operating income ($ thousands, 10-K segment note)",
+                  "value": 13326603,
+                  "source": "0001065280-26-000034-0346"
+                },
+                {
+                  "label": "FY2025 revenues ($ thousands, 10-K segment note)",
+                  "value": 45183036,
+                  "source": "0001065280-26-000034-0346"
+                }
+              ],
+              "result": 29.49,
+              "result_label": null,
+              "display": "percentage = 29.49%",
+              "inputs_verified": true
+            }
+          ],
+          "verification": {
+            "status": "verified",
+            "total": 14,
+            "verified": 13,
+            "computed": 1,
+            "unverified": 0,
+            "figures": [
+              {
+                "text": "$10,981 million",
+                "kind": "amount",
+                "value": 10981000000,
+                "status": "verified",
+                "source": "xbrl-NFLX-2024-2025"
+              },
+              {
+                "text": "$10.98 billion",
+                "kind": "amount",
+                "value": 10980000000,
+                "status": "verified",
+                "source": "xbrl-NFLX-2024-2025"
+              },
+              {
+                "text": "29.5%",
+                "kind": "percent",
+                "value": 29.5,
+                "status": "verified",
+                "source": "0001065280-26-000034-0346"
+              },
+              {
+                "text": "$10,981,201",
+                "kind": "amount",
+                "value": 10981201,
+                "status": "verified",
+                "source": "0001065280-26-000034-0196"
+              },
+              {
+                "text": "$8,711,631",
+                "kind": "amount",
+                "value": 8711631,
+                "status": "verified",
+                "source": "0001065280-26-000034-0196"
+              },
+              {
+                "text": "29.5%",
+                "kind": "percent",
+                "value": 29.5,
+                "status": "verified",
+                "source": "0001065280-26-000034-0346"
+              },
+              {
+                "text": "26.7%",
+                "kind": "percent",
+                "value": 26.7,
+                "status": "verified",
+                "source": "0001065280-26-000034-0346"
+              },
+              {
+                "text": "13,326,603",
+                "kind": "amount",
+                "value": 13326603,
+                "status": "verified",
+                "source": "0001065280-26-000034-0346"
+              },
+              {
+                "text": "$45,183,036",
+                "kind": "amount",
+                "value": 45183036,
+                "status": "verified",
+                "source": "0001065280-26-000034-0346"
+              },
+              {
+                "text": "29.49%",
+                "kind": "percent",
+                "value": 29.49,
+                "status": "computed",
+                "source": "compute:0"
+              },
+              {
+                "text": "$19.83",
+                "kind": "amount",
+                "value": 19.83,
+                "status": "verified",
+                "source": "xbrl-NFLX-2024-2025"
+              },
+              {
+                "text": "439 million",
+                "kind": "amount",
+                "value": 439000000,
+                "status": "verified",
+                "source": "xbrl-NFLX-2024-2025"
+              },
+              {
+                "text": "$1.98",
+                "kind": "amount",
+                "value": 1.98,
+                "status": "verified",
+                "source": "0001065280-26-000034-0194"
+              },
+              {
+                "text": "4,392.6 million",
+                "kind": "amount",
+                "value": 4392600000,
+                "status": "verified",
+                "source": "0001065280-26-000034-0194"
+              }
+            ]
+          },
+          "confidence": "high",
+          "chunk_sources": [
+            {
+              "chunk_id": "xbrl-NFLX-2024-2025",
+              "company": "Netflix Inc.",
+              "ticker": "NFLX",
+              "fiscal_year": 2025,
+              "section_name": "SEC XBRL financial data",
+              "item_number": "",
+              "chunk_type": "xbrl",
+              "table_name": "Financial data (XBRL)",
+              "rerank_score": null,
+              "source_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=NFLX&type=10-K",
+              "period_end": "2025-12-31",
+              "document_id": null
+            },
+            {
+              "chunk_id": "0001065280-26-000034-0102",
+              "company": "Netflix Inc.",
+              "ticker": "NFLX",
+              "fiscal_year": 2025,
+              "section_name": "Item 7. Management's Discussion and Analysis",
+              "item_number": "7",
+              "chunk_type": "prose",
+              "table_name": "",
+              "rerank_score": 3.4212870597839355,
+              "source_url": "https://www.sec.gov/Archives/edgar/data/1065280/000106528026000034/nflx-20251231.htm",
+              "period_end": "2025-12-31",
+              "document_id": 22
+            },
+            {
+              "chunk_id": "0001065280-26-000034-0346",
+              "company": "Netflix Inc.",
+              "ticker": "NFLX",
+              "fiscal_year": 2025,
+              "section_name": "Item 8. Financial Statements and Supplementary Data",
+              "item_number": "8",
+              "chunk_type": "table",
+              "table_name": "13. Segment and Geographic Information",
+              "rerank_score": 3.2547779083251953,
+              "source_url": "https://www.sec.gov/Archives/edgar/data/1065280/000106528026000034/nflx-20251231.htm",
+              "period_end": "2025-12-31",
+              "document_id": 22
+            },
+            {
+              "chunk_id": "0001065280-26-000034-0194",
+              "company": "Netflix Inc.",
+              "ticker": "NFLX",
+              "fiscal_year": 2025,
+              "section_name": "Item 8. Financial Statements and Supplementary Data",
+              "item_number": "8",
+              "chunk_type": "table",
+              "table_name": "CONSOLIDATED STATEMENTS OF OPERATIONS",
+              "rerank_score": 1.7411303520202637,
+              "source_url": "https://www.sec.gov/Archives/edgar/data/1065280/000106528026000034/nflx-20251231.htm",
+              "period_end": "2025-12-31",
+              "document_id": 22
+            },
+            {
+              "chunk_id": "0001065280-26-000034-0345",
+              "company": "Netflix Inc.",
+              "ticker": "NFLX",
+              "fiscal_year": 2025,
+              "section_name": "Item 8. Financial Statements and Supplementary Data",
+              "item_number": "8",
+              "chunk_type": "prose",
+              "table_name": "",
+              "rerank_score": 2.6369738578796387,
+              "source_url": "https://www.sec.gov/Archives/edgar/data/1065280/000106528026000034/nflx-20251231.htm",
+              "period_end": "2025-12-31",
+              "document_id": 22
+            },
+            {
+              "chunk_id": "0001065280-26-000034-0196",
+              "company": "Netflix Inc.",
+              "ticker": "NFLX",
+              "fiscal_year": 2025,
+              "section_name": "Item 8. Financial Statements and Supplementary Data",
+              "item_number": "8",
+              "chunk_type": "table",
+              "table_name": "CONSOLIDATED STATEMENTS OF COMPREHENSIVE INCOME",
+              "rerank_score": 0.003944791853427887,
+              "source_url": "https://www.sec.gov/Archives/edgar/data/1065280/000106528026000034/nflx-20251231.htm",
+              "period_end": "2025-12-31",
+              "document_id": 22
+            },
+            {
+              "chunk_id": "0001065280-26-000034-0198",
+              "company": "Netflix Inc.",
+              "ticker": "NFLX",
+              "fiscal_year": 2025,
+              "section_name": "Item 8. Financial Statements and Supplementary Data",
+              "item_number": "8",
+              "chunk_type": "table",
+              "table_name": "CONSOLIDATED STATEMENTS OF CASH FLOWS",
+              "rerank_score": 1.512373924255371,
+              "source_url": "https://www.sec.gov/Archives/edgar/data/1065280/000106528026000034/nflx-20251231.htm",
+              "period_end": "2025-12-31",
+              "document_id": 22
+            },
+            {
+              "chunk_id": "0001065280-26-000034-0318",
+              "company": "Netflix Inc.",
+              "ticker": "NFLX",
+              "fiscal_year": 2025,
+              "section_name": "Item 8. Financial Statements and Supplementary Data",
+              "item_number": "8",
+              "chunk_type": "table",
+              "table_name": "Accumulated Other Comprehensive Income (Loss)",
+              "rerank_score": -2.89841628074646,
+              "source_url": "https://www.sec.gov/Archives/edgar/data/1065280/000106528026000034/nflx-20251231.htm",
+              "period_end": "2025-12-31",
+              "document_id": 22
+            },
+            {
+              "chunk_id": "0001065280-26-000034-0333",
+              "company": "Netflix Inc.",
+              "ticker": "NFLX",
+              "fiscal_year": 2025,
+              "section_name": "Item 8. Financial Statements and Supplementary Data",
+              "item_number": "8",
+              "chunk_type": "table",
+              "table_name": "11. Income Taxes",
+              "rerank_score": -0.3344055414199829,
+              "source_url": "https://www.sec.gov/Archives/edgar/data/1065280/000106528026000034/nflx-20251231.htm",
+              "period_end": "2025-12-31",
+              "document_id": 22
+            }
+          ],
+          "cache_hit": false,
+          "replayed": false,
+          "chart": null,
+          "suggested_tickers": [],
+          "usage": {
+            "llm_calls": 3,
+            "input_tokens": 19977,
+            "output_tokens": 1403,
+            "cost_usd": 0.002699,
+            "llm_latency_ms": 8712,
+            "latency_ms": 10360,
+            "by_node": [
+              {
+                "node": "plan",
+                "effort": "low",
+                "latency_ms": 2017,
+                "input_tokens": 2014,
+                "output_tokens": 265
+              },
+              {
+                "node": "answer",
+                "effort": "medium",
+                "latency_ms": 3642,
+                "input_tokens": 8710,
+                "output_tokens": 529
+              },
+              {
+                "node": "answer",
+                "effort": "medium",
+                "latency_ms": 3053,
+                "input_tokens": 9253,
+                "output_tokens": 609
+              }
+            ]
+          }
+        },
+        "created_at": "2026-12-05T01:16:02.533383+05:30"
+      }
+    }
+  ],
+  "consoleLog": []
+}

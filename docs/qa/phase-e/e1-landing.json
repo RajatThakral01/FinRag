@@ -1,0 +1,65 @@
+{
+  "out": {
+    "chr": {
+      "loadMs": 8840,
+      "h1": "Answers from SEC filings\nyou can verify.",
+      "overflowX": 0,
+      "shot": "docs/qa/phase-e/shots/e1-landing-chr.png",
+      "text": "FinRAG\nHow it works\nFeatures\nResults\nOpen app\n\nEvery figure checked against the source\n\nAnswers from SEC filings\nyou can verify.\n\nAsk about any public company’s revenue, margins, cash flow, risks or strategy. FinRAG reads the 10-K, cites the exact passage, does the math in code, and tells you which numbers it checked.\n\nTry it: “Apple’s gross margin, 2023 vs 2024”\nAsk your own question\n\n9\n\ncompanies indexed\n\n27\n\nannual reports\n\n11,232\n\nsearchable passages\n\n2,237\n\nXBRL data points\n\nHow an answer is made\n\nThe same five stages stream live in the app while you wait — nothing is hidden.\n\n01\nPlan\n\nClaude reads the question: which companies, which fiscal years, what kind of answer.\n\n02\nRetrieve\n\nVector and full-text search over the right 10-Ks, fused and re-ranked.\n\n03\nAdd the facts\n\nExact figures from the company’s XBRL filings join the evidence.\n\n04\nAnswer with citations\n\nEvery claim cites the passage it came from, down to the quoted span.\n\n05\nVerify\n\nCode checks every figure against the sources. Unsupported numbers never ship.\n\nBuilt for answers you can put in a memo\nVerified, not just cited\n\nA badge on every answer shows how many figures were found in the sources — and which one, if any, wasn’t.\n\nClick through to the line\n\nCitations open the filing passage with the quoted text highlighted, plus a link to the 10-K on SEC.gov.\n\nMath done in code\n\nGrowth rates, margins and ratios are computed by a calculator tool, never estimated by the model.\n\nAny SEC company\n\nType a ticker: its last annual reports and XBRL financials are indexed in about a minute per filing.\n\nYour own documents\n\nUpload reports, transcripts or notes and ask across them and the filings in one thread.\n\nAPI included\n\nEverything in the app is a documented REST API with streaming, API keys and typed clients.\n\nMeasured, not claimed\n\nResults on a golden set of questions with known answers, generated from the latest evaluation run (2026-12-04), not typed in by hand.\n\n50/50\n\nGolden questions where the evidence needed reached the model\n\nHybrid search + XBRL facts, recall@8 on the retrieval cases\n\n90%\n\nRetrieval recall@8 on filing text alone\n\nVector + full-text search fused with RRF, cross-encoder vote\n\n100%\n\nFigures checked before you see them\n\nUnsupported numbers are repaired once, then the answer is withheld\n\n297\n\nAutomated tests\n\nParsing, retrieval, pipeline, API, security, UI logic and end-to-end flows\n\nBuilt with\n\nEach part chosen for a reason you can defend to a client.\n\nAI\nClaude Haiku 5.5 via the Anthropic API — structured planning, native citations, a calculator tool\nfast and inexpensive enough for a public demo; citations come from the API, not from prompt tricks\nRetrieval\npgvector HNSW + Postgres full-text, reciprocal-rank fusion, a local cross-encoder reranker\nexact terms (“diluted EPS”) and meaning both matter in filings; reranking runs on the server for free\nData\nSEC EDGAR 10-K HTML parsed to sections and tables, XBRL company facts, a Postgres job queue\nthe source of truth, structured; one database to host, back up and migrate\nProduct\nFastAPI with Server-Sent Events, React 19, TypeScript, Tailwind, TanStack Query, Recharts\nthe pipeline streams its stages live; the UI is typed end to end from the OpenAPI schema\nOperations\nOne Docker image, GitHub Actions with end-to-end and nightly answer-quality gates, alerts, backups\ndeployable by one person and safe to leave running in public with a spending cap\nAsk your first question\n\nNo sign-up needed. Create a free account later to keep your work.\n\nOpen FinRAG\nFinRAG\n\nFiling text and financial data come from the U.S. Securities and Exchange Commission’s EDGAR system and are public. FinRAG is a research tool, not investment advice.\n\nPRODUCT\n\nOpen the app\nCompanies\nAPI reference\n\nLEGAL\n\nPrivacy\nTerms & disclaimer\nData: SEC EDGAR\n© 2026 FinRAG",
+      "links": [
+        "/",
+        "#how",
+        "#features",
+        "#results",
+        "/app",
+        "/app/companies",
+        "http://localhost:8000/docs",
+        "/privacy",
+        "/terms",
+        "https://www.sec.gov/edgar"
+      ],
+      "linkStatus": {
+        "/": "ok: FinRAG — verified answers from SEC filings",
+        "/app": "ok: FinRAG — verified answers from SEC filings",
+        "/app/companies": "ok: FinRAG — verified answers from SEC filings",
+        "http://localhost:8000/docs": 200,
+        "/privacy": "ok: Privacy — FinRAG",
+        "/terms": "ok: Terms & disclaimer — FinRAG",
+        "https://www.sec.gov/edgar": 200
+      },
+      "tabs": [],
+      "showcase": [],
+      "theme": {
+        "before": "",
+        "after": "dark",
+        "afterReload": "dark"
+      },
+      "darkShot": "docs/qa/phase-e/shots/e1-landing-chr-toggled.png",
+      "appText": "Every figure checked against the source\n\nAnswers from SEC filings\nyou can verify.\n\nAsk about any public company’s revenue, margins, cash flow, risks or strategy. FinRAG reads the 10-K, cites the exact passage, does the math in code, and tells you which numbers it checked.\n\nTry it: “Apple’s gross margin, 2023 vs 2024”\nAsk your own question\n\n9\n\ncompanies indexed\n\n27\n\nannual reports\n\n11,232\n\nsearchable passages\n\n2,237\n\nXBRL data points\n\nHow an answer is made\n\nThe same five stages stream live in the app while you wait — nothing is hidden.\n\n01\nPlan\n\nClaude reads the question: which companies, which fiscal years, what kind of answer.\n\n02\nRetrieve\n\nVector and full-text search over the right 10-Ks, fused and re-ranked.\n\n03\nAdd the facts\n\nExact figures from the company’s XBRL filings join the evidence.\n\n04\nAnswer with citations\n\nEvery claim cites the passage it came from, down to the quoted span.\n\n05\nVerify\n\nCode checks every figure against the sources. Unsupported numbers never ship.\n\nBuilt for answers you can put in a memo\nVerified, not just cited\n\nA badge on every answer shows how many figures were found in the sources — and which one, if any, wasn’t.\n\nClick through to the line\n\nCitations open the filing passage with the quoted text highlighted, plus a link to the 10-K on SEC.gov.\n\nMath done in code\n\nGrowth rates, margins and ratios are computed by a calculator tool, never estimated by the model.\n\nAny SEC company\n\nType a ticker: its last annual reports and XBRL financials are indexed in about a minute per filing.\n\nYour own documents\n\nUpload reports, transcripts or notes and ask across them and the filings in one thread.\n\nAPI included\n\nEverything in the app is a documented REST API with streaming, API keys and typed clients.\n\nMeasured, not claimed\n\nResults on a golden set of questions with known answers, generated from the latest evaluation run (2026-12-04), not typed in by hand.\n\n50/50\n\nGolden questions where the evidence needed reached the model\n\nHybrid search + XBRL fac",
+      "appShot": "docs/qa/phase-e/shots/e1-app-home-chr.png"
+    },
+    "wk": {
+      "loadMs": 1309,
+      "h1": "Answers from SEC filings\nyou can verify.",
+      "overflowX": 0,
+      "shot": "docs/qa/phase-e/shots/e1-landing-wk.png"
+    },
+    "pixel7": {
+      "loadMs": 1175,
+      "h1": "Answers from SEC filings\nyou can verify.",
+      "overflowX": 0,
+      "shot": "docs/qa/phase-e/shots/e1-landing-pixel7.png",
+      "appOverflowX": 0,
+      "appShot": "docs/qa/phase-e/shots/e1-app-home-pixel7.png"
+    },
+    "iphone13": {
+      "loadMs": 7818,
+      "h1": "Answers from SEC filings\nyou can verify.",
+      "overflowX": 0,
+      "shot": "docs/qa/phase-e/shots/e1-landing-iphone13.png",
+      "appOverflowX": 0,
+      "appShot": "docs/qa/phase-e/shots/e1-app-home-iphone13.png"
+    }
+  },
+  "consoleLog": []
+}

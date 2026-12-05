@@ -2,14 +2,31 @@
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
-    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>FinRAG — Financial Statement Intelligence Terminal</title>
-
-    <!-- Google Fonts: Newsreader (Display Serif), Inter (Sans Body), JetBrains Mono (Tabular Numerals) -->
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Newsreader:ital,opsz,wght@0,6..72,500;0,6..72,600;1,6..72,400&display=swap" rel="stylesheet">
+    <meta name="description" content="FinRAG answers questions about public companies from their SEC filings — every figure cited to the exact passage and checked against the source." />
+    <meta name="theme-color" content="#0B0D12" />
+    <title>FinRAG — verified answers from SEC filings</title>
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="FinRAG" />
+    <meta property="og:title" content="FinRAG — answers from SEC filings you can verify" />
+    <meta property="og:description" content="Ask about any public company. Every answer cites the exact 10-K passage, and every figure is checked against the source." />
+    <meta property="og:image" content="/og.png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="FinRAG — answers from SEC filings you can verify" />
+    <meta name="twitter:image" content="/og.png" />
+    <script>
+      // apply the saved theme before first paint (no flash)
+      (function () {
+        try {
+          var t = localStorage.getItem('finrag-theme');
+          var dark = t ? t === 'dark' : window.matchMedia('(prefers-color-scheme: dark)').matches;
+          document.documentElement.classList.toggle('dark', dark);
+        } catch (e) {}
+      })();
+    </script>
   </head>
   <body>
     <div id="root"></div>

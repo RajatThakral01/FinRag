@@ -1,0 +1,10 @@
+{
+  "_comment": "CI eval gate (evals workflow). Start conservative; tighten after the first measured runs.",
+  "min_accuracy": 0.8,
+  "min_fully_verified": 0.85,
+  "min_with_citations": 0.9,
+  "max_errors": 0,
+  "max_false_refusals": 1,
+  "max_cost_per_query_usd": 0.02,
+  "max_latency_p95_ms": 45000
+}

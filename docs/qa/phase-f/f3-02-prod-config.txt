@@ -1,0 +1,21 @@
+prod, SECRET_KEY unset =>     raise ConfigError("Refusing to start:
+  - " + "
+  - ".join(r.errors)) app.core.checks.ConfigError: Refusing to start:   - SECRET_KEY is required in production (signs visitor cookies); generate one with: python -c "import secrets; print(secrets.token_hex(32))" 
+prod, SECRET_KEY=changeme =>     raise ConfigError("Refusing to start:
+  - " + "
+  - ".join(r.errors)) app.core.checks.ConfigError: Refusing to start:   - SECRET_KEY is too weak: use at least 32 random characters 
+prod, 31-char key =>     raise ConfigError("Refusing to start:
+  - " + "
+  - ".join(r.errors)) app.core.checks.ConfigError: Refusing to start:   - SECRET_KEY is too weak: use at least 32 random characters 
+prod, 32 x 'a' (long but zero entropy) => {"ts": "2026-12-05T02:38:43+0530", "level": "WARNING", "logger": "app.core.checks", "request_id": "-", "msg": "config: CORS_ORIGINS still allows http://localhost:3000, http://127.0.0.1:3000; the bundled web app is served from the API's own origin, so CORS is only needed for other front ends"} 
+prod, 'please-change-me-please-change-me' (34 chars) => {"ts": "2026-12-05T02:38:49+0530", "level": "WARNING", "logger": "app.core.checks", "request_id": "-", "msg": "config: CORS_ORIGINS still allows http://localhost:3000, http://127.0.0.1:3000; the bundled web app is served from the API's own origin, so CORS is only needed for other front ends"} 
+prod, good key, CORS_ORIGINS=[*] =>     raise ConfigError("Refusing to start:
+  - " + "
+  - ".join(r.errors)) app.core.checks.ConfigError: Refusing to start:   - CORS_ORIGINS must not be '*' (cookies are sent with credentials) 
+prod, good key, CORS_ORIGINS=[https://a.example,*] =>     raise ConfigError("Refusing to start:
+  - " + "
+  - ".join(r.errors)) app.core.checks.ConfigError: Refusing to start:   - CORS_ORIGINS must not be '*' (cookies are sent with credentials) 
+prod, good key, ENVIRONMENT=Production (capitalised) =>     raise ConfigError("Refusing to start:
+  - " + "
+  - ".join(r.errors)) app.core.checks.ConfigError: Refusing to start: 
+prod, good key => {"ts": "2026-12-05T02:39:16+0530", "level": "WARNING", "logger": "app.core.checks", "request_id": "-", "msg": "config: CORS_ORIGINS still allows http://localhost:3000, http://127.0.0.1:3000; the bundled web app is served from the API's own origin, so CORS is only needed for other front ends"} 

@@ -1,0 +1,567 @@
+{
+  "out": {
+    "root404": {
+      "text": "Page not found\n\nThe page you're looking for doesn't exist.\n\nGo to FinRAG",
+      "shot": "docs/qa/phase-e/shots/e6-root404.png"
+    },
+    "app404": {
+      "text": "Page not found\n\nThe page you're looking for doesn't exist.\n\nGo to FinRAG",
+      "shot": "docs/qa/phase-e/shots/e6-app404.png"
+    },
+    "thread404": {
+      "text": "FinRAG\nNew research\nSearch\n⌘K\nCompanies\nCompare\nLibrary\nOperations\n\nThreads\n\nQA upload pdf retry\n3m ago\nQA upload e5-inject\n4m ago\nQA upload e5-pdf\n4m ago\nQA upload e5-txt\n5m ago\nQA upload e5-txt\n6m ago\nWhat was Netflix's net income and operating margin\n13m ago\nHow did NVIDIA's revenue grow from fiscal 2023 to\n13m ago\nCompare Microsoft and Alphabet operating income in\n15m ago\nWhat was Apple's revenue in fiscal 2024?\n16m ago\nqa-phase-e-1-1796413849521@example.com\nAdmin\nThread not found\n\nIt may have been deleted, or it belongs to another account.\n\nStart a new thread",
+      "shot": "docs/qa/phase-e/shots/e6-thread404.png"
+    },
+    "threadGarbage": {
+      "text": "FinRAG\nNew research\nSearch\n⌘K\nCompanies\nCompare\nLibrary\nOperations\n\nThreads\n\nQA upload pdf retry\n3m ago\nQA upload e5-inject\n4m ago\nQA upload e5-pdf\n5m ago\nQA upload e5-txt\n5m ago\nQA upload e5-txt\n6m ago\nWhat was Netflix's net income and operating margin\n13m ago\nHow did NVIDIA's revenue grow from fiscal 2023 to\n13m ago\nCompare Microsoft and Alphabet operating income in\n15m ago\nWhat was Apple's revenue in fiscal 2024?\n16m ago\nqa-phase-e-1-1796413849521@example.com\nAdmin\nThread not found\n\nIt may have been deleted, or it belongs to another account.\n\nStart a new thread",
+      "shot": "docs/qa/phase-e/shots/e6-threadGarbage.png"
+    },
+    "share404": {
+      "text": "FinRAG\nShared research thread · read-only\nAsk your own question\nThis link doesn't work\n\nIt may have been revoked by its owner.",
+      "shot": "docs/qa/phase-e/shots/e6-share404.png"
+    },
+    "emptySendDisabled": true,
+    "longValueLength": 1124,
+    "longSendDisabled": false,
+    "longUiHint": "FinRAG\nNew research\nSearch\n⌘K\nCompanies\nCompare\nLibrary\nOperations\n\nThreads\n\nQA upload pdf retry\n3m ago\nQA upload e5-inject\n4m ago\nQA upload e5-pdf\n5m ago\nQA upload e5-txt\n5m ago\nQA upload e5-txt\n6m ago\nWhat was Netflix's net income and operating margin\n13m ago\nHow did NVIDIA's revenue grow from fiscal 2023 to\n13m ago\nCompare Microsoft and Alphabet operating income in\n15m ago\nWhat was Apple's revenue in fiscal 2024?\n16m ago\nqa-phase-e-1-1796413849521@example.com\nAdmin\nWhat do you want to know?\n\nAsk about revenue, margins, cash flow, risks or strategy. Every answer cites the exact passage in the 10-K, and every figure is checked against the source.\n\nEnter to send · Shift+Enter for a new line\n",
+    "longResult": {
+      "url": "http://localhost:3000/app/s/6c79b911-cd3c-435e-9499-1a55a68481f0",
+      "alert": [
+        "Something went wrong\n\nQuestions are limited to 1000 characters.\n\nTry again\nDismiss"
+      ],
+      "toasts": []
+    },
+    "longShot": "docs/qa/phase-e/shots/e6-overlength.png",
+    "mock_quota": {
+      "url": "http://localhost:3000/app/s/ade90016-630f-4cf3-8963-9b5ef2a9f7ad",
+      "alert": [
+        "You've reached today's limit\n\nYou've used today's 20 questions. Create a free account for a higher limit.\n\nCreate a free account\nDismiss"
+      ],
+      "shot": "docs/qa/phase-e/shots/e6-mock-quota.png"
+    },
+    "mock_budget": {
+      "url": "http://localhost:3000/app/s/2df7ab19-24e3-42b7-8144-7c033d4e3ba5",
+      "alert": [
+        "Today's usage budget is spent\n\nThe service has reached today's usage budget. New questions resume tomorrow; questions answered before can still be shown.\n\nTry again\nDismiss"
+      ],
+      "shot": "docs/qa/phase-e/shots/e6-mock-budget.png"
+    },
+    "mock_ratelimit": {
+      "url": "http://localhost:3000/app/s/7d691137-6723-4cfe-af44-1194263efb66",
+      "alert": [
+        "Slow down a little\n\nToo many questions — try again in 42s.\n\nTry again\nDismiss"
+      ],
+      "shot": "docs/qa/phase-e/shots/e6-mock-ratelimit.png"
+    },
+    "offlineAsk": {
+      "url": "http://localhost:3000/app",
+      "alert": [],
+      "toasts": [],
+      "shot": "docs/qa/phase-e/shots/e6-offline-ask.png"
+    },
+    "offlineCompanies": {
+      "url": "http://localhost:3000/app/companies",
+      "text": "",
+      "shot": "docs/qa/phase-e/shots/e6-offline-companies.png"
+    },
+    "offlineCompare": {
+      "text": "",
+      "shot": "docs/qa/phase-e/shots/e6-offline-compare.png"
+    },
+    "backOnline": {
+      "text": "",
+      "shot": "docs/qa/phase-e/shots/e6-back-online.png"
+    },
+    "apiDownCompany": {
+      "text": "FinRAG\nNew research\nSearch\n⌘K\nCompanies\nCompare\nLibrary\n\nThreads\n\nYour research threads will appear here.\n\nGuest\nSign in to keep your work\n\nCan't reach the FinRAG server. Check that the API is running.\n\nTry again",
+      "shot": "docs/qa/phase-e/shots/e6-apiDownCompany.png"
+    },
+    "apiDownThreadList": {
+      "text": "FinRAG\nNew research\nSearch\n⌘K\nCompanies\nCompare\nLibrary\n\nThreads\n\nYour research threads will appear here.\n\nGuest\nSign in to keep your work\nWhat do you want to know?\n\nAsk about revenue, margins, cash flow, risks or strategy. Every answer cites the exact passage in the 10-K, and every figure is checked against the source.\n\nEnter to send · Shift+Enter for a new line\n0 companies indexed\nAdd any SEC company or upload your own documents\nFigures verified against sources before you see them",
+      "shot": "docs/qa/phase-e/shots/e6-apiDownThreadList.png"
+    },
+    "apiDownSettings": {
+      "text": "FinRAG\nNew research\nSearch\n⌘K\nCompanies\nCompare\nLibrary\n\nThreads\n\nYour research threads will appear here.\n\nGuest\nSign in to keep your work\nSettings\nAccount\n\nYou're using FinRAG as a guest. Create a free account to keep your threads across devices, get a higher daily limit and use API keys.\n\nCreate account\nSign in\nEmail\nPassword\n\nAt least 8 characters.\n\nCreate account\nUsage today\n\nLimits reset at midnight UTC.\n\nAPI keys\n\nUse FinRAG from scripts and notebooks. Every endpoint in the web app is available over the API.\n\nCreate an account to use API keys.\n\nAppearance\nLight\nDark\nMatch system\nDelete my data\n\nPermanently delete this browser’s threads, answers and uploaded documents.\n\nThis can’t be un",
+      "shot": "docs/qa/phase-e/shots/e6-apiDownSettings.png"
+    },
+    "apiDownLanding": {
+      "text": "FinRAG\nHow it works\nFeatures\nResults\nOpen app\n\nEvery figure checked against the source\n\nAnswers from SEC filings\nyou can verify.\n\nAsk about any public company’s revenue, margins, cash flow, risks or strategy. FinRAG reads the 10-K, cites the exact passage, does the math in code, and tells you which numbers it checked.\n\nTry it: “Apple’s gross margin, 2023 vs 2024”\nAsk your own question\n\ncompanies indexed\n\nannual reports\n\nsearchable passages\n\nXBRL data points\n\nHow an answer is made\n\nThe same five stages stream live in the app while you wait — nothing is hidden.\n\n01\nPlan\n\nClaude reads the question: which companies, which fiscal years, what kind of answer.\n\n02\nRetrieve\n\nVector and full-text sear",
+      "shot": "docs/qa/phase-e/shots/e6-apiDownLanding.png"
+    },
+    "apiDownAsk": {
+      "url": "http://localhost:3000/app",
+      "alert": [
+        "Couldn't start a thread\n\nCan't reach the FinRAG server. Check that the API is running."
+      ],
+      "toasts": [],
+      "shot": "docs/qa/phase-e/shots/e6-apiDown-ask.png"
+    },
+    "slowCompany": {
+      "skeletons": 6,
+      "text": "FinRAG\nNew research\nSearch\n⌘K\nCompanies\nCompare\nLibrary\n\nThreads\n\nGuest\nSign in to keep your work",
+      "shot": "docs/qa/phase-e/shots/e6-slow-company.png"
+    },
+    "slowCompanyLoaded": {
+      "shot": "docs/qa/phase-e/shots/e6-slow-company-loaded.png",
+      "text": "FinRAG\nNew research\nSearch\n⌘K\nCompanies\nCompare\nLibrary\nOperations\n\nThreads\n\nUntitled thread\n1m ago\nUntitled thread\n1m ago\nUntitled thread\n1m ago\nUntitled thread\n2m ago\nQA upload pdf retry\n4m ago\nQA u"
+    },
+    "sessions": [
+      {
+        "id": "7d691137-6723-4cfe-af44-1194263efb66",
+        "title": null
+      },
+      {
+        "id": "2df7ab19-24e3-42b7-8144-7c033d4e3ba5",
+        "title": null
+      },
+      {
+        "id": "ade90016-630f-4cf3-8963-9b5ef2a9f7ad",
+        "title": null
+      },
+      {
+        "id": "6c79b911-cd3c-435e-9499-1a55a68481f0",
+        "title": null
+      },
+      {
+        "id": "c783521d-15f3-4135-b1f5-2fc1ccd3d860",
+        "title": "QA upload pdf retry"
+      },
+      {
+        "id": "30b3c772-cbb4-4e60-b8c7-3e1d1f55815f",
+        "title": "QA upload e5-inject"
+      },
+      {
+        "id": "30ac4f27-b230-4699-ad1b-b030bbba83f8",
+        "title": "QA upload e5-pdf"
+      },
+      {
+        "id": "192d3dd3-9336-437c-8e68-9ffd0d32fdcd",
+        "title": "QA upload e5-txt"
+      },
+      {
+        "id": "e5fd23c5-8b6a-4674-9281-0966f6cdcd51",
+        "title": "QA upload e5-txt"
+      },
+      {
+        "id": "ffa6777c-56ea-4395-a87c-4368671a257a",
+        "title": "What was Netflix's net income and operating margin"
+      },
+      {
+        "id": "e2463604-3f4c-425e-adf1-e4f4897d073b",
+        "title": "How did NVIDIA's revenue grow from fiscal 2023 to"
+      },
+      {
+        "id": "6c27ef0e-a80b-4605-85d1-61c8921e543f",
+        "title": "Compare Microsoft and Alphabet operating income in"
+      },
+      {
+        "id": "d171d10f-0213-471f-9eda-d6c17ca4003f",
+        "title": "What was Apple's revenue in fiscal 2024?"
+      }
+    ]
+  },
+  "consoleLog": [
+    {
+      "tag": "failures",
+      "url": "http://localhost:3000/app/s/00000000-0000-4000-8000-000000000000",
+      "type": "error",
+      "text": "Failed to load resource: the server responded with a status of 404 (Not Found)"
+    },
+    {
+      "tag": "failures",
+      "url": "http://localhost:3000/app/s/00000000-0000-4000-8000-000000000000",
+      "type": "error",
+      "text": "Failed to load resource: the server responded with a status of 404 (Not Found)"
+    },
+    {
+      "tag": "failures",
+      "url": "http://localhost:3000/app/s/not-a-uuid",
+      "type": "error",
+      "text": "Failed to load resource: the server responded with a status of 404 (Not Found)"
+    },
+    {
+      "tag": "failures",
+      "url": "http://localhost:3000/app/s/not-a-uuid",
+      "type": "error",
+      "text": "Failed to load resource: the server responded with a status of 404 (Not Found)"
+    },
+    {
+      "tag": "failures",
+      "url": "http://localhost:3000/shared/bogus-token",
+      "type": "error",
+      "text": "Failed to load resource: the server responded with a status of 404 (Not Found)"
+    },
+    {
+      "tag": "failures",
+      "url": "http://localhost:3000/app/s/6c79b911-cd3c-435e-9499-1a55a68481f0",
+      "type": "error",
+      "text": "Failed to load resource: the server responded with a status of 422 (Unprocessable Entity)"
+    },
+    {
+      "tag": "failures",
+      "url": "http://localhost:3000/app/s/ade90016-630f-4cf3-8963-9b5ef2a9f7ad",
+      "type": "error",
+      "text": "Failed to load resource: the server responded with a status of 429 (Too Many Requests)"
+    },
+    {
+      "tag": "failures",
+      "url": "http://localhost:3000/app/s/2df7ab19-24e3-42b7-8144-7c033d4e3ba5",
+      "type": "error",
+      "text": "Failed to load resource: the server responded with a status of 503 (Service Unavailable)"
+    },
+    {
+      "tag": "failures",
+      "url": "http://localhost:3000/app/s/7d691137-6723-4cfe-af44-1194263efb66",
+      "type": "error",
+      "text": "Failed to load resource: the server responded with a status of 429 (Too Many Requests)"
+    },
+    {
+      "tag": "failures",
+      "url": "http://localhost:3000/app/companies",
+      "type": "error",
+      "text": "Failed to load resource: net::ERR_INTERNET_DISCONNECTED"
+    },
+    {
+      "tag": "failures",
+      "url": "http://localhost:3000/app/companies",
+      "type": "pageerror",
+      "text": "TypeError: Failed to fetch dynamically imported module: http://localhost:3000/src/pages/Companies.tsx"
+    },
+    {
+      "tag": "failures",
+      "url": "http://localhost:3000/app/companies",
+      "type": "warning",
+      "text": "%s\n\n%s\n An error occurred in the <Offscreen> component. Consider adding an error boundary to your tree to customize error handling behavior.\nVisit https://react.dev/link/error-boundaries to learn more about error boundaries."
+    },
+    {
+      "tag": "failures",
+      "url": "http://localhost:3000/app/c/AAPL",
+      "type": "error",
+      "text": "Failed to load resource: net::ERR_CONNECTION_REFUSED"
+    },
+    {
+      "tag": "failures",
+      "url": "http://localhost:3000/app/c/AAPL",
+      "type": "error",
+      "text": "Failed to load resource: net::ERR_CONNECTION_REFUSED"
+    },
+    {
+      "tag": "failures",
+      "url": "http://localhost:3000/app/c/AAPL",
+      "type": "error",
+      "text": "Failed to load resource: net::ERR_CONNECTION_REFUSED"
+    },
+    {
+      "tag": "failures",
+      "url": "http://localhost:3000/app/c/AAPL",
+      "type": "error",
+      "text": "Failed to load resource: net::ERR_CONNECTION_REFUSED"
+    },
+    {
+      "tag": "failures",
+      "url": "http://localhost:3000/app/c/AAPL",
+      "type": "error",
+      "text": "Failed to load resource: net::ERR_CONNECTION_REFUSED"
+    },
+    {
+      "tag": "failures",
+      "url": "http://localhost:3000/app/c/AAPL",
+      "type": "error",
+      "text": "Failed to load resource: net::ERR_CONNECTION_REFUSED"
+    },
+    {
+      "tag": "failures",
+      "url": "http://localhost:3000/app/c/AAPL",
+      "type": "error",
+      "text": "Failed to load resource: net::ERR_CONNECTION_REFUSED"
+    },
+    {
+      "tag": "failures",
+      "url": "http://localhost:3000/app/c/AAPL",
+      "type": "error",
+      "text": "Failed to load resource: net::ERR_CONNECTION_REFUSED"
+    },
+    {
+      "tag": "failures",
+      "url": "http://localhost:3000/app/c/AAPL",
+      "type": "error",
+      "text": "Failed to load resource: net::ERR_CONNECTION_REFUSED"
+    },
+    {
+      "tag": "failures",
+      "url": "http://localhost:3000/app/c/AAPL",
+      "type": "error",
+      "text": "Failed to load resource: net::ERR_CONNECTION_REFUSED"
+    },
+    {
+      "tag": "failures",
+      "url": "http://localhost:3000/app/c/AAPL",
+      "type": "error",
+      "text": "Failed to load resource: net::ERR_CONNECTION_REFUSED"
+    },
+    {
+      "tag": "failures",
+      "url": "http://localhost:3000/app/c/AAPL",
+      "type": "error",
+      "text": "Failed to load resource: net::ERR_CONNECTION_REFUSED"
+    },
+    {
+      "tag": "failures",
+      "url": "http://localhost:3000/app",
+      "type": "error",
+      "text": "Failed to load resource: net::ERR_CONNECTION_REFUSED"
+    },
+    {
+      "tag": "failures",
+      "url": "http://localhost:3000/app",
+      "type": "error",
+      "text": "Failed to load resource: net::ERR_CONNECTION_REFUSED"
+    },
+    {
+      "tag": "failures",
+      "url": "http://localhost:3000/app",
+      "type": "error",
+      "text": "Failed to load resource: net::ERR_CONNECTION_REFUSED"
+    },
+    {
+      "tag": "failures",
+      "url": "http://localhost:3000/app",
+      "type": "error",
+      "text": "Failed to load resource: net::ERR_CONNECTION_REFUSED"
+    },
+    {
+      "tag": "failures",
+      "url": "http://localhost:3000/app",
+      "type": "error",
+      "text": "Failed to load resource: net::ERR_CONNECTION_REFUSED"
+    },
+    {
+      "tag": "failures",
+      "url": "http://localhost:3000/app",
+      "type": "error",
+      "text": "Failed to load resource: net::ERR_CONNECTION_REFUSED"
+    },
+    {
+      "tag": "failures",
+      "url": "http://localhost:3000/app",
+      "type": "error",
+      "text": "Failed to load resource: net::ERR_CONNECTION_REFUSED"
+    },
+    {
+      "tag": "failures",
+      "url": "http://localhost:3000/app",
+      "type": "error",
+      "text": "Failed to load resource: net::ERR_CONNECTION_REFUSED"
+    },
+    {
+      "tag": "failures",
+      "url": "http://localhost:3000/app",
+      "type": "error",
+      "text": "Failed to load resource: net::ERR_CONNECTION_REFUSED"
+    },
+    {
+      "tag": "failures",
+      "url": "http://localhost:3000/app",
+      "type": "error",
+      "text": "Failed to load resource: net::ERR_CONNECTION_REFUSED"
+    },
+    {
+      "tag": "failures",
+      "url": "http://localhost:3000/app",
+      "type": "error",
+      "text": "Failed to load resource: net::ERR_CONNECTION_REFUSED"
+    },
+    {
+      "tag": "failures",
+      "url": "http://localhost:3000/app",
+      "type": "error",
+      "text": "Failed to load resource: net::ERR_CONNECTION_REFUSED"
+    },
+    {
+      "tag": "failures",
+      "url": "http://localhost:3000/app/settings",
+      "type": "error",
+      "text": "Failed to load resource: net::ERR_CONNECTION_REFUSED"
+    },
+    {
+      "tag": "failures",
+      "url": "http://localhost:3000/app/settings",
+      "type": "error",
+      "text": "Failed to load resource: net::ERR_CONNECTION_REFUSED"
+    },
+    {
+      "tag": "failures",
+      "url": "http://localhost:3000/app/settings",
+      "type": "error",
+      "text": "Failed to load resource: net::ERR_CONNECTION_REFUSED"
+    },
+    {
+      "tag": "failures",
+      "url": "http://localhost:3000/app/settings",
+      "type": "error",
+      "text": "Failed to load resource: net::ERR_CONNECTION_REFUSED"
+    },
+    {
+      "tag": "failures",
+      "url": "http://localhost:3000/app/settings",
+      "type": "error",
+      "text": "Failed to load resource: net::ERR_CONNECTION_REFUSED"
+    },
+    {
+      "tag": "failures",
+      "url": "http://localhost:3000/app/settings",
+      "type": "error",
+      "text": "Failed to load resource: net::ERR_CONNECTION_REFUSED"
+    },
+    {
+      "tag": "failures",
+      "url": "http://localhost:3000/app/settings",
+      "type": "error",
+      "text": "Failed to load resource: net::ERR_CONNECTION_REFUSED"
+    },
+    {
+      "tag": "failures",
+      "url": "http://localhost:3000/app/settings",
+      "type": "error",
+      "text": "Failed to load resource: net::ERR_CONNECTION_REFUSED"
+    },
+    {
+      "tag": "failures",
+      "url": "http://localhost:3000/app/settings",
+      "type": "error",
+      "text": "Failed to load resource: net::ERR_CONNECTION_REFUSED"
+    },
+    {
+      "tag": "failures",
+      "url": "http://localhost:3000/app/settings",
+      "type": "error",
+      "text": "Failed to load resource: net::ERR_CONNECTION_REFUSED"
+    },
+    {
+      "tag": "failures",
+      "url": "http://localhost:3000/app/settings",
+      "type": "error",
+      "text": "Failed to load resource: net::ERR_CONNECTION_REFUSED"
+    },
+    {
+      "tag": "failures",
+      "url": "http://localhost:3000/app/settings",
+      "type": "error",
+      "text": "Failed to load resource: net::ERR_CONNECTION_REFUSED"
+    },
+    {
+      "tag": "failures",
+      "url": "http://localhost:3000/",
+      "type": "error",
+      "text": "Failed to load resource: net::ERR_CONNECTION_REFUSED"
+    },
+    {
+      "tag": "failures",
+      "url": "http://localhost:3000/",
+      "type": "error",
+      "text": "Failed to load resource: net::ERR_CONNECTION_REFUSED"
+    },
+    {
+      "tag": "failures",
+      "url": "http://localhost:3000/",
+      "type": "error",
+      "text": "Failed to load resource: net::ERR_CONNECTION_REFUSED"
+    },
+    {
+      "tag": "failures",
+      "url": "http://localhost:3000/",
+      "type": "error",
+      "text": "Failed to load resource: net::ERR_CONNECTION_REFUSED"
+    },
+    {
+      "tag": "failures",
+      "url": "http://localhost:3000/",
+      "type": "error",
+      "text": "Failed to load resource: net::ERR_CONNECTION_REFUSED"
+    },
+    {
+      "tag": "failures",
+      "url": "http://localhost:3000/",
+      "type": "error",
+      "text": "Failed to load resource: net::ERR_CONNECTION_REFUSED"
+    },
+    {
+      "tag": "failures",
+      "url": "http://localhost:3000/app",
+      "type": "error",
+      "text": "Failed to load resource: net::ERR_CONNECTION_REFUSED"
+    },
+    {
+      "tag": "failures",
+      "url": "http://localhost:3000/app",
+      "type": "error",
+      "text": "Failed to load resource: net::ERR_CONNECTION_REFUSED"
+    },
+    {
+      "tag": "failures",
+      "url": "http://localhost:3000/app",
+      "type": "error",
+      "text": "Failed to load resource: net::ERR_CONNECTION_REFUSED"
+    },
+    {
+      "tag": "failures",
+      "url": "http://localhost:3000/app",
+      "type": "error",
+      "text": "Failed to load resource: net::ERR_CONNECTION_REFUSED"
+    },
+    {
+      "tag": "failures",
+      "url": "http://localhost:3000/app",
+      "type": "error",
+      "text": "Failed to load resource: net::ERR_CONNECTION_REFUSED"
+    },
+    {
+      "tag": "failures",
+      "url": "http://localhost:3000/app",
+      "type": "error",
+      "text": "Failed to load resource: net::ERR_CONNECTION_REFUSED"
+    },
+    {
+      "tag": "failures",
+      "url": "http://localhost:3000/app",
+      "type": "error",
+      "text": "Failed to load resource: net::ERR_CONNECTION_REFUSED"
+    },
+    {
+      "tag": "failures",
+      "url": "http://localhost:3000/app",
+      "type": "error",
+      "text": "Failed to load resource: net::ERR_CONNECTION_REFUSED"
+    },
+    {
+      "tag": "failures",
+      "url": "http://localhost:3000/app",
+      "type": "error",
+      "text": "Failed to load resource: net::ERR_CONNECTION_REFUSED"
+    },
+    {
+      "tag": "failures",
+      "url": "http://localhost:3000/app",
+      "type": "error",
+      "text": "Failed to load resource: net::ERR_CONNECTION_REFUSED"
+    },
+    {
+      "tag": "failures",
+      "url": "http://localhost:3000/app",
+      "type": "error",
+      "text": "Failed to load resource: net::ERR_CONNECTION_REFUSED"
+    },
+    {
+      "tag": "failures",
+      "url": "http://localhost:3000/app",
+      "type": "error",
+      "text": "Failed to load resource: net::ERR_CONNECTION_REFUSED"
+    },
+    {
+      "tag": "failures",
+      "url": "http://localhost:3000/app",
+      "type": "error",
+      "text": "Failed to load resource: net::ERR_CONNECTION_REFUSED"
+    }
+  ]
+}

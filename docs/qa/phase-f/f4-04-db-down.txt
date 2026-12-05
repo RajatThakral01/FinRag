@@ -1,0 +1,47 @@
+/health -> {"status":"ok","version":"0.5.0","database":null} [200 in 0.001627s]
+/ready -> {"status":"degraded","version":"0.5.0","database":"Database not ready at postgresql+psycopg://qa@127.0.0.1:5999/nodb: OperationalError. Start Postgres (make db-up) and run migrations (make migrate)."} [503 in 0.002281s]
+/api/v1/companies -> {"error":{"code":"internal_error","message":"Something went wrong. Please try again.","request_id":"99adc3952cd1"}} [500 in 0.018780s]
+/api/v1/me -> {"error":{"code":"internal_error","message":"Something went wrong. Please try again.","request_id":"bbbda8ae7bc8"}} [500 in 0.013388s]
+/api/v1/stats -> {"error":{"code":"internal_error","message":"Something went wrong. Please try again.","request_id":"a36b465a50ef"}} [500 in 0.004880s]
+/ -> <!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="FinRAG answers questions about public companies from their SEC filings — every figure cited to the exact passage and checked against the source." />
+    <meta name="theme-color" content="#0B0D12" />
+    <title>FinRAG — verified answers from SEC filings</title>
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="FinRAG" />
+    <meta property="og:title" content="FinRAG — answers from SEC filings you can verify" />
+    <meta property="og:description" content="Ask about any public company. Every answer cites the exact 10-K passage, and every figure is checked against the source." />
+    <meta property="og:image" content="/og.png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="FinRAG — answers from SEC filings you can verify" />
+    <meta name="twitter:image" content="/og.png" />
+    <script>
+      // apply the saved theme before first paint (no flash)
+      (function () {
+        try {
+          var t = localStorage.getItem('finrag-theme');
+          var dark = t ? t === 'dark' : window.matchMedia('(prefers-color-scheme: dark)').matches;
+          document.documentElement.classList.toggle('dark', dark);
+        } catch (e) {}
+      })();
+    </script>
+    <script type="module" crossorigin src="/assets/index-rUQt6Jtn.js"></script>
+    <link rel="modulepreload" crossorigin href="/assets/rolldown-runtime-QTnfLwEv.js">
+    <link rel="modulepreload" crossorigin href="/assets/charts-i3hh0gfL.js">
+    <link rel="modulepreload" crossorigin href="/assets/markdown-DB4vmQj7.js">
+    <link rel="modulepreload" crossorigin href="/assets/createLucideIcon-MUhM4A1S.js">
+    <link rel="modulepreload" crossorigin href="/assets/citations-BORlMPXD.js">
+    <link rel="stylesheet" crossorigin href="/assets/index-RkuMjM1J.css">
+  </head>
+  <body>
+    <div id="root"></div>
+  </body>
+</html>
+ [200 in 0.003637s]

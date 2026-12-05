@@ -1,0 +1,67 @@
+[
+  {
+    "config": "baseline (old pipeline)",
+    "k": 5,
+    "hits": 45,
+    "total": 50,
+    "ms_per_case": 54,
+    "failures": [
+      "metric-msft-operating_income",
+      "metric-tsla-rd",
+      "metric-adbe-rd",
+      "metric-adbe-operating_income",
+      "compare-aapl-msft-rd"
+    ]
+  },
+  {
+    "config": "baseline (old pipeline)",
+    "k": 8,
+    "hits": 46,
+    "total": 50,
+    "ms_per_case": 36,
+    "failures": [
+      "metric-msft-operating_income",
+      "metric-tsla-rd",
+      "metric-adbe-rd",
+      "metric-adbe-operating_income"
+    ]
+  },
+  {
+    "config": "rrf, wider pool",
+    "k": 5,
+    "hits": 49,
+    "total": 50,
+    "ms_per_case": 37,
+    "failures": [
+      "metric-adbe-operating_income"
+    ]
+  },
+  {
+    "config": "rrf, wider pool",
+    "k": 8,
+    "hits": 49,
+    "total": 50,
+    "ms_per_case": 38,
+    "failures": [
+      "metric-adbe-operating_income"
+    ]
+  },
+  {
+    "config": "rrf + cross-encoder rerank",
+    "k": 5,
+    "hits": 49,
+    "total": 50,
+    "ms_per_case": 996,
+    "failures": [
+      "calc-aapl-net-margin"
+    ]
+  },
+  {
+    "config": "rrf + cross-encoder rerank",
+    "k": 8,
+    "hits": 50,
+    "total": 50,
+    "ms_per_case": 944,
+    "failures": []
+  }
+]

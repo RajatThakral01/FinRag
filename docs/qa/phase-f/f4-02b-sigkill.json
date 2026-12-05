@@ -1,0 +1,27 @@
+{
+  "events": [
+    [
+      0.04,
+      "event: stage"
+    ],
+    [
+      1.88,
+      "event: stage"
+    ],
+    [
+      5.66,
+      "event: stage"
+    ]
+  ],
+  "sigkill_at": 5.66,
+  "client": {
+    "result": "RemoteProtocolError",
+    "t": 5.68
+  },
+  "restarted_wrapper_pid": 94856,
+  "turns_in_killed_thread": 0,
+  "cleanup": {
+    "threads": 1,
+    "documents": 0
+  }
+}

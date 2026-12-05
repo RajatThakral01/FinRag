@@ -1,0 +1,200 @@
+{
+  "attached": [
+    {
+      "id": 35,
+      "title": "orca-memo",
+      "filename": "orca-memo.pdf",
+      "status": "ready",
+      "error": null,
+      "chunks": 1,
+      "created_at": "2026-12-05T01:22:57.520417+05:30"
+    }
+  ],
+  "r": {
+    "name": "e5-pdf-retry",
+    "answerText": "How many containers did Orca Freight ship in fiscal 2025, and what was its net income?\n\nOrca Freight shipped 1,250 containers in fiscal 2025. Orca Freight shipped 1,250 containers in fiscal 2025.1\n\nIts fiscal 2025 net income was $3.3 million. Orca Freight's fiscal 2025 net income was $3.3 million.1\n\nThe source is a quarterly memo marked as fictional, not a 10-K, and no XBRL financial data table was provided. The memo gives no exact net income figure beyond the rounded $3.3 million, and it doesn't state the fiscal year-end date.\n\nSOURCES\n\n1\norca-memo · Page 1\n5/5 figures verified\n5.5 s · $0.0009",
+    "shot": "docs/qa/phase-e/shots/e5-pdf-retry-answer.png",
+    "chips": [
+      {
+        "label": "Source 1: orca-memo · Page 1",
+        "sentence": "Orca Freight shipped 1,250 containers in fiscal 2025. Orca Freight shipped 1,250 containers in fiscal 2025.1",
+        "loadMs": 20004,
+        "text": "Evidence\n\norca-memo\n\nYour document\n\nPage 1\n\nOrca Freight Inc. quarterly memo (fictional, QA test) Orca Freight shipped 1,250 containers in fiscal 2025.\n\nOrca Freight’s fiscal 2025 net income was $3.3 million.",
+        "marks": [
+          "Orca Freight’s fiscal 2025 net income was $3.3 million."
+        ],
+        "links": [],
+        "xbrl": false,
+        "linkStatus": {},
+        "shot": "docs/qa/phase-e/shots/e5-pdf-retry-chip1.png"
+      },
+      {
+        "label": "Source 1: orca-memo · Page 1",
+        "sentence": "Its fiscal 2025 net income was $3.3 million. Orca Freight's fiscal 2025 net income was $3.3 million.1",
+        "loadMs": 20002,
+        "text": "Evidence\n\norca-memo\n\nYour document\n\nPage 1\n\nOrca Freight Inc. quarterly memo (fictional, QA test) Orca Freight shipped 1,250 containers in fiscal 2025.\n\nOrca Freight’s fiscal 2025 net income was $3.3 million.",
+        "marks": [
+          "Orca Freight’s fiscal 2025 net income was $3.3 million."
+        ],
+        "links": [],
+        "xbrl": false,
+        "linkStatus": {},
+        "shot": "docs/qa/phase-e/shots/e5-pdf-retry-chip2.png"
+      }
+    ],
+    "panelClosedByEscape": true,
+    "badge": "5/5 figures verified",
+    "figures": [
+      [
+        "1,250",
+        "In source",
+        "Source [1]"
+      ],
+      [
+        "1,250",
+        "In source",
+        "Source [1]"
+      ],
+      [
+        "$3.3 million",
+        "In source",
+        "Source [1]"
+      ],
+      [
+        "$3.3 million",
+        "In source",
+        "Source [1]"
+      ],
+      [
+        "$3.3 million",
+        "In source",
+        "Source [1]"
+      ]
+    ],
+    "computations": [],
+    "verifShot": "docs/qa/phase-e/shots/e5-pdf-retry-verification.png"
+  },
+  "turn": {
+    "turn_id": 152,
+    "turn_number": 1,
+    "raw_question": "How many containers did Orca Freight ship in fiscal 2025, and what was its net income?",
+    "resolved_question": "How many containers did Orca Freight ship in fiscal 2025, and what was its net income?",
+    "route": "retrieve",
+    "companies": [],
+    "final_answer": "Orca Freight shipped 1,250 containers in fiscal 2025. Orca Freight shipped 1,250 containers in fiscal 2025.[1]\n\nIts fiscal 2025 net income was $3.3 million. Orca Freight's fiscal 2025 net income was $3.3 million.[1]\n\nThe source is a quarterly memo marked as fictional, not a 10-K, and no XBRL financial data table was provided. The memo gives no exact net income figure beyond the rounded $3.3 million, and it doesn't state the fiscal year-end date.",
+    "error_message": null,
+    "details": {
+      "answer_source": "generated",
+      "citations": [
+        {
+          "n": 1,
+          "chunk_id": "doc35-0000",
+          "company": "orca-memo",
+          "ticker": "",
+          "fiscal_year": null,
+          "section_name": "Page 1",
+          "table_name": "",
+          "chunk_type": "prose",
+          "source_url": "",
+          "period_end": "",
+          "quotes": [
+            "orca-memo · Document · Page 1\nOrca Freight Inc. quarterly memo (fictional, QA test) Orca Freight shipped 1,250 containers in fiscal 2025.",
+            "Orca Freight’s fiscal 2025 net income was $3.3 million."
+          ]
+        }
+      ],
+      "computations": [],
+      "verification": {
+        "status": "verified",
+        "total": 5,
+        "verified": 5,
+        "computed": 0,
+        "unverified": 0,
+        "figures": [
+          {
+            "text": "1,250",
+            "kind": "amount",
+            "value": 1250,
+            "status": "verified",
+            "source": "doc35-0000"
+          },
+          {
+            "text": "1,250",
+            "kind": "amount",
+            "value": 1250,
+            "status": "verified",
+            "source": "doc35-0000"
+          },
+          {
+            "text": "$3.3 million",
+            "kind": "amount",
+            "value": 3300000,
+            "status": "verified",
+            "source": "doc35-0000"
+          },
+          {
+            "text": "$3.3 million",
+            "kind": "amount",
+            "value": 3300000,
+            "status": "verified",
+            "source": "doc35-0000"
+          },
+          {
+            "text": "$3.3 million",
+            "kind": "amount",
+            "value": 3300000,
+            "status": "verified",
+            "source": "doc35-0000"
+          }
+        ]
+      },
+      "confidence": "high",
+      "chunk_sources": [
+        {
+          "chunk_id": "doc35-0000",
+          "company": "orca-memo",
+          "ticker": "",
+          "fiscal_year": null,
+          "section_name": "Page 1",
+          "item_number": "",
+          "chunk_type": "prose",
+          "table_name": "",
+          "rerank_score": 10.203908920288086,
+          "source_url": "",
+          "period_end": "",
+          "document_id": 35
+        }
+      ],
+      "cache_hit": false,
+      "replayed": false,
+      "chart": null,
+      "suggested_tickers": [],
+      "usage": {
+        "llm_calls": 2,
+        "input_tokens": 4241,
+        "output_tokens": 854,
+        "cost_usd": 0.000851,
+        "llm_latency_ms": 5235,
+        "latency_ms": 5451,
+        "by_node": [
+          {
+            "node": "plan",
+            "effort": "low",
+            "latency_ms": 3218,
+            "input_tokens": 2100,
+            "output_tokens": 508
+          },
+          {
+            "node": "answer",
+            "effort": "medium",
+            "latency_ms": 2017,
+            "input_tokens": 2141,
+            "output_tokens": 346
+          }
+        ]
+      }
+    },
+    "created_at": "2026-12-05T01:25:54.604337+05:30"
+  },
+  "consoleLog": []
+}
