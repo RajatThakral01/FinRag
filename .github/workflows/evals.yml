@@ -43,7 +43,7 @@ jobs:
         run: |
           [ -n "$ANTHROPIC_API_KEY" ] || { echo "::error::Add the ANTHROPIC_API_KEY repository secret"; exit 1; }
           [ -n "$SEC_USER_AGENT" ] || { echo "::error::Add the SEC_USER_AGENT repository secret"; exit 1; }
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
       - uses: astral-sh/setup-uv@v5
         with:
           enable-cache: true
