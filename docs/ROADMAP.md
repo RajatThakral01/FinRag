@@ -2,6 +2,17 @@
 
 Turning a college RAG demo into a financial research tool people actually use, and a flagship portfolio piece.
 
+> **Status (5 December 2026): all seven phases are complete, and the QA pass is done.** This page
+> is the original plan, kept as written. Where the build went a different way:
+> - **Background work:** a job queue in Postgres (`SELECT … FOR UPDATE SKIP LOCKED`, heartbeats),
+>   not Redis + `arq`. Rate limits are in-process. There is no Redis.
+> - **Hosting:** one Docker image (API, web app and worker) on Render or Fly.io with Postgres +
+>   pgvector, not a split Vercel/Upstash setup.
+> - **LLM client:** `backend/app/core/llm.py` and the pipeline in `backend/app/pipeline/`, not `tools/llm.py`.
+>
+> What was built in each phase: [docs/phases/](phases/). Current state and open items:
+> [STATUS.md](STATUS.md).
+
 **Where we are:** 9 companies, one year (2024), a pre-built corpus, Haiku 5.5 behind a LangGraph pipeline built around the weaknesses of small free models, SQLite + Chroma + a pickled BM25 index, a single chat screen, no deployment.
 
 **Where we're going:** any US-listed company and any filing year, pulled live from SEC EDGAR. Answers stream in with sentence-level citations, verified figures and charts. It's deployed, monitored, measured, and has a landing page and case study.

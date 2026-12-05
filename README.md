@@ -7,7 +7,7 @@
 ![FinRAG landing page](docs/images/landing-dark.png)
 
 **Read more:** [Case study](docs/CASE_STUDY.md) · [Deploy](docs/DEPLOY.md) ·
-[Runbook](docs/RUNBOOK.md) · [Demo script](docs/DEMO_SCRIPT.md) · [Roadmap](docs/ROADMAP.md)
+[Runbook](docs/RUNBOOK.md) · [Demo script](docs/DEMO_SCRIPT.md) · [Roadmap](docs/ROADMAP.md) · [QA report](docs/QA_REPORT.md) · [Status](docs/STATUS.md)
 
 ## Results
 
@@ -19,10 +19,13 @@ Latest measured results (5 December 2026). `make scorecard` regenerates them fro
 | **50/50** golden questions | the evidence needed reached the model (hybrid search + XBRL facts, recall@8) |
 | **90 %** recall@8 | retrieval on filing text alone (vector + full-text, RRF, cross-encoder rerank) |
 | **100 %** of figures checked | each number matched to a cited passage, XBRL fact or calculation; anything unmatched is flagged |
-| **297** automated tests | backend unit/DB/integration, frontend unit, Playwright end-to-end |
+| **100 %** correct answers | 63 golden questions, full pipeline (Claude Haiku 5.5), p95 14 s, $0.0019 per answer |
+| **88 %** fully verified | answers where every figure matched a source; no wrong figure was ever marked verified in QA |
+| **507** automated tests | 455 backend unit/DB, 13 integration, 28 frontend unit, 11 Playwright end-to-end |
 
-Answer accuracy, verification rate, latency and cost per answer on the 63-question golden set
-come from `make eval` (needs the API key) and are added to the scorecard automatically.
+Accuracy, verification, latency and cost come from `make eval` (needs the API key) and are added
+to the scorecard automatically. The independent QA pass that checked every figure against SEC data
+is in [QA_REPORT](docs/QA_REPORT.md); current state and open items are in [STATUS](docs/STATUS.md).
 
 ---
 
