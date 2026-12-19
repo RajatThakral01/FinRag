@@ -44,7 +44,7 @@ jobs:
           [ -n "$ANTHROPIC_API_KEY" ] || { echo "::error::Add the ANTHROPIC_API_KEY repository secret"; exit 1; }
           [ -n "$SEC_USER_AGENT" ] || { echo "::error::Add the SEC_USER_AGENT repository secret"; exit 1; }
       - uses: actions/checkout@v4
-      - uses: astral-sh/setup-uv@v5
+      - uses: astral-sh/setup-uv@v7
         with:
           enable-cache: true
       - uses: actions/cache@v4
